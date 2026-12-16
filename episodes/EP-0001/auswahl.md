@@ -53,4 +53,4 @@ und Multilingual v2 erzeugt. Teststimme Daniel – Steady Broadcaster,
 Geschwindigkeit 0,97, Stabilität 0,61, Ähnlichkeit 0,78, Stil 0.
 Das Starter-Konto verbuchte 114 von höchstens 300 genehmigten Credits.
 Kein Nachkauf und kein zweiter Versuch. Die Rohdaten bleiben lokal.
-Stimme und Vollaufnahme sind noch offen. [Sichtung der Vorschau](review.md#phase-b--versand).
+Die Probe ist durch die Vollaufnahme mit [Otto](../../brand/identity.md) abgelöst. [Sichtung der Vorschau](review.md#phase-b--versand).
