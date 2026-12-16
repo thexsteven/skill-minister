@@ -1,0 +1,102 @@
+# Skill Minister – Building stuff easy with AI
+
+Lokale Produktion von Erklärvideos über KI, Softwareentwicklung, Automatisierung
+und Informatik. Der aktuelle Stand enthält einen reproduzierbaren technischen
+Rendertest. Die erste redaktionelle Folge erhält die ID EP-0001.
+
+## Lokal starten
+
+Voraussetzungen sind Git, Node.js 24 ab 24.14, npm 11 und FFmpeg mit ffprobe
+und H.264-Encoder im PATH. Getestet unter Windows mit Node 24.14.0, npm 11.9.0
+und FFmpeg 9.0.1. Unter macOS lässt sich FFmpeg etwa mit `brew install ffmpeg`
+installieren. Alle folgenden Befehle im Verzeichnis `skill-minister` ausführen.
+
+```sh
+npm ci
+npm run setup
+npm run check
+npm run smoke
+npm run preview
+```
+
+`npm ci` installiert aus dem Lockfile. Das Setup lädt beim ersten Mal den
+von HyperFrames vorgesehenen Chrome Headless Shell in den Benutzer-Cache.
+Dafür ist Internet nötig. Es werden keine API-Schlüssel benötigt.
+Die CLI kann anonyme Telemetrie senden. Zum Deaktivieren vor dem Start unter
+PowerShell `$env:HYPERFRAMES_NO_TELEMETRY="1"` oder unter macOS
+`export HYPERFRAMES_NO_TELEMETRY=1` setzen. Eine .env wird nicht automatisch geladen.
+
+Die Vorschau gibt die lokale Studio-Adresse aus. Eine Vordergrundsitzung mit
+Strg+C beenden. Im Hintergrund mit `npm run preview -- --background --no-open`
+starten, mit `npm run preview -- --status` prüfen und mit
+`npm run preview -- --stop` beenden.
+
+| Befehl | Umfang |
+| --- | --- |
+| `npm run lint` | Biome für TypeScript und HyperFrames-Lint der Testszene |
+| `npm run typecheck` | Typprüfung ohne Ausgabe |
+| `npm test` | Positiv- und Negativfälle für Episoden |
+| `npm run validate` | Alle episode.json, Verzeichnisnamen und deklarierten Szenen- und Assetdateien |
+| `npm run build` | TypeScript nach dist/ kompilieren |
+| `npm run check` | Alle obigen Prüfungen und strikter HyperFrames-Browsertest für EP-0000 |
+| `npm run render` | Lokales Entwurfs-MP4 für EP-0000 nach exports/smoke.mp4 schreiben |
+| `npm run smoke` | Erneut rendern, Videodaten mit ffprobe und Bildwechsel mit FFmpeg prüfen |
+| `npm run preview` | EP-0000 im lokalen HyperFrames Studio öffnen |
+
+**Erwartetes Ergebnis:** vier Sekunden ohne Ton, 640 × 360 Pixel, H.264 mit
+30 Bildern pro Sekunde. Nach 60 Bildern wechselt die türkisfarbene 01 zur
+orangefarbenen 02. Beim kleinen Testbild kann der Renderer eine erneute Aufnahme
+melden. Entscheidend ist die anschließende Prüfung aller 120 dekodierten Bilder.
+Der Test legt weder Markenfarben noch ein späteres Ausgabeformat fest.
+
+## Aufbau
+
+| Ort | Verantwortung |
+| --- | --- |
+| [brand/](brand/identity.md) | Markenkern und nächste kreative Entscheidungen |
+| [assets/](assets/README.md) | Gemeinsame Quellmedien und Rechteverzeichnis |
+| [episodes/](episodes/EP-0000/episode.json) | Eine Produktion pro ID mit Metadaten, redaktionellen Dateien und lokalen Szenen |
+| [scripts/](scripts/episode.ts) | Ausführbares Zod-Schema und Dateiprüfung |
+| [tests/](tests/verify-render.ts) | Metadatentests und Prüfung des gerenderten Videos |
+| [.agents/skills/](.agents/skills/hyperframes-production/SKILL.md) | Von Codex auffindbare Arbeitsabläufe |
+| [.github/](.github/workflows/ci.yml) | CI für main und Pull Requests sowie PR-Vorlage |
+| [docs/](docs/roadmap.md) | Roadmap und [Produktionsablauf](docs/workflows/production.md) |
+| `exports/`, `dist/`, `.hyperframes/` | Lokale Videoausgaben, kompilierte Skripte und Werkzeugdaten, von Git ignoriert |
+
+[AGENTS.md](AGENTS.md) regelt die Zusammenarbeit mit Agenten.
+[CONTRIBUTING.md](CONTRIBUTING.md) beschreibt Branches, Commits und Review.
+
+## Codex und HyperFrames
+
+Öffne das Repository selbst in Codex. [Codex erkennt Skills](https://developers.openai.com/codex/skills/)
+unter `.agents/skills/<name>/SKILL.md` anhand von Name und Beschreibung.
+Beispiel für einen expliziten Auftrag im nächsten Turn:
+`$hyperframes-production Prüfe EP-0000 und führe den lokalen Rendertest aus.`
+
+Der eigene Skill ist versioniert. Die vier offiziellen Skills `hyperframes`,
+`hyperframes-cli`, `hyperframes-registry` und `media-use` sind
+in diesem Arbeitsordner lokal installiert. Sie bleiben aus Git heraus.
+Bei einem frischen Klon kann Codex mit dem Skill Installer die vier gleichnamigen
+Ordner aus [heygen-com/hyperframes, Tag v0.10.46](https://github.com/heygen-com/hyperframes/tree/v0.10.46/skills)
+unter `.agents/skills/` installieren. Bestehende eigene Skills erhalten.
+Mit `npx hyperframes skills check --dir .agents/skills --json` die vier
+Einzelstatus prüfen. Für die npm-Befehle sind Codex-Skills optional.
+
+## Technische Entscheidungen
+
+- [HyperFrames](https://hyperframes.heygen.com/quickstart) 0.10.46 ist eine
+  projektlokale Entwicklungsabhängigkeit. Das Paket verlangt Node ab 22.19.
+  Für die [direkte Ausführung von TypeScript](https://nodejs.org/api/typescript.html)
+  und die CI verwenden wir dieselbe Node-24-Reihe. Der TypeScript-Compiler prüft
+  die Typen separat. Die Testszene verwendet ausschließlich HTML, CSS, SVG und
+  die zeitgesteuerten Clips von HyperFrames.
+- [Zod](https://zod.dev/api) prüft JSON direkt beim Lesen. So bleiben die
+  Episodendaten portabel und mit Git vergleichbar. [ffprobe](https://ffmpeg.org/ffprobe.html)
+  liefert maschinenlesbare Videodaten. Systemschriften, FFmpeg und die GPU
+  können je nach Rechner zu unterschiedlichen Pixeln und Dateigrößen führen.
+- [Rive Web](https://rive.app/docs/runtimes/web/web-js) erst nach einem Test
+  mit reproduzierbaren Zeitsprüngen bewerten. [ElevenLabs](https://elevenlabs.io/docs/api-reference/text-to-speech/convert)
+  bleibt eine optionale Quelle für vorab erzeugtes Audio nach Freigabe von
+  Stimme, Datenübertragung und Kosten. [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)
+  kommt bei Bedarf nach dem Export zum Einsatz. Diese drei Integrationen wurden
+  weder aktiviert noch praktisch getestet.
