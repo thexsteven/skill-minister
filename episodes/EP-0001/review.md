@@ -1,4 +1,6 @@
-# EP-0001 · Prüfbericht Phase A
+# EP-0001 · Prüfbericht
+
+## Phase A · Vorproduktion
 
 16.12.2026 · Produktionsbranch content/ep-0001-docker · lokale Vorproduktion
 
@@ -68,3 +70,67 @@ Kein Audio, keine SRT, kein Film und keine Publikationsfreigabe in Phase A.
   drei Hinweise zu Überdeckungen, keine Warnungen oder Fehler.
 - Offen bleiben die kreative Sichtung der Vorschau und die Freigabe der
   gesamten Sprachaufnahme. Keine Veröffentlichung.
+
+## Phase C · Vollständige Episode
+
+**Docker einfach erklärt – damit deine App auch woanders läuft**
+
+EP-0001 · 16.12.2026 · 05:51 · Fassung zur kreativen Sichtung
+
+### Aufnahme und Schnitt
+
+Die verbindliche Stimme ist Otto – Casual and Normal, ElevenLabs-ID
+`FTNCalFNG5bRnkkaP5Ug`. Eine deutsche Aufnahme mit Multilingual v2,
+Stabilität 0,61, Ähnlichkeit 0,78, Stil 0, Tempo 0,98, Speaker Boost aktiv.
+5.131 Zeichen einschließlich Absatzumbrüchen, 805 Wörter ohne Überschriften.
+Erwartet wurden etwa 2.060 Credits auf Basis der Probe mit demselben Modell.
+Der Timestamp-Endpunkt meldete 2.052 Credits. Die frühere Daniel-Probe
+kostete separat 114 Credits. Es gab keine weitere Synthese.
+
+Die Aufnahme endet nach 349,321 s. Bei 05:07,695 wurde die buchstabierte
+zweite Aussprache von „up“ mit dem gesprochenen „up“ aus derselben Aufnahme
+bei 04:40,328 ersetzt. Das folgende Wort beginnt unverändert. Der WAV-Export
+enthält den korrigierten Sprecher ohne Effekte. Die letzten Schlusstöne
+klingen bis zum Filmende aus. Die Rohantwort bleibt lokal außerhalb von Git.
+
+### Kontrolle am fertigen Film
+
+| Stelle | Prüfung und Ergebnis |
+| --- | --- |
+| 00:00–00:06 | Die erste Einstellung beginnt mit dem grünen Haken. Der Versandstempel erscheint zu „Per Post“. Sprache und Effekte getrennt hörbar. |
+| 00:27–00:31 und 00:46–00:50 | Die ursprünglichen Texte unter dem Netz und unter dem Inventarzettel werden ausgeblendet. |
+| 01:27–01:50 | Zwei Zimmer bleiben getrennt. Heizrohre verbinden beide mit dem gemeinsamen Kernel. Der Rahmen kennzeichnet die Linux-VM. |
+| 02:45–03:44 | Alle fünf Dockerfile-Zeilen und die beiden Build-Auszüge mit den lokalen Originalen abgeglichen. Der letzte Punkt im Build-Befehl ist hervorgehoben. |
+| 03:44–04:05 | Host 8181 und Container 8000 sind ablesbar. Das anfängliche Flackern der Browseraufnahme wurde durch dauerhaft geladene Bildebenen behoben. Der Antrag ist in allen 238 Bildern der ersten Browsersequenz vorhanden. |
+| 04:16–04:31 | Der sichtbare Compose-Auszug zeigt beide Dienste. Für den Nachbau liegt die vollständige compose.yaml in der Demo. |
+| 04:51–05:15 | Die Volume-Verbindung läuft hinter der Beschriftung. Die zweite Datei verschwindet, der Beleg bleibt. Die Korrektur des gesprochenen „up“ ist im MP4 abgehört. |
+| 05:38–05:51 | Alle 139 Bilder des Browserzooms auf sichtbaren Antragstext geprüft. Die echte Antwort ist nach dem Klick frei lesbar. Der Stempel lässt die Überschrift frei. |
+
+### Technische Ergebnisse
+
+- H.264, 1920 × 1080, 30 fps, yuv420p. Bild und Ton beginnen bei null und
+  dauern exakt 351 s. 13 eingebettete Kapitel entsprechen der YouTube-Liste.
+- Vollständige Dekodierung durch FFmpeg. 10.530 unterschiedliche Bildprüfsummen,
+  keine Zeitstempelfehler. 195 Einzelbilder an Übergängen und repräsentativen
+  Stellen gesichtet. Beide Browsersequenzen zusätzlich in allen 377 Bildern
+  auf vorhandenen Antragstext geprüft.
+- AAC Stereo, 48 kHz, −15,8 LUFS integriert, −2,0 dBTP. Korrelation des
+  dekodierten Tons mit der Mischung ohne Zeitversatz 0,99993. Hörproben
+  aus Einstieg, Fachpassagen, Speicherprobe und Schluss.
+- Separate SRT mit 134 Einträgen, maximal zwei Zeilen und 39 Zeichen je
+  Zeile. Kürzeste Dauer 952 ms, Spitze rund 20 Zeichen/s. Alle Einträge
+  ohne Überlappung. Wortlaut, Anfangszeiten und FFmpeg-Import geprüft.
+- 16 rückwärts angesprungene Zeitpunkte ergaben bei der erneuten
+  Bildaufnahme identische Pixel. Die Gesichtsmimik folgt Wortzeiten.
+  Einzelne Phoneme wurden nicht animiert.
+- Alle fünf HyperFrames-Prüfungen im strengen Modus erfolgreich.
+  Die zusätzliche Heuristik meldet fünf stumme Bildteile und 499 kurze
+  Textzeiten. Die Tonspur kommt erst im Master hinzu. Die dynamischen
+  SVG-Texte werden pro Bild neu gezeichnet. Die Sichtprüfung erfolgte
+  am dekodierten Film. Die anfänglichen Layoutwarnungen bei /akten und
+  am Schlussstempel wurden durch Änderungen an den Linien behoben.
+- `npm run check` mit 17 Tests und `npm run smoke` bestanden. Die
+  Episodenskripte wurden zusätzlich mit Biome und TypeScript geprüft.
+
+Keine Veröffentlichung oder Übertragung an GitHub. Die redaktionelle
+Endabnahme und Publikationsentscheidung liegen beim Creative Director.

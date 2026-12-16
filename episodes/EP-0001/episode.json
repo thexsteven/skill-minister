@@ -99,7 +99,7 @@
   "review": {
     "facts": false,
     "rights": false,
-    "technical": false,
+    "technical": true,
     "creative": false
   }
 }
