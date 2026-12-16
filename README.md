@@ -105,9 +105,11 @@ Einzelstatus prüfen. Für die npm-Befehle sind Codex-Skills optional.
   Episodendaten portabel und mit Git vergleichbar. [ffprobe](https://ffmpeg.org/ffprobe.html)
   liefert maschinenlesbare Videodaten. Systemschriften, FFmpeg und die GPU
   können je nach Rechner zu unterschiedlichen Pixeln und Dateigrößen führen.
-- [Rive Web](https://rive.app/docs/runtimes/web/web-js) erst nach einem Test
-  mit reproduzierbaren Zeitsprüngen bewerten. [ElevenLabs](https://elevenlabs.io/docs/api-reference/text-to-speech/convert)
-  bleibt eine optionale Quelle für vorab erzeugtes Audio nach Freigabe von
-  Stimme, Datenübertragung und Kosten. [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)
-  kommt bei Bedarf nach dem Export zum Einsatz. Diese drei Integrationen wurden
-  weder aktiviert noch praktisch getestet.
+- ElevenLabs ist für Voiceover festgelegt. Rive ist der bevorzugte Kandidat
+  für die Charakteranimation. HyperFrames bleibt die erste Wahl für das
+  Rendering. Die [Entscheidung](docs/decisions/001-production-stack.md)
+  stützt sich auf die [Referenzanalyse](docs/research/references.md).
+  Die [gemeinsame Zeitbasis](docs/architecture/timeline.md) ist ein
+  Versuchsplan. Die bestehenden Befehle rufen keine Sprachsynthese auf.
+  [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)
+  bleibt optional für die Nachbearbeitung.
