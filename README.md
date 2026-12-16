@@ -2,7 +2,8 @@
 
 Lokale Produktion von Erklärvideos über KI, Softwareentwicklung, Automatisierung
 und Informatik. Der aktuelle Stand enthält einen reproduzierbaren technischen
-Rendertest. Die erste redaktionelle Folge erhält die ID EP-0001.
+Rendertest. Für [EP-0001 · Docker](episodes/EP-0001/auswahl.md) liegen die
+[Sprechfassung](episodes/EP-0001/script.md) und die [lokale Demo](episodes/EP-0001/demo.md) vor.
 
 ## Lokal starten
 

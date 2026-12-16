@@ -1,0 +1,15 @@
+name: sm-ep0001
+services:
+  antrag:
+    image: sm-fax:1
+    ports:
+      - "127.0.0.1:8181:8000"
+  archiv:
+    image: python:3.13-alpine
+    command: ["python", "-m", "http.server", "8000", "--directory", "/akten"]
+    ports:
+      - "127.0.0.1:8182:8000"
+    volumes:
+      - ablage:/akten
+volumes:
+  ablage:

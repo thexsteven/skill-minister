@@ -1,0 +1,89 @@
+{
+  "id": "EP-0001",
+  "title": "Docker einfach erklärt – damit deine App auch woanders läuft",
+  "topic": "Vom Dockerfile zum ersten lokalen Webserver im Container",
+  "format": "explainer",
+  "language": "de-DE",
+  "platforms": [
+    "youtube"
+  ],
+  "status": "script",
+  "sources": [
+    {
+      "title": "Docker Learn · What is a container?",
+      "url": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/"
+    },
+    {
+      "title": "Docker · Multi-platform builds",
+      "url": "https://docs.docker.com/build/building/multi-platform/"
+    },
+    {
+      "title": "Docker · Resource constraints",
+      "url": "https://docs.docker.com/engine/containers/resource_constraints/"
+    },
+    {
+      "title": "Docker · Storage drivers",
+      "url": "https://docs.docker.com/engine/storage/drivers/"
+    },
+    {
+      "title": "Dockerfile reference",
+      "url": "https://docs.docker.com/reference/dockerfile/"
+    },
+    {
+      "title": "Docker Learn · Write your first Dockerfile",
+      "url": "https://docs.docker.com/get-started/docker-concepts/building-images/writing-a-dockerfile/"
+    },
+    {
+      "title": "Docker · Build context",
+      "url": "https://docs.docker.com/build/concepts/context/"
+    },
+    {
+      "title": "Docker · Container run",
+      "url": "https://docs.docker.com/reference/cli/docker/container/run/"
+    },
+    {
+      "title": "Docker · Port publishing and mapping",
+      "url": "https://docs.docker.com/engine/network/port-publishing/"
+    },
+    {
+      "title": "Docker · Container stop",
+      "url": "https://docs.docker.com/reference/cli/docker/container/stop/"
+    },
+    {
+      "title": "Docker · How Compose works",
+      "url": "https://docs.docker.com/compose/intro/compose-application-model/"
+    },
+    {
+      "title": "Docker · Compose up",
+      "url": "https://docs.docker.com/reference/cli/docker/compose/up/"
+    },
+    {
+      "title": "Docker · Compose down",
+      "url": "https://docs.docker.com/reference/cli/docker/compose/down/"
+    },
+    {
+      "title": "Docker · Compose exec",
+      "url": "https://docs.docker.com/reference/cli/docker/compose/exec/"
+    },
+    {
+      "title": "Docker · Volumes",
+      "url": "https://docs.docker.com/engine/storage/volumes/"
+    },
+    {
+      "title": "Python 3.13 · http.server",
+      "url": "https://docs.python.org/3.13/library/http.server.html"
+    },
+    {
+      "title": "Docker · Networking on Docker Desktop",
+      "url": "https://docs.docker.com/desktop/features/networking/"
+    }
+  ],
+  "scenes": [],
+  "publishedOn": null,
+  "review": {
+    "facts": false,
+    "rights": false,
+    "technical": false,
+    "creative": false
+  }
+}
