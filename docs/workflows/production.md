@@ -72,7 +72,7 @@ npx hyperframes check episodes/EP-0000/scenes/smoke --strict
 npx hyperframes preview episodes/EP-0000/scenes/smoke
 ```
 
-Nach der Sichtung in einem zweiten Terminal oder nach Beenden der Vorschau:
+Nach der Sichtung den Entwurf in einem zweiten Terminal oder nach Beenden der Vorschau rendern und prüfen.
 
 ```sh
 npx hyperframes render episodes/EP-0000/scenes/smoke --quality draft --output exports/EP-0000-smoke.mp4

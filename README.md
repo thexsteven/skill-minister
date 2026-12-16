@@ -11,6 +11,17 @@ und H.264-Encoder im PATH. Getestet unter Windows mit Node 24.14.0, npm 11.9.0
 und FFmpeg 9.0.1. Unter macOS lässt sich FFmpeg etwa mit `brew install ffmpeg`
 installieren. Alle folgenden Befehle im Verzeichnis `skill-minister` ausführen.
 
+Die Installation lässt sich vorab unter Windows und macOS im Terminal prüfen.
+
+```sh
+node --version
+npm --version
+ffmpeg -version
+ffprobe -version
+```
+
+Anschließend die Abhängigkeiten installieren und die Testszene prüfen.
+
 ```sh
 npm ci
 npm run setup
@@ -43,7 +54,7 @@ starten, mit `npm run preview -- --status` prüfen und mit
 | `npm run smoke` | Erneut rendern, Videodaten mit ffprobe und Bildwechsel mit FFmpeg prüfen |
 | `npm run preview` | EP-0000 im lokalen HyperFrames Studio öffnen |
 
-**Erwartetes Ergebnis:** vier Sekunden ohne Ton, 640 × 360 Pixel, H.264 mit
+Das Video dauert vier Sekunden und hat keinen Ton. Es nutzt 640 × 360 Pixel und H.264 mit
 30 Bildern pro Sekunde. Nach 60 Bildern wechselt die türkisfarbene 01 zur
 orangefarbenen 02. Beim kleinen Testbild kann der Renderer eine erneute Aufnahme
 melden. Entscheidend ist die anschließende Prüfung aller 120 dekodierten Bilder.
@@ -70,7 +81,7 @@ Der Test legt weder Markenfarben noch ein späteres Ausgabeformat fest.
 
 Öffne das Repository selbst in Codex. [Codex erkennt Skills](https://developers.openai.com/codex/skills/)
 unter `.agents/skills/<name>/SKILL.md` anhand von Name und Beschreibung.
-Beispiel für einen expliziten Auftrag im nächsten Turn:
+Im nächsten Turn kannst du den Skill direkt ansprechen.
 `$hyperframes-production Prüfe EP-0000 und führe den lokalen Rendertest aus.`
 
 Der eigene Skill ist versioniert. Die vier offiziellen Skills `hyperframes`,
