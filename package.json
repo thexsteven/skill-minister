@@ -1,0 +1,28 @@
+{
+  "name": "skill-minister",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.14 <25"
+  },
+  "packageManager": "npm@11.9.0",
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "24.19.5",
+    "hyperframes": "0.10.46",
+    "typescript": "7.0.2",
+    "zod": "4.6.7"
+  },
+  "scripts": {
+    "setup": "hyperframes browser ensure",
+    "lint": "biome lint scripts tests/episode.test.ts tests/verify-render.ts && hyperframes lint episodes/EP-0000/scenes/smoke",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/episode.test.ts",
+    "validate": "node scripts/validate.ts",
+    "build": "tsc",
+    "check": "npm run lint && npm run typecheck && npm test && npm run validate && npm run build && hyperframes check episodes/EP-0000/scenes/smoke --strict",
+    "preview": "hyperframes preview episodes/EP-0000/scenes/smoke",
+    "render": "hyperframes render episodes/EP-0000/scenes/smoke --fps 30 --quality draft --workers 1 --output exports/smoke.mp4",
+    "smoke": "npm run render && node tests/verify-render.ts"
+  }
+}

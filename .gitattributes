@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.svg text
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.mov binary
+*.wav binary
+*.mp3 binary
+*.woff2 binary
+*.riv binary
