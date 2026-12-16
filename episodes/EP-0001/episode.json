@@ -7,7 +7,7 @@
   "platforms": [
     "youtube"
   ],
-  "status": "animation",
+  "status": "review",
   "sources": [
     {
       "title": "Docker Learn · What is a container?",
@@ -86,7 +86,12 @@
         "scenes/versand/style.css",
         "scenes/versand/Inter-700.woff2",
         "scenes/versand/OFL-inter.txt",
-        "scenes/versand/sound.ts"
+        "scenes/versand/sound.ts",
+        "scenes/versand/film.js",
+        "scenes/versand/JetBrainsMono-700.woff2",
+        "scenes/versand/OFL-jetbrains-mono.txt",
+        "scenes/versand/vor.png",
+        "scenes/versand/nach.png"
       ]
     }
   ],

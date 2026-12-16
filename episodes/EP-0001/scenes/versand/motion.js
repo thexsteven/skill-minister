@@ -19,8 +19,7 @@ function storyTime(time) {
     (time - anchors[i - 1]) / (anchors[i] - anchors[i - 1]);
 }
 
-function draw(time) {
-  const t = storyTime(time);
+function draw(time, t = storyTime(time)) {
   const u = (start, length) => clamp((t - start) / length);
   const ease = (start, length) => smooth(u(start, length));
   const pulse = (start, length) => sin(PI * u(start, length));
@@ -163,6 +162,12 @@ function draw(time) {
 
 window.__hf ??= {};
 window.__hf.buildReady ??= {};
-window.__hf.buildReady.versand = document.fonts.load("700 48px Amt");
-window.addEventListener("hf-seek", ({ detail }) => draw(detail.time));
-draw(0);
+window.__hf.buildReady.versand = Promise.all([
+  document.fonts.load("700 48px Amt"), document.fonts.load("700 48px Code"),
+]);
+function seek(time) {
+  if (window.episode) window.episode(time + window.take.offset);
+  else draw(time);
+}
+window.addEventListener("hf-seek", ({ detail }) => seek(detail.time));
+seek(0);

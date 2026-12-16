@@ -7,7 +7,7 @@ Der erste Build lädt das offizielle Python-Image. Für den lokalen Versuch
 müssen die Ports 8181 und 8182 sowie die Namen `faxamt`, `sm-fax:1` und
 `sm-ep0001` frei sein. Die Seite verschickt nichts. Alle Texte bleiben lokal.
 
-## 03:10 · Bauen und starten
+## 03:21 · Bauen und starten
 
 Terminal im Ordner mit dem Dockerfile öffnen. Die zweite Zeile ist ein einziger Befehl.
 
@@ -24,7 +24,7 @@ nächsten Schritt den Port so freigeben.
 docker stop faxamt
 ```
 
-## 03:50 · Zweiten Dienst starten
+## 04:16 · Zweiten Dienst starten
 
 [compose.yaml](demo/compose.yaml) im selben Ordner ablegen. Das eben gebaute
 Image bleibt lokal verfügbar. Das Archiv ist ein separater Dateiserver. Der
@@ -34,7 +34,7 @@ Knopf im Browser ändert nur seinen Text. Er legt keine Akte an.
 docker compose up -d
 ```
 
-## 04:30 · Speicher testen
+## 04:44 · Speicher testen
 
 Die erste Zeile schreibt in das benannte Volume, die zweite in die flüchtige
 Schreibschicht. Nur in diesem Testprojekt mit den eigenen Beispieldateien
@@ -52,7 +52,7 @@ docker compose exec -T archiv test ! -f /tmp/ohne-volume
 still und liefert den Exitcode 0. Bei einem zweiten Durchlauf wird die Testdatei
 überschrieben. Keine echten Unterlagen im Testserver ablegen.
 
-## 05:05 · Auflösen und aufräumen
+## 05:22 · Auflösen und aufräumen
 
 Zurück zum [Antrag](http://127.0.0.1:8181/) und auf „Digital einreichen“ klicken.
 Danach beide Dienste beenden. Das benannte Volume und das lokale Image bleiben.

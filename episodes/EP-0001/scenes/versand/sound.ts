@@ -3,9 +3,11 @@ import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 
 const rate = 48000;
-const samples = new Float32Array(25 * rate * 2);
+const take: { anchors: number[]; spans: number[][]; cuts?: number[] } | null =
+  process.argv[2] ? JSON.parse(readFileSync(process.argv[2], "utf8")) : null;
+const samples = new Float32Array((take?.cuts ? 351 : 25) * rate * 2);
 const beats = [0, 1.32, 4.3, 6, 8.52, 10.12, 14, 16, 17.55, 20, 25];
-const times: number[] = process.argv[2] ? JSON.parse(readFileSync(process.argv[2], "utf8")).anchors : beats;
+const times: number[] = take?.anchors ?? beats;
 let seed = 1702;
 function cue(at: number) {
   const i = beats.findIndex(b => b > at);
@@ -105,6 +107,51 @@ slide(22.58, 0.35);
 clack(23.02, 0.37);
 effect(23.19, 1.58, 0.092, 739.99, 739.99, 0, 0.11);
 effect(23.19, 1, 0.042, 1112, 1112, 0, -0.07);
+// Der Vorspann benutzt weiterhin seine eigenen Anker. Danach liegen alle
+// Geräusche direkt auf den Wortmarken des vollständigen Takes.
+if (take?.cuts) {
+  const at = (i: number) => take.spans[i][0];
+  const bell = (t: number, hz: number, pan = 0) => {
+    effect(t, 0.48, 0.087, hz, hz * 0.999, 0, pan);
+    effect(t, 0.19, 0.029, hz * 2.01, hz * 2, 0, -pan);
+  };
+  for (const word of [54, 69, 78, 100, 145, 169, 198, 249, 266, 348, 378, 460, 515,
+    546, 592, 628, 655, 673, 727, 747, 790]) slide(at(word), word % 2 ? -0.3 : 0.3);
+  for (const word of [106, 174, 181, 270, 293, 353, 356, 435, 638, 691, 696, 796]) {
+    rip(at(word), 0.22, -0.23);
+  }
+  for (const word of [62, 156, 159, 213, 284, 616, 644]) {
+    const n = word === 159 ? 15 : 5;
+    for (let i = 0; i < n; i++) {
+      effect(at(word) + i * 0.161, 0.19, 0.067, 280 + 21 * i, 570 + 36 * i, 0.03, i / n - 0.5);
+    }
+  }
+  for (const word of [96, 123, 184, 262, 287, 388, 401, 410, 416, 444, 482, 557, 581, 666,
+    704, 735, 783, 797, 804]) {
+    const t = at(word) + (word === 123 ? 0.58 : word === 804 ? 0.18 : 0.1);
+    clack(t, 0.16, word === 804 ? 0.44 : 0.21);
+    if ([123, 184, 581, 666, 704, 797, 804].includes(word)) {
+      effect(t, 0.55, 0.23, 149, 43, 0.19);
+    }
+  }
+  for (const word of [460, 494, 567, 644]) {
+    for (let i = 0; i < 13; i++) clack(at(word) + i * 0.093, 0.28 * Math.sin(i), 0.047);
+  }
+  for (const word of [132, 186, 225, 258, 317, 465, 536, 649, 709, 722, 739, 752, 757, 761, 765]) {
+    bell(at(word), word % 2 ? 587 : 739);
+    bell(at(word) + 0.143, word % 2 ? 880 : 1109, 0.2);
+  }
+  for (const word of [128, 198, 333, 592, 747]) {
+    for (const [i, note] of phrase.entries()) {
+      if (!note) continue;
+      const hz = 440 * 2 ** ((note - 69) / 12);
+      effect(at(word) + i * 0.314, 0.6, 0.035, hz, hz * 0.997, 0.01, 0.25, 6);
+    }
+  }
+  // Ein einzelnes Faxzeichen, dann Platz für die Antwort und den Schlussstempel.
+  effect(at(784) - 0.27, 0.16, 0.061, 1295, 1295);
+  for (const [i, hz] of [440, 554.37, 659.25, 880].entries()) bell(349.42 + i * 0.14, hz);
+}
 execFileSync("ffmpeg", ["-v", "error", "-y", "-f", "f32le", "-ar", String(rate),
   "-ac", "2", "-i", "pipe:0", "-c:a", "pcm_s16le", process.argv[3] ?? "effekte.wav"],
   { input: Buffer.from(samples.buffer) });

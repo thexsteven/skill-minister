@@ -14,7 +14,7 @@ const response = z.object({
   normalized_alignment: alignment.nullish(),
 });
 
-function words(data: z.infer<typeof alignment>, durationMs: number) {
+export function words(data: z.infer<typeof alignment>, durationMs: number) {
   const {
     characters,
     character_start_times_seconds: starts,
