@@ -21,5 +21,5 @@ als Referenz für eine erste SVG-Pose dokumentieren.
 Unabhängig davon offen sind der Name und Eigentümer eines privaten GitHub-Remotes,
 die Freigabe für dessen Einrichtung und Push sowie der Bedarf an großen
 Binärdateien. Für die [technische Evaluation](decisions/001-production-stack.md)
-können Offline-Tests parallel zum Design beginnen. Stimme, Modell und
+können die [sieben Spikes](research/technical-spikes.md) mit Offline-Tests parallel zum Design beginnen. Stimme, Modell und
 Kostenrahmen für den ersten ElevenLabs-Take sind noch offen.
