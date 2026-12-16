@@ -14,10 +14,12 @@ Kontrolle.
 
 ## Verbindliche Standardstimme
 
-Der Creative Director hat am 16.12.2026 **Otto – Casual and Normal** bei
-ElevenLabs als deutsche Stimme des Skill Ministers festgelegt. Maßgeblich
-ist die Voice-ID `FTNCalFNG5bRnkkaP5Ug`. Sie gilt ab der Vollaufnahme von
-EP-0001 und für folgende Folgen. Ruhig, souverän und trocken sprechen.
+Nach dem Stimmenvergleich hat der Creative Director am 16.12.2026
+**Arne – Curious German Explainer** als deutsche Standardstimme gewählt.
+Die ElevenLabs-Voice-ID `h3fJkmTyJWLly2vQcTOA` gilt für EP-0001 und
+alle weiteren Folgen. Arne löst Otto ab. Die freigegebene Hörprobe nutzt
+Multilingual v2 auf Deutsch mit Tempo 0,98, Stabilität 0,61, Ähnlichkeit
+0,78, Stil 0 und aktiviertem Speaker Boost.
 Bei fehlender Verfügbarkeit die Stimme erneut abstimmen. Die Festlegung
 erteilt keine pauschale Kostenfreigabe für weitere Aufnahmen.
 
