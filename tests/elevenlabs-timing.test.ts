@@ -17,6 +17,16 @@ test("Vier Sekunden WAV und zwei Wortspannen mit Sprechpause", (t) => {
   t.diagnostic(`WAV SHA-256 ${timing.sha256}`);
 });
 
+test("20 Sekunden Sprachfenster überschreiten den Standardpuffer der FFmpeg-Pipe", () => {
+  const longer = Buffer.alloc(44 + 20 * 48000 * 2);
+  wav.copy(longer);
+  longer.writeUInt32LE(longer.length - 8, 4);
+  longer.writeUInt32LE(longer.length - 44, 40);
+  const { timing } = readTake({ ...fixture, audio_base64: longer.toString("base64") }, script);
+  assert.equal(timing.durationMs, 20000);
+  assert.equal(timing.words.at(-1)?.endMs, 2800);
+});
+
 test("Original und normalisierte Zahl behalten getrennte Zeichenindizes", () => {
   const { timing } = readTake(
     {

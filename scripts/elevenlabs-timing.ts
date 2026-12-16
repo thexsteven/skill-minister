@@ -74,7 +74,7 @@ export function readTake(input: unknown, script: string) {
         "s16le",
         "pipe:1",
       ],
-      { input: audio, stdio: "pipe" },
+      { input: audio, stdio: "pipe", maxBuffer: 4_000_000 },
     );
   } catch (error) {
     throw new Error("FFmpeg konnte das WAV-Audio nicht dekodieren.", { cause: error });
