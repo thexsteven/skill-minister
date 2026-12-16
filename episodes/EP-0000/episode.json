@@ -1,0 +1,23 @@
+{
+  "id": "EP-0000",
+  "title": "Technischer Rendertest",
+  "topic": "Lokale SVG-Datei und zeitgesteuerter Bildwechsel",
+  "format": "test",
+  "language": "de",
+  "platforms": [],
+  "status": "review",
+  "sources": [],
+  "scenes": [
+    {
+      "file": "scenes/smoke/index.html",
+      "assets": ["scenes/smoke/ruler.svg"]
+    }
+  ],
+  "publishedOn": null,
+  "review": {
+    "facts": false,
+    "rights": false,
+    "technical": false,
+    "creative": false
+  }
+}
