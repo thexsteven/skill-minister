@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1920, height=1080">
+  <title>EP-0001 · Antrag 17-B · Versand</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="root" data-composition-id="versand" data-no-timeline data-start="0"
+     data-width="1920" data-height="1080" data-duration="25" data-fps="30">
+<svg id="stage" viewBox="0 0 1920 1080" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2.8" fill="#141322" stroke="none"/>
+      <circle cx="12" cy="12" r="2.8" fill="#141322" stroke="none"/>
+    </pattern>
+    <pattern id="scan" width="4" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 0H4" stroke-width="2" stroke="#041b2b"/>
+    </pattern>
+    <g id="speed" stroke-width="11"><path d="M-60-50l-57-52M-90-9l-80-17M-89 35l-54 19"/></g>
+    <g id="star" fill="#ffce2f"><path d="M0-51Q3-5 41 0Q3 5 0 51Q-3 5-41 0Q-3-5 0-51Z"/></g>
+    <g id="stamp">
+      <path d="M-20-45Q-12-68-30-87A41 41 0 1 1 30-87Q12-68 20-45" class="red"/>
+      <rect x="-82" y="-49" width="164" height="49" rx="8" class="red"/>
+      <path d="M-82-9H82" stroke-width="15"/>
+    </g>
+    <g id="crate">
+      <path d="M-170-215H170V0H-170Z" class="box"/>
+      <path d="M-30-215H30V-155L13-164L0-155L-16-164L-30-155" class="paper fine"/>
+      <path d="M95-34h47m-37-15v-45l-10 12m10-12 10 12m15 33v-45l-10 12m10-12 10 12" class="thin"/>
+      <rect x="-142" y="-110" width="140" height="80" rx="3" class="cream fine"/>
+      <path d="M-123-89h96m-96 15h65m-65 19h24m10 0h8m12 0h32" class="thin"/>
+    </g>
+    <g id="crt">
+      <path d="M-248 145H248L277 239H-277Z" fill="#c6b294"/>
+      <rect x="-298" y="214" width="596" height="65" rx="13" class="cream"/>
+      <path d="M-205 246H34" stroke-width="13"/><circle cx="242" cy="245" r="12" fill="#56f095" class="fine"/>
+      <rect x="-320" y="-248" width="640" height="451" rx="54" fill="#d0bc99"/>
+      <rect x="-320" y="-248" width="618" height="433" rx="50" class="cream"/>
+      <rect x="-278" y="-206" width="551" height="345" rx="36" class="ink"/>
+      <path d="M153 162h16m17 0h16m17 0h16" class="thin"/>
+    </g>
+    <g id="office">
+      <path fill="#fff6e3" class="bare" d="M-800-800H4100V1650H-800Z"/>
+      <g stroke="#d7cdb9" stroke-width="8">
+        <path d="M-600 654H3710M-600 687H3710M-600 740H3710M-600 778H3710"/>
+        <path d="M-180-330H388V552H-180ZM-80 513V-330H348V513Z" fill="#fffdf7"/>
+        <path d="M-60-330H348V513H-60Z" fill="#bee1fa"/>
+        <path d="M-5 250L220 25m-180 270 70-70" stroke="white" stroke-width="35"/>
+        <path d="M-80 300H348M140 513V-330"/>
+        <path d="M-380 540H429v32H-380Z" fill="#fffdf7"/>
+        <rect x="1642" y="50" width="354" height="460" fill="#ede5d4"/>
+        <rect x="1672" y="80" width="294" height="397" fill="#fffdf7"/>
+        <path d="M1730 170h166m-166 54h133m-133 54h134" stroke-width="20"/>
+        <circle cx="1813" cy="381" r="46" fill="#f3bda5"/>
+      </g>
+    </g>
+    <g id="desk">
+      <path d="M-700 805H3940V1340H-700Z" fill="#ffc77b"/>
+      <path d="M-700 994H3940V1340H-700Z" fill="#dd8446"/>
+      <path d="M-700 1038H3940" class="fine"/>
+      <path d="M-50 919H166M115 942h78m1320-77h240m-134 22h48" stroke="#d38a4c" stroke-width="6"/>
+    </g>
+  </defs>
+
+  <g id="room" data-layout-allow-overflow>
+  <use href="#office" data-layout-allow-overflow/>
+  <!-- One articulated minister. Head origin is the centre of the hairline's top edge. -->
+  <g id="minister" transform="translate(1410 141)">
+    <g id="torso">
+      <path class="suit" d="M-135 418L-58 379H59L139 418L211 791Q0 836-211 791Z"/>
+      <path d="M-112 426L0 625L112 426Z" class="cream"/>
+      <path d="M0 438L51 489L24 635H-24L-51 489Z M-24 655H24V703H-24Z" class="red"/>
+      <path d="M-145 480L-179 696M145 480L179 696" class="thin"/>
+    </g>
+    <g id="arm">
+      <path id="sleeve" class="suit" d="M-116 459L-253 611L-171 656L-85 540"/>
+      <g id="hand" class="skin">
+        <path id="point" d="M30-42Q-3-62-44-44L-147-44Q-192-17-147-3L-70-2Q-88 16-65 27Q-66 48-40 49Q-28 68 20 57Q59 50 54 6Z"/>
+        <g id="fist">
+          <path d="M-57 15Q-70-40-26-52Q44-76 60-16Q79 43 23 58Q-45 75-57 15Z"/>
+          <path class="thin" d="M-31-13Q-52 7-25 43M-6-5Q-16 15 4 41"/>
+        </g>
+        <g id="mug">
+          <path d="M4-44H-95V68H4A49 49 0 1 0 4-44" fill="none" stroke-width="34"/>
+          <path d="M4-44H-95V68H4A49 49 0 1 0 4-44" fill="none" stroke-width="15" stroke="#fff"/>
+          <path class="white" d="M-163-87H-8V55Q-8 95-48 95H-123Q-163 95-163 55Z"/>
+          <path d="M-117 4H-54M-117 28H-88" stroke="#fb4325" stroke-width="16"/>
+          <path d="M-122-114q-22-21 0-40t0-47m52 87q-22-21 0-40t0-47" fill="none" stroke="#b28567" id="steam"/>
+        </g>
+      </g>
+    </g>
+    <path d="M145 473Q254 620 166 680" class="suit"/>
+    <g id="head">
+      <g class="skin">
+        <circle cx="-236" cy="275" r="61"/><circle cx="236" cy="275" r="61"/>
+        <path d="M-226 86H226L240 329Q252 462 139 462H-139Q-252 462-240 329Z"/>
+      </g>
+      <path d="M-231 240L-250 156Q-298 142-298 80Q-298 0-204 0H185L270 86L231 240V147H-231Z" fill="#101016"/>
+      <path id="fold" d="M185 0L270 86H199Q185 86 185 72Z" class="cream"/>
+      <g id="eyes"><path id="eyeL" class="cream fine"/><path id="eyeR" class="cream fine"/>
+        <g id="pupils" class="ink bare"><circle cx="-100" r="15"/><circle cx="100" r="15"/></g>
+        <path id="bags" d="M-161 316Q-98 368-37 316M37 316Q98 368 161 316" class="thin"/>
+      </g>
+      <g fill="#101016" stroke="none">
+        <rect id="browL" x="-172" y="182" width="143" height="34" rx="2"/>
+        <rect id="browR" x="29" y="182" width="143" height="34" rx="2"/>
+      </g>
+      <path id="mouth" d="M-24 378H24" fill="#511b21"/>
+      <path id="tongue" fill="#ed7762" stroke="none"/>
+    </g>
+  </g>
+  <use href="#desk" data-layout-allow-overflow/>
+  <g id="shipment">
+    <g id="parcel">
+      <ellipse cx="0" cy="15" rx="455" ry="33" fill="#ad6936" opacity=".45" stroke="none"/>
+      <path d="M-362-303H362V0H-362Z" fill="#864120"/>
+      <g id="pc">
+        <use href="#crt"/>
+        <rect x="-267" y="-195" width="529" height="324" rx="31" fill="#103636" stroke="none"/>
+        <g fill="#70ff98" stroke="none">
+          <path id="tick" d="M-220-35L-166 19L-74-86" stroke="#73ff96" fill="none" stroke-width="33" stroke-dasharray="220"/>
+          <text x="84" y="-53" class="center" style="fill:#adffc5;font-size:60px">BEI MIR</text>
+          <text x="84" y="27" class="center" style="fill:#adffc5;font-size:74px;letter-spacing:-4px">LÄUFT’S.</text></g>
+        <rect x="-268" y="-196" width="530" height="329" rx="30" fill="url(#scan)" stroke="none" opacity=".55"/>
+        <path id="glint" fill="#fff" opacity=".11" stroke="none" d="M-50-191H25L-114 119H-189Z"/>
+      </g>
+      <g id="lidL"><path d="M-360-304L-523-221L-455-121L-360-186Z" class="paper"/></g>
+      <g id="lidR"><path d="M360-304L523-221L455-121L360-186Z" class="paper"/></g>
+      <path d="M-362-303H362V0H-362Z" class="box"/>
+      <path d="M-358-298H358V-253H-358Z" fill="#d8944f" stroke="none"/>
+      <path d="M-255-301H-147V0H-255Z" class="paper fine"/>
+      <path d="M-333-70h47m-39-18v-59l-12 16m12-16 13 16m17 43v-59l-12 16m12-16 13 16" class="thin"/>
+      <g transform="translate(86 -156) rotate(-5)">
+        <rect width="435" height="212" x="-218" y="-106" class="cream fine"/>
+        <text id="address" x="-188" y="-46" class="note">AN DAS AMT</text>
+        <path d="M-187-15H-11m-176 23h133m-133 23h144m-144 32h109" class="thin"/>
+        <path d="M83-77h95v51H83Z" class="blue fine"/>
+        <path d="M106-50h49" stroke="white"/>
+        <g id="postmark" transform="rotate(-9)">
+          <rect x="-233" y="-62" width="466" height="127" rx="9" stroke="#d22e16" class="cream"/>
+          <text y="32" class="loud center" style="color:#d22e16;font-size:92px">PER POST.</text></g>
+      </g>
+    </g>
+    <g id="rubber"><use href="#stamp"/></g>
+    <g id="smack"><use href="#speed"/><use href="#speed" transform="scale(-1 1)"/></g>
+  </g>
+  <g id="fault">
+    <g id="fire">
+      <path d="M-238 104Q-356-20-302-211Q-280-142-196-101Q-225-273-51-393Q-88-233 57-227Q166-202 132-353Q336-222 261 86Z" fill="#ff3a20"/>
+      <path d="M-175 57Q-244-77-146-136Q-132-57-67-88Q32-127 0-212Q163-142 185-12L166 90Z" fill="#ffcc21" stroke="none"/>
+      <path d="M-241-258Q-282-315-214-362Q-188-292-241-258M207-356Q247-393 214-451Q167-414 207-356" class="red fine"/>
+    </g>
+    <use href="#crt"/>
+    <g id="error" stroke="#fd4023" stroke-width="54">
+      <path d="M-78-113L78 43M78-113L-78 43"/>
+    </g>
+    <g id="alarm"><use href="#speed" transform="translate(-315 -126)"/></g>
+  </g>
+  <g id="docker">
+    <ellipse cx="550" cy="889" rx="365" ry="38" fill="#945235" stroke="none" opacity=".42"/>
+    <g id="container">
+      <path d="M-315-287L-152-354H322L190-287Z" fill="#85cbff"/>
+      <path d="M190-287L322-354V-79L190 0Z" fill="#133b99"/>
+      <path d="M-315-287H190V0H-315Z" class="blue"/>
+      <path d="M-265-247V-40M-200-247V-40M-135-247V-40M-70-247V-40M-5-247V-40M60-247V-40M125-247V-40" stroke="#8cc7ff" stroke-width="17"/>
+      <path d="M230-284V-57M280-312V-87" stroke="#111833" stroke-width="11"/>
+      <path d="M-279-210H155V-77H-279Z" class="cream"/>
+      <text x="-61" y="-109" class="center loud" style="color:#1341be;font-size:99px">Docker</text>
+      <g id="shine"><use href="#star" transform="translate(-315 -313)"/><use href="#star" transform="translate(347 -381) scale(.8)"/></g>
+    </g>
+    <g id="cardboard" class="box">
+      <path d="M-336-246H336V0H-336Z"/>
+      <path d="M-336-246L-455-135H-116L0-246M336-246L455-135H116L0-246" class="paper"/>
+      <path d="M-48-141V0H48V-141" class="paper fine"/>
+    </g>
+  </g>
+  </g>
+  <g id="application" data-layout-allow-overflow>
+    <path d="M-200-150H2350V1320H-200Z" fill="#98d2ff" stroke="none"/>
+    <path d="M-150 880L2140 202V1360H-150Z" fill="#68b7fb" stroke="none"/>
+    <path d="M-150 880L2140 202V1360H-150Z" fill="url(#dots)" opacity=".18" stroke="none"/>
+    <g id="form">
+      <rect x="177" y="214" width="1096" height="664" rx="29" class="ink"/>
+      <rect x="149" y="182" width="1096" height="664" rx="29" class="cream"/>
+      <path d="M149 283V211Q149 182 178 182H1216Q1245 182 1245 211V283Z" class="white"/>
+      <circle cx="210" cy="230" r="13" class="red fine"/>
+      <circle cx="259" cy="230" r="13" class="box fine"/>
+      <circle cx="308" cy="230" r="13" class="blue fine"/>
+      <text x="696" y="246" style="font-size:38px" class="center">Faxamt</text>
+      <text x="237" y="463" class="loud" style="font-size:116px">Antrag 17-B</text>
+      <text x="239" y="559" style="font-size:64px">Abschaffung des Faxgeräts</text>
+      <rect x="237" y="643" width="529" height="113" rx="17" class="blue"/>
+      <text x="500" y="716" class="white center" style="font-size:50px">Digital einreichen</text>
+      <path id="pointer" d="M0 0L10 106L38 78L68 132L97 114L65 64L104 57Z" class="white"/>
+    </g>
+    <g transform="translate(1613 638)">
+      <path d="M-101-420H103V-228H-101Z" class="cream"/>
+      <circle cy="-349" r="10"/><circle cy="-300" r="10"/>
+      <g id="plug">
+        <path d="M22-354H89M22-301H89" stroke-width="18"/>
+        <path d="M-64-385H27V-269H-64Q-123-327-64-385Z" class="ink"/>
+      </g>
+      <path id="cable" stroke-width="19" fill="none"/>
+      <g id="fax">
+        <ellipse cy="201" rx="250" ry="22" stroke="none" opacity=".22"/>
+        <g id="sheet"><path d="M-53-71L-73-257L-27-242L19-257L67-242L114-257L162-242L190-70Z" class="white"/>
+          <path d="M-24-193H107M-20-150H79" class="fine"/>
+        </g>
+        <rect x="-227" y="-79" width="454" height="250" rx="33" fill="#dacfb6"/>
+        <rect x="-227" y="-100" width="454" height="231" rx="28" class="cream"/>
+        <rect x="-187" y="-57" width="203" height="61" rx="12" fill="#7aeaa5"/>
+        <path d="M51-50h27m29 0h27m29 0h27M51-7h27m29 0h27m29 0h27" stroke-width="20"/>
+        <path d="M-158 77h316" stroke-width="25"/>
+        <path d="M-181-102Q-238-178-161-202L-116-168H113L161-202Q238-178 181-102L116-90L95-121H-95L-116-90Z" class="suit"/>
+        <path d="M-150 173v26m300-26v26" stroke-width="27"/>
+      </g>
+    </g>
+  </g>
+  <g id="delivery" data-layout-allow-overflow>
+    <path d="M-500-400H2600V1400H-500Z" fill="#ffda59"/>
+    <path d="M-500 875H2570V1300H-500Z" class="cream"/>
+    <path d="M-60-120H1950V355H-60Z" fill="url(#dots)" opacity=".19" stroke="none"/>
+    <rect x="124" y="46" width="665" height="832" fill="#e29e55"/>
+    <path d="M173 879V97H739V879" class="cream"/>
+    <path d="M739 97L845 5V833L739 879Z" class="box"/>
+    <g id="porter">
+      <path d="M-100-128V-15H-11L-22-144M31-126L48-10H126L112-144" class="suit"/>
+      <path d="M-110-49Q0-60 1-3H-110ZM41-50Q174-46 171-3H39Z" class="ink"/>
+      <path d="M-123-339L-155-102H143L115-336Z" fill="#ff9234"/>
+      <path d="M-136-206H123V-165H-143Z" class="cream fine"/>
+      <path d="M-12-308V-104" class="fine"/>
+      <path d="M-118-317Q-188-295-188-169L-119-159Z" fill="#ff9234"/>
+      <circle cx="-158" cy="-134" r="38" fill="#bf7351"/>
+      <path d="M101-338L238-317L240-245L98-241" fill="#ff9234"/>
+      <circle cx="241" cy="-279" r="44" fill="#bf7351"/>
+      <g id="porterHead"><rect x="-171" y="-647" width="348" height="333" rx="123" fill="#c47a50"/>
+        <path d="M-173-464Q-149-358 19-386Q142-417 176-443Q191-287 22-290Q-181-276-173-464Z" class="suit"/>
+        <path d="M-189-534Q-203-710-30-703H35Q144-700 165-576L262-562Q316-515 178-526L-189-494Z" fill="#ff9525"/>
+        <path d="M-83-527L165-576" class="fine"/>
+        <rect x="-33" y="-664" width="112" height="68" rx="8" class="cream" transform="rotate(-8 23 -630)"/>
+        <path d="M-108-468L-5-483M50-490L132-505" stroke-width="21"/>
+        <circle cx="-24" cy="-439" r="11"/><circle cx="115" cy="-458" r="11"/>
+        <path d="M20-353L87-361" stroke="#fff4e1"/>
+        <path id="sweat" d="M-148-482Q-200-418-172-400Q-146-387-140-417Z" fill="#7cd3ff" class="fine"/>
+      </g>
+    </g>
+    <g id="trolley"><path d="M-558-325H-488V-73H526V-36H-522V-291H-558Z" fill="#8ea1b5"/>
+      <g id="load"><use href="#crate" x="-302" y="-75"/><use href="#crate" x="42" y="-75"/>
+        <use href="#crate" x="377" y="-75"/>
+        <use href="#crate" x="-256" y="-290"/><use href="#crate" x="88" y="-290"/>
+        <use href="#crate" x="402" y="-290"/>
+        <use href="#crate" x="-235" y="-505"/><use href="#crate" x="109" y="-505"/>
+        <use href="#crt" transform="translate(429 -695) rotate(8) scale(.63)"/>
+        <path d="M-135-798L-86-742L0-833" stroke="#65fa9c" stroke-width="36" fill="none" transform="translate(453 -242) scale(.62)"/>
+        <path d="M-298-712V-78M163-717V-78" stroke-width="38"/>
+        <path d="M-298-712V-78M163-717V-78" stroke="#ff4631" stroke-width="23"/>
+      </g>
+      <g transform="translate(-377 -24)"><g id="wheel"><circle r="49" class="suit"/><circle r="22" class="cream"/><path id="spoke" d="M-10 0H10"/></g>
+      <use href="#wheel" x="759"/></g>
+    </g>
+    <g id="rewind"><rect x="785" y="417" width="350" height="234" rx="48" class="ink"/>
+      <path d="M827 534L953 453V615ZM957 534L1083 453V615Z" class="white bare"/>
+    </g>
+  </g>
+  <g id="monday" data-layout-allow-overflow>
+    <path fill="#124bce" stroke="none" d="M-500-500H2500V1500H-500Z"/>
+    <path d="M-300 63L2100 1018M-300 1200L2123 154" stroke="#2862df" stroke-width="392" data-layout-ignore/>
+    <g id="calendar">
+      <rect x="-469" y="-282" width="975" height="650" rx="30" class="ink"/>
+      <rect x="-494" y="-317" width="975" height="650" rx="30" class="cream"/>
+      <path d="M-494-111V-287Q-494-317-464-317H451Q481-317 481-287V-111Z" class="red"/>
+      <path d="M-307-365V-260M307-365V-260" stroke-width="50"/>
+      <text y="-172" class="center white note" style="font-size:42px;letter-spacing:8px">AMTSKALENDER</text>
+      <text y="135" class="center loud" style="font-size:186px;letter-spacing:-12px">Montag</text>
+      <path d="M-339 213H339" class="fine"/>
+    </g>
+    <g id="inbox">
+      <path d="M-400-216H400V0H-400Z" class="ink"/>
+      <g id="letter" data-layout-allow-overlap>
+        <rect x="-303" y="-602" width="606" height="488" class="cream"/>
+        <text y="-444" class="loud center" style="font-size:102px">Antrag</text>
+        <text y="-309" class="center loud" style="font-size:126px;color:#ce2910">17-B</text></g>
+      <path d="M-435-235H-264L-200-172H200L264-235H435V31H-435Z" class="box"/>
+      <text y="-22" class="center loud" style="font-size:77px">EINGANG</text></g>
+  </g>
+</svg>
+<audio id="foley" class="clip" src="effekte.wav" data-start="0" data-duration="25" data-track-index="1"></audio>
+</div>
+<script src="motion.js"></script>
+</body>
+</html>

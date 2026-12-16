@@ -94,6 +94,24 @@ unter `.agents/skills/` installieren. Bestehende eigene Skills erhalten.
 Mit `npx hyperframes skills check --dir .agents/skills --json` die vier
 Einzelstatus prüfen. Für die npm-Befehle sind Codex-Skills optional.
 
+## EP-0001 · Versand
+
+Die [25-Sekunden-Vorschau](episodes/EP-0001/storyboard.md) verwendet die
+lokale ElevenLabs-Antwort mit Zeitmarken in `exports/EP-0001/take.json`.
+Sie liegt außerhalb von Git. Die Montage nutzt ausschließlich diese Probe.
+Aus dem Projektverzeichnis mit installierten Abhängigkeiten ausführen.
+
+```sh
+node episodes/EP-0001/versand.ts
+npx --no-install hyperframes check dist/ep-0001-versand --strict --no-cache
+npx --no-install hyperframes render dist/ep-0001-versand --experimental-fast-capture=false --no-best-effort --quality looks --workers 2 --fps 30 --output exports/EP-0001/Versand-Rohschnitt.mp4
+```
+
+Die separate `Versand.srt` und die Sprachprobe `Daniel.mp3` liegen neben dem Film.
+Ohne Aufnahme lässt sich die Bewegung mit vorläufigen Zeiten prüfen. Dazu im
+Ordner `episodes/EP-0001/scenes/versand` mit `node sound.ts` die Geräuschspur
+erzeugen und dort `npx --no-install hyperframes preview` starten.
+
 ## Technische Entscheidungen
 
 - [HyperFrames](https://hyperframes.heygen.com/quickstart) 0.10.46 ist eine
@@ -108,7 +126,6 @@ Einzelstatus prüfen. Für die npm-Befehle sind Codex-Skills optional.
   können je nach Rechner zu unterschiedlichen Pixeln und Dateigrößen führen.
 - [Rive Web](https://rive.app/docs/runtimes/web/web-js) erst nach einem Test
   mit reproduzierbaren Zeitsprüngen bewerten. [ElevenLabs](https://elevenlabs.io/docs/api-reference/text-to-speech/convert)
-  bleibt eine optionale Quelle für vorab erzeugtes Audio nach Freigabe von
+  liefert vorab erzeugtes Audio nach Freigabe von
   Stimme, Datenübertragung und Kosten. [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)
-  kommt bei Bedarf nach dem Export zum Einsatz. Diese drei Integrationen wurden
-  weder aktiviert noch praktisch getestet.
+  kommt bei Bedarf nach dem Export zum Einsatz.

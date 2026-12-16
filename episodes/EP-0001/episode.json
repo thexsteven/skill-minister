@@ -7,7 +7,7 @@
   "platforms": [
     "youtube"
   ],
-  "status": "script",
+  "status": "animation",
   "sources": [
     {
       "title": "Docker Learn · What is a container?",
@@ -78,7 +78,18 @@
       "url": "https://docs.docker.com/desktop/features/networking/"
     }
   ],
-  "scenes": [],
+  "scenes": [
+    {
+      "file": "scenes/versand/index.html",
+      "assets": [
+        "scenes/versand/motion.js",
+        "scenes/versand/style.css",
+        "scenes/versand/Inter-700.woff2",
+        "scenes/versand/OFL-inter.txt",
+        "scenes/versand/sound.ts"
+      ]
+    }
+  ],
   "publishedOn": null,
   "review": {
     "facts": false,

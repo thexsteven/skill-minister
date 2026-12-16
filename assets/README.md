@@ -14,6 +14,9 @@ vermerken. Bei offenen Rechten das Medium zurückstellen.
 | --- | --- | --- | --- |
 | [ruler.svg](../episodes/EP-0000/scenes/smoke/ruler.svg) | Direkt im Projekt gezeichnet, 16.12.2026 | Keine externen Bestandteile | Technischer Test |
 | [EP-0001 · Figuren und Thumbnails](../episodes/EP-0001/auswahl.md) | Sechs Entwürfe mit integrierter ChatGPT-Bildgenerierung am 16.12.2026. Eigene Textvorgaben, Figur 1 als Referenz für A bis C. Keine Medien fremder Kanäle im Bild. | Interne Entwürfe. Vor Veröffentlichung gewähltes Motiv und Nutzungsbedingungen prüfen. | Kreativauswahl |
+| [Versand · Inter 700](../episodes/EP-0001/scenes/versand/Inter-700.woff2) | [The Inter Project Authors](https://github.com/rsms/inter), aus HyperFrames 0.10.46, 16.12.2026 | [SIL OFL 1.1](../episodes/EP-0001/scenes/versand/OFL-inter.txt), unverändert mit Lizenz weitergeben. Kommerzielle Filme zulässig. | Beschriftung der Vorschau |
+| [Versand · Grafik und Ton](../episodes/EP-0001/scenes/versand/) | SVG nach Figur 1 und eigene Klangsynthese in sound.ts, 16.12.2026 | Keine externen Samples. Bildreferenz wie oben. | Vorschau |
+| [Versand · Daniel](../episodes/EP-0001/auswahl.md) | [ElevenLabs](https://elevenlabs.io/), Starter, 16.12.2026 | Freigegebene Einzelprobe im Projektkonto, lokal archiviert. Rechte vor Veröffentlichung prüfen. | Interne Sichtung |
 
 Git LFS ist vorerst inaktiv. Vor der ersten großen, dauerhaft benötigten
 Binärquelle Größe, Änderungshäufigkeit, [GitHub-Limits und Kosten](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage)

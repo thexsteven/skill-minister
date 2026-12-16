@@ -1,6 +1,6 @@
 # EP-0001 · Kreativauswahl
 
-**Empfehlung · Figur 1, Thumbnail A und Titel 1.** Der Paketwitz funktioniert
+**Freigegeben für EP-0001 sind Figur 1, Thumbnail A, Titel 1 und das [Skript](script.md).** Der Paketwitz funktioniert
 in den ersten fünf Sekunden auch ohne Docker-Vorkenntnisse. Mit A sieht man
 beide Rechner. Erst der Film verrät, wie der Entwickler das Problem gelöst hat.
 Wer die Behördenkomödie schon auf der Startseite versprechen möchte, nimmt C
@@ -45,13 +45,12 @@ und Z für Zusammenspiel mit dem Bild.
 | 9 | Docker – ein Image, zwei Container. Wo ist meine Datei? | B | 5 | 3 | 5 | 4 | 5 | 4 | Gute Wissenslücke für Leute, die das Vokabular bereits kennen. |
 | 10 | Deine App läuft. Beim Kollegen brennt’s. Zeit für Docker. | A | 4 | 4 | 5 | 4 | 4 | 3 | Das Feuer ist erkennbar überzeichnet. Titel und Bild erzählen denselben Witz. |
 
-## Sprechprobe zur Freigabe
+## Sprechprobe · Phase B
 
-Nur die ersten 284 Zeichen aus dem ersten Abschnitt. Ein Durchlauf über
+Für die einmalige Probe wurden die ersten 284 Zeichen auf Deutsch mit
 [ElevenLabs mit Zeitmarken](https://elevenlabs.io/docs/api-reference/text-to-speech/convert-with-timestamps)
-mit [Multilingual v2](https://elevenlabs.io/docs/overview/models) auf Deutsch.
-Vorgeschlagen ist eine männliche, natürliche, ruhige hochdeutsche Stimme mit
-trockenem Tonfall aus dem freigegebenen Konto. Kein Stimmklon. Vor Abruf
-Verfügbarkeit, konkreten Tarif und Voice-ID prüfen. Höchstens 300 vorhandene
-Credits, kein Nachkauf, kein automatischer zweiter Versuch. Volltext separat
-freigeben. Sprecherprobe und Rohdaten bleiben außerhalb von Git.
+und Multilingual v2 erzeugt. Teststimme Daniel – Steady Broadcaster,
+Geschwindigkeit 0,97, Stabilität 0,61, Ähnlichkeit 0,78, Stil 0.
+Das Starter-Konto verbuchte 114 von höchstens 300 genehmigten Credits.
+Kein Nachkauf und kein zweiter Versuch. Die Rohdaten bleiben lokal.
+Stimme und Vollaufnahme sind noch offen. [Sichtung der Vorschau](review.md#phase-b--versand).

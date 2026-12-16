@@ -12,6 +12,12 @@ Kontrolle.
 - Welche Silhouette, Mimik und Gesten sollen auch im kleinen Bild erkennbar sein?
 - Welche Sprache, Stimme und Ansprache passen zum Publikum?
 
-Erst nach der Auswahl die bestätigten Referenzen für Figur, Gestaltung und
-Tonalität hier verlinken. Die Farben, Schrift und Zahlen von EP-0000 dienen der
+## Freigegeben für EP-0001
+
+[Figur 1 · Der Aktenknick](../episodes/EP-0001/art/figur-1.png),
+[Thumbnail A und Titel 1](../episodes/EP-0001/auswahl.md) sowie die
+[Sprechfassung](../episodes/EP-0001/script.md) sind bestätigt.
+Daniel ist die Teststimme für die Vorschau.
+
+Die Farben, Schrift und Zahlen von EP-0000 dienen der
 Bildprüfung und haben keine Markenfreigabe.

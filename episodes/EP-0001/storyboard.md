@@ -1,23 +1,21 @@
-# EP-0001 · Bildregie vor der Auswahl
-
-Vorläufige Schnittpunkte für 1920 × 1080 bei 30 fps. Die [Sprechfassung](script.md)
-bestimmt die Reihenfolge. Die Abstände werden mit dem genehmigten Take neu
-gesetzt. Ruhige Stimme, nur ein bewegter Blickfang zur Zeit. Hintergrund wie
-ungebleichtes Antragspapier, schwarze Kontur, Rot für Stempel und Fehler,
-Blau für gemeinsame Technik. Die Figur bleibt bis zur Entscheidung austauschbar.
+# EP-0001 · Bildregie und Vorschau
 
 ## Eröffnung · 25 Sekunden
 
-| Zeit | Sprache | Aktion und Ton |
+Die Schnittpunkte folgen den Wortmarken der [Sprechprobe](auswahl.md).
+Figur 1 spielt vor cremefarbenem Papier. Rot kennzeichnet Stempel und Fehler,
+Blau die Technik. Der zweite Teil ab Sekunde 25 bleibt ein Plan.
+
+| Zeit in Sekunden | Sprache | Aktion und Ton |
 | --- | --- | --- |
-| 00:00–00:01,3 | „Bei mir läuft’s.“ | Extreme Nähe auf grünen Haken im Röhrenmonitor. Aus dem Off sagt der Minister den Satz ganz trocken. Beim letzten Wort reißt ein Streifen Paketband durchs Bild. |
-| 00:01,3–00:04,3 | „Deshalb … Rechner geschickt.“ | Schneller Rückzug durch zwei aufspringende Kartonlaschen. Der schwere Rechner landet auf dem Pult. Stempel hüpft hoch, der Kopf bleibt stehen. |
-| 00:04,3–00:06 | „Per Post.“ | Adressetikett auf dem Monitor. Kein Musikbett. Eine Augenbraue sinkt. Der Stempel fällt mit einem einzelnen Klack zurück ins Bild. |
-| 00:06–00:10 | „Da drauf … Faxgeräts.“ | Zoom auf den echten Antrag 17-B. Cursor nähert sich dem Knopf. Ein Fax zieht sich selbst den Stecker aus dem Bild. |
-| 00:10–00:14 | „Ich hätte den gern …“ | Fahrt über den Schreibtisch. Zweiter Bildschirm im selben Maßstab, rotes Kreuz, eine einzige grafische Flamme. Minister nimmt die Kaffeetasse aus der Gefahrenzone. |
-| 00:14–00:17,5 | „… Docker …“ | Aus dem leeren Karton faltet sich eine kleine blaue Box. Der Minister zeigt darauf. Kurzer Pappknick statt Logo-Intro. |
-| 00:17,5–00:20 | „Der Paketbote weiß es schon.“ | Vor der Tür wartet der Bote mit einer Sackkarre und einer Palette Rechner. Ein Rad quietscht nach. |
-| 00:20–00:25 | „Spulen wir …“ | Die Palette rollt rückwärts. Paketaufkleber wird Kalenderblatt Montag. Ein Blatt rutscht ins Fach „17-B“. |
+| 0–1,707 | „Bei mir läuft’s.“ | Grüner Haken auf dem Röhrenmonitor. Die Stimme kommt aus dem Off. |
+| 1,707–4,563 | „Deshalb … Rechner geschickt.“ | Rückzug zum Pult. Karton mit Rechner landet, der Stempel fliegt hoch. |
+| 4,563–5,979 | „Per Post.“ | Roter Abdruck quer über dem Etikett. Kurze Pause für die Pointe. |
+| 5,979–10,159 | „Da drauf … Faxgeräts.“ | Nachgezeichneter Antrag 17-B und Cursor auf dem Knopf. Das Fax zieht seinen Stecker. |
+| 10,159–13,317 | „Ich hätte den gern …“ | Rotes Kreuz, dann Feuer. Der Minister rettet den Kaffee. |
+| 13,317–17,113 | „Und du … Docker brauchen.“ | Der Minister zeigt auf den blauen Container. Das Wort „Docker“ fällt bei 15,801 s. |
+| 17,113–20 | „Der Paketbote weiß es schon.“ | Der Bote schiebt die Rechner ins Bild. Das Rad quietscht nach. |
+| 20–25 | Nur Geräusche und Schlussklang | Rücklauf, Kalenderblatt Montag. Antrag 17-B rutscht ins Eingangsfach. „Spulen wir …“ folgt erst mit der Vollaufnahme. |
 
 ## Weitere Bildwechsel · Zeitplan
 
