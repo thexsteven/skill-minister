@@ -46,7 +46,7 @@ starten, mit `npm run preview -- --status` prüfen und mit
 | --- | --- |
 | `npm run lint` | Biome für TypeScript und HyperFrames-Lint der Testszene |
 | `npm run typecheck` | Typprüfung ohne Ausgabe |
-| `npm test` | Positiv- und Negativfälle für Episoden |
+| `npm test` | Episoden, synthetische ElevenLabs-Zeitmarken und SRT-Export prüfen |
 | `npm run validate` | Alle episode.json, Verzeichnisnamen und deklarierten Szenen- und Assetdateien |
 | `npm run build` | TypeScript nach dist/ kompilieren |
 | `npm run check` | Alle obigen Prüfungen und strikter HyperFrames-Browsertest für EP-0000 |
