@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <defs>
+    <pattern id="ticks" width="20" height="24" patternUnits="userSpaceOnUse">
+      <path d="M1 0v12 M11 0v6" stroke="#90a6bc" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <path d="M40 72h560v12H40z M40 288h560v12H40z" fill="url(#ticks)"/>
+  <path d="M40 180h176m208 0h176" stroke="#536678" stroke-width="2"/>
+  <circle cx="320" cy="180" r="80" fill="none" stroke="#536678" stroke-width="2"/>
+</svg>
