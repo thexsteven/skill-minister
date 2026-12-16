@@ -71,7 +71,7 @@ Kein Audio, keine SRT, kein Film und keine Publikationsfreigabe in Phase A.
 - Offen bleiben die kreative Sichtung der Vorschau und die Freigabe der
   gesamten Sprachaufnahme. Keine Veröffentlichung.
 
-## Phase C · Vollständige Episode
+## Phase C · Erste Vollfassung mit Otto
 
 **Docker einfach erklärt – damit deine App auch woanders läuft**
 
@@ -79,7 +79,7 @@ EP-0001 · 16.12.2026 · 05:51 · Fassung zur kreativen Sichtung
 
 ### Aufnahme und Schnitt
 
-Die verbindliche Stimme ist Otto – Casual and Normal, ElevenLabs-ID
+Die erste Vollfassung verwendet Otto – Casual and Normal, ElevenLabs-ID
 `FTNCalFNG5bRnkkaP5Ug`. Eine deutsche Aufnahme mit Multilingual v2,
 Stabilität 0,61, Ähnlichkeit 0,78, Stil 0, Tempo 0,98, Speaker Boost aktiv.
 5.131 Zeichen einschließlich Absatzumbrüchen, 805 Wörter ohne Überschriften.
@@ -134,3 +134,56 @@ klingen bis zum Filmende aus. Die Rohantwort bleibt lokal außerhalb von Git.
 
 Keine Veröffentlichung oder Übertragung an GitHub. Die redaktionelle
 Endabnahme und Publikationsentscheidung liegen beim Creative Director.
+
+## Phase C · Neufassung mit Arne
+
+EP-0001 · 16.12.2026 · Kreative Abnahme offen
+
+### Entscheidung und Aufnahme
+
+Im Vergleich mit Torben und Christoph hat der Creative Director [Arne – Curious
+German Explainer](../../brand/identity.md) gewählt. Die drei Proben kosteten
+zusammen 459 Credits. Für die Vollfassung wurden die Einstellungen der
+Arne-Probe übernommen. Die Voice-ID lautet `h3fJkmTyJWLly2vQcTOA`.
+
+Die 5.131 Zeichen der freigegebenen Sprechfassung entsprechen 805 Wörtern.
+Die einmalige Vollaufnahme mit Zeitmarken kostete wie geschätzt 2.052 Credits.
+Die Antwort stimmt Zeichen für Zeichen mit dem Text ohne Überschriften überein.
+Die MP3 dauert 348,717 Sekunden. Rohantwort und Kostenbeleg liegen privat in
+`exports/EP-0001/arne/`. Die frühere Otto-Fassung bleibt separat erhalten.
+
+### Schnitt und Sichtung
+
+| Zeit | Befund |
+| --- | --- |
+| 00:00–00:24 | „Per Post“ und der Übergang vom Rücklauf zur Webseite folgen den neuen Wortmarken. Der erste Schiebeeffekt nach dem Vorspann liegt unmittelbar auf Wort 55. |
+| 01:39 und 01:49 | Die Layoutprüfung meldete eine Linie am Linux-Kernel. Die mittleren Heizungsrippen enden nun hinter den Schildrändern. Beschriftung in beiden Zoomstufen geprüft. |
+| 02:43–03:55 | Dockerfile, Build-Befehl, Startbefehl und Hostport in den Bildteilen gesichtet. Hörproben zu FROM, WORKDIR, docker run sowie den Ports 8181 und 8000. |
+| 04:14–05:12 | Der Compose-Auszug zeigt beide Dienste. Beim Neuerstellen bleibt der Beleg sichtbar. Bei 05:06,595 wurde das buchstabierte „U-P“ lokal durch Arnes „up“ ab 04:38,671 ersetzt. Ab 05:07,094 läuft die unveränderte Aufnahme weiter. |
+| 05:37–05:51 | Die Antwort nach dem Klick und der Schlussstempel sind lesbar. Die korrigierte Compose-Stelle und der Schluss mit Ausklang wurden im MP4 abgehört. |
+
+### Technische Prüfung der Arne-Fassung
+
+- Vollständige Dekodierung mit FFmpeg. 10.530 fortlaufende Frames mit
+  unterschiedlichen Prüfsummen bei 320 × 180 in Graustufen. H.264 in
+  1920 × 1080 bei 30 fps. Alle 13 Kapitel entsprechen der YouTube-Liste.
+  In beiden Browsersequenzen enthielt der Bereich der Antragsüberschrift
+  in allen 262 bzw. 152 Bildern dunkle Schriftpixel.
+- Bild und Ton beginnen bei null und dauern genau 351 Sekunden. AAC Stereo
+  mit 48 kHz, −16,1 LUFS integriert und −1,9 dBTP. Korrelation des dekodierten
+  Tons mit der Mischung ohne Zeitversatz 0,99994.
+- Die separate SRT enthält 134 Einträge mit höchstens zwei Zeilen und
+  39 Zeichen je Zeile. Die kürzeste Einblendung dauert 906 ms, die Spitze
+  liegt bei 20,9 Zeichen/s. Wortlaut und Startzeiten stimmen mit der
+  Aufnahme überein. Keine Überlappungen. FFmpeg hat die SRT eingelesen.
+- 20 Zeitpunkte in den fünf Szenen lieferten beim Sprung in umgekehrter
+  Reihenfolge pixelgleiche Bilder. Alle fünf strengen HyperFrames-Prüfungen
+  bestanden. Die zusätzliche Heuristik meldete fünf stumme Bildteile und
+  493 kurze Textzeiten. Die Mischung erfolgt nach dem Bildschnitt und
+  die SVG-Texte werden bei jedem Bild neu aufgebaut. Stichproben der
+  gerenderten Bildteile wurden gesichtet.
+- `npm run check` mit 17 Tests und `npm run smoke` bestanden. Biome und
+  strenge TypeScript-Prüfung auch für die drei betroffenen Episodenskripte
+  bestanden.
+
+Die persönliche Freigabe und die Entscheidung zur Veröffentlichung stehen aus.

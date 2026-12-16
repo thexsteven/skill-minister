@@ -8,17 +8,17 @@ Geht das auch kleiner? Wir verpacken eine Webseite mit Python in ein Docker-Imag
 
 00:00 Ein Rechner per Post
 00:18 Warum läuft es nur beim Entwickler?
-00:55 Was Docker verpackt
-01:27 Container und der gemeinsame Kernel
+00:54 Was Docker verpackt
+01:26 Container und der gemeinsame Kernel
 01:50 Image oder Container?
 02:25 Die erste Webseite
-02:45 Dockerfile Zeile für Zeile
-03:21 Image bauen und Container starten
-03:44 Port 8181 und Port 8000
-04:02 Den Container anhalten
-04:16 Zwei Dienste mit Docker Compose
-04:44 Volumes und der Testbeleg
-05:22 Was gehört wohin? Der letzte Klick
+02:43 Dockerfile Zeile für Zeile
+03:19 Image bauen und Container starten
+03:42 Port 8181 und Port 8000
+04:00 Den Container anhalten
+04:14 Zwei Dienste mit Docker Compose
+04:42 Volumes und der Testbeleg
+05:21 Was gehört wohin? Der letzte Klick
 
 ## Zum Nachbauen
 
@@ -51,4 +51,4 @@ docker run -d --rm --name faxamt -p 127.0.0.1:8181:8000 sm-fax:1
 - [Docker Compose](https://docs.docker.com/compose/)
 - [Volumes und Sicherungen](https://docs.docker.com/engine/storage/volumes/)
 
-Sprecherstimme mit ElevenLabs erzeugt. Die Geschichte um das Faxamt ist erfunden.
+Sprecherstimme mit ElevenLabs erzeugt (Arne). Die Geschichte um das Faxamt ist erfunden.

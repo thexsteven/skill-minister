@@ -96,8 +96,8 @@ Einzelstatus prüfen. Für die npm-Befehle sind Codex-Skills optional.
 
 ## EP-0001 · Vollständige Folge
 
-Die [Standardstimme](brand/identity.md) ist Otto. Für den lokalen Schnitt
-wird die vorhandene Antwort mit Zeitmarken in `exports/EP-0001/otto.json`
+Die [Standardstimme](brand/identity.md) ist Arne. Für den lokalen Schnitt
+wird die vorhandene Antwort mit Zeitmarken in `exports/EP-0001/arne/arne.json`
 benötigt. Sie ist privat und im Git-Verlauf nicht enthalten. Die folgenden
 Befehle erzeugen keine neue Sprachaufnahme. In PowerShell im Projektstamm
 mit lokal installiertem HyperFrames ausführen.
@@ -106,10 +106,10 @@ mit lokal installiertem HyperFrames ausführen.
 node episodes/EP-0001/film.ts
 if ($LASTEXITCODE) { throw "Montage prüfen" }
 foreach ($i in 0..4) {
-  $dir = "dist/faxamt-$i"
+  $dir = "dist/arne-faxamt-$i"
   npx --no-install hyperframes check $dir --strict --no-cache
   if ($LASTEXITCODE) { throw "Szene $i prüfen" }
-  npx --no-install hyperframes render $dir --experimental-fast-capture=false --no-best-effort --quality looks --workers 5 --fps 30 --output "exports/EP-0001/teil$i.mp4"
+  npx --no-install hyperframes render $dir --experimental-fast-capture=false --no-best-effort --quality looks --workers 6 --fps 30 --output "exports/EP-0001/arne/teil$i.mp4"
   if ($LASTEXITCODE) { throw "Bildteil $i prüfen" }
 }
 node episodes/EP-0001/master.ts
@@ -118,8 +118,8 @@ node episodes/EP-0001/master.ts
 `film.ts` verbindet die Szene Versand mit den weiteren Einstellungen in
 `film.js`. Die fünf Bildteile sind stumm. `master.ts` prüft die Bildanzahl,
 schneidet die Sprachspur, mischt die Effekte und setzt die Kapitel.
-Die Dateien `EP-0001-Docker.mp4`, `Otto.wav` und `Otto.srt` liegen danach
-unter `exports/EP-0001/`. [Storyboard](episodes/EP-0001/storyboard.md),
+Die Dateien `EP-0001-Docker-Arne.mp4`, `Arne.wav` und `Arne.srt` liegen danach
+unter `exports/EP-0001/arne/`. [Storyboard](episodes/EP-0001/storyboard.md),
 [Sichtung](episodes/EP-0001/review.md) und [YouTube-Text](episodes/EP-0001/youtube.md)
 gehören zur Folge.
 

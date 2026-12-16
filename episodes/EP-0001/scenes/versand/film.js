@@ -139,7 +139,12 @@ window.episode = time => {
       b(i?201:198,.64));
     const pipe = repeat(2,i=>group(i?1373:547,574,path("M0 0V195","none",34)+
       path("M0 0V195","none",18,red)+circle(0,175*(1-((time*.8+i*.5)%1)),21,yellow,6),heat));
-    const heater=repeat(15,i=>rect(431+i*71,701,61,195,cream,30,7));
+    const heater=repeat(15,i=>{
+      const x=431+i*71;
+      if (i<3 || i>11) return rect(x,701,61,195,cream,30,7);
+      // Die mittleren Rippen enden hinter dem oberen und unteren Schildrand.
+      return rect(x,701,61,49,cream,24,7)+rect(x,844,61,52,cream,24,7);
+    });
     const home=rect(115,79,1690,912,"#f4af64",18)+room(547,0)+room(1373,1)+pipe+
       group(960,795,group(-960,-795,heater)+tag(0,0,kernel<.5?"Heizung":"Linux-Kernel",640,69,ink),heat);
     frame=bg(vm>.5?blue:sky)+group(960,540-84*vm,group(-960,-540,home),1-.26*vm)+

@@ -1,9 +1,9 @@
 import { execFileSync } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";
 
-const out = "exports/EP-0001";
+const out = "exports/EP-0001/arne";
 const { spans, cuts }: { spans: number[][]; cuts: number[] } =
-  JSON.parse(readFileSync(`${out}/otto-zeit.json`, "utf8"));
+  JSON.parse(readFileSync(`${out}/arne-zeit.json`, "utf8"));
 const chapterWords = [0, 45, 128, 198, 249, 333, 378, 460, 515, 557, 592, 655, 747];
 const titles = ["Ein Rechner per Post", "Warum läuft es nur beim Entwickler?",
   "Was Docker verpackt", "Container und der gemeinsame Kernel", "Image oder Container?",
@@ -29,19 +29,19 @@ const files = cuts.slice(1).map((last, i) => {
 });
 writeFileSync(`${out}/teile.txt`, `${files.join("\n")}\n`);
 execFileSync(process.execPath, ["episodes/EP-0001/scenes/versand/sound.ts",
-  `${out}/otto-zeit.json`, `${out}/geraeusche.wav`]);
-// Otto sprach das zweite „up“ als „U-P“ aus. Dasselbe Wort aus dem
+  `${out}/arne-zeit.json`, `${out}/geraeusche.wav`]);
+// Arne sprach das zweite „up“ als „U-P“ aus. Dasselbe Wort aus dem
 // ersten Compose-Befehl einsetzen, den Beginn von „erzeuge“ unverändert lassen.
-execFileSync("ffmpeg", ["-y", "-v", "error", "-i", `${out}/Otto-original.mp3`,
+execFileSync("ffmpeg", ["-y", "-v", "error", "-i", `${out}/Arne-original.mp3`,
   "-filter_complex", "[0:a]aresample=48000,asplit=3[a][b][c];" +
-  "[a]atrim=end=307.695,afade=t=out:st=307.682:d=0.013[first];" +
-  "[b]atrim=start=280.328:end=280.608,asetpts=PTS-STARTPTS,afade=t=in:d=0.009," +
-  "afade=t=out:st=0.263:d=0.017,volume=1.4dB,apad=whole_dur=0.525[up];" +
-  "[c]atrim=start=308.22,asetpts=PTS-STARTPTS,afade=t=in:d=0.012[last];" +
-  "[first][up][last]concat=n=3:v=0:a=1", "-c:a", "pcm_s16le", `${out}/Otto.wav`]);
-execFileSync("ffmpeg", ["-y", "-v", "error", "-i", `${out}/Otto.wav`,
+  "[a]atrim=end=306.595,afade=t=out:st=306.582:d=0.013[first];" +
+  "[b]atrim=start=278.671:end=278.870,asetpts=PTS-STARTPTS,afade=t=in:d=0.005," +
+  "afade=t=out:st=0.194:d=0.005,volume=1dB,apad=whole_dur=0.499[up];" +
+  "[c]atrim=start=307.094,asetpts=PTS-STARTPTS,afade=t=in:d=0.012[last];" +
+  "[first][up][last]concat=n=3:v=0:a=1", "-c:a", "pcm_s16le", `${out}/Arne.wav`]);
+execFileSync("ffmpeg", ["-y", "-v", "error", "-i", `${out}/Arne.wav`,
   "-i", `${out}/geraeusche.wav`, "-filter_complex",
-  "[0:a]aresample=48000,pan=stereo|c0=c0|c1=c0,volume=5.8dB[voice];" +
+  "[0:a]aresample=48000,pan=stereo|c0=c0|c1=c0,volume=7.8dB[voice];" +
   "[1:a]volume=-5dB[fx];[voice][fx]amix=inputs=2:duration=longest:normalize=0," +
   "alimiter=limit=0.78:level=0:latency=1", "-c:a", "pcm_s16le", `${out}/Mix.wav`]);
 execFileSync("ffmpeg", ["-y", "-v", "error", "-xerror", "-f", "concat", "-safe", "1",
@@ -49,5 +49,5 @@ execFileSync("ffmpeg", ["-y", "-v", "error", "-xerror", "-f", "concat", "-safe",
   "-map", "0:v:0", "-map", "1:a:0", "-map_chapters", "2", "-metadata", "artist=Skill Minister",
   "-metadata", `title=${JSON.parse(readFileSync("episodes/EP-0001/episode.json", "utf8")).title}`,
   "-metadata:s:a:0", "language=deu", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k",
-  "-movflags", "+faststart", `${out}/EP-0001-Docker.mp4`]);
+  "-movflags", "+faststart", `${out}/EP-0001-Docker-Arne.mp4`]);
 console.log("Master mit", end, "Sekunden und", titles.length, "Kapiteln");

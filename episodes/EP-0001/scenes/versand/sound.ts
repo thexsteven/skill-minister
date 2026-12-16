@@ -5,13 +5,14 @@ import { readFileSync } from "node:fs";
 const rate = 48000;
 const take: { anchors: number[]; spans: number[][]; cuts?: number[] } | null =
   process.argv[2] ? JSON.parse(readFileSync(process.argv[2], "utf8")) : null;
-const samples = new Float32Array((take?.cuts ? 351 : 25) * rate * 2);
+const samples = new Float32Array((take?.cuts ? take.cuts[take.cuts.length - 1] / 30 : 25) * rate * 2);
 const beats = [0, 1.32, 4.3, 6, 8.52, 10.12, 14, 16, 17.55, 20, 25];
 const times: number[] = take?.anchors ?? beats;
+let opening = true;
 let seed = 1702;
 function cue(at: number) {
   const i = beats.findIndex(b => b > at);
-  if (i < 1) return at;
+  if (!opening || i < 1) return at;
   return times[i - 1] + ((at - beats[i - 1]) / (beats[i] - beats[i - 1])) * (times[i] - times[i - 1]);
 }
 
@@ -110,6 +111,7 @@ effect(23.19, 1, 0.042, 1112, 1112, 0, -0.07);
 // Der Vorspann benutzt weiterhin seine eigenen Anker. Danach liegen alle
 // Geräusche direkt auf den Wortmarken des vollständigen Takes.
 if (take?.cuts) {
+  opening = false;
   const at = (i: number) => take.spans[i][0];
   const bell = (t: number, hz: number, pan = 0) => {
     effect(t, 0.48, 0.087, hz, hz * 0.999, 0, pan);
@@ -150,7 +152,7 @@ if (take?.cuts) {
   }
   // Ein einzelnes Faxzeichen, dann Platz für die Antwort und den Schlussstempel.
   effect(at(784) - 0.27, 0.16, 0.061, 1295, 1295);
-  for (const [i, hz] of [440, 554.37, 659.25, 880].entries()) bell(349.42 + i * 0.14, hz);
+  for (const [i, hz] of [440, 554.37, 659.25, 880].entries()) bell(take.spans[804][1] + 0.1 + i * 0.14, hz);
 }
 execFileSync("ffmpeg", ["-v", "error", "-y", "-f", "f32le", "-ar", String(rate),
   "-ac", "2", "-i", "pipe:0", "-c:a", "pcm_s16le", process.argv[3] ?? "effekte.wav"],

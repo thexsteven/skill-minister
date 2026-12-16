@@ -8,7 +8,7 @@ Per Post.
 
 Da drauf läuft der Antrag zur Abschaffung des Faxgeräts. Ich hätte den gern auf meinem eigenen Rechner. Und du wirst gleich verstehen, warum wir dafür Docker brauchen. Der Paketbote weiß es schon.
 
-## 00:18–00:55 · Das fehlende Stück
+## 00:18–00:54 · Das fehlende Stück
 
 Spulen wir kurz zurück. Montagmorgen. Ich beauftrage unseren Entwickler, eine Webseite zu bauen. Eine Überschrift, ein Knopf. Er fragt, ob wir dafür Kubernetes brauchen. Ich sage, wir probieren’s erst mal mit dem Knopf.
 
@@ -16,7 +16,7 @@ Mittags schickt er mir die Dateien. Ich soll den Webserver starten. Der liefert 
 
 Ich rufe ihn an. „Bei mir läuft’s.“ Am Dienstag kommt das Paket.
 
-## 00:55–01:50 · Die WG
+## 00:54–01:50 · Die WG
 
 Jetzt könnte ich Python installieren. Bei dieser winzigen Seite ist das tatsächlich eine vernünftige Idee. Aber nächste Woche kommt die zweite Anwendung. Die braucht eine andere Python-Version und vier zusätzliche Bibliotheken. Und am Freitag soll das Ganze auf dreißig Rechnern laufen.
 
@@ -34,7 +34,7 @@ Pass auf. Ich lege in Zimmer eins eine Akte auf den Tisch. Liegt die jetzt auch 
 
 Nein. Jeder Container hat seine eigene beschreibbare Schicht. Das Image bleibt, wie es ist. Am nächsten kompatiblen Rechner können wir dasselbe Image wieder benutzen.
 
-## 02:25–03:21 · Der Bauantrag
+## 02:25–03:19 · Der Bauantrag
 
 Wir bauen so ein Image jetzt selbst. Wenn du mitmachst, starte Docker Desktop mit Linux-Containern. Leg einen leeren Ordner an. Du brauchst erst mal zwei Dateien. Die erste heißt index Punkt HTML. Das ist unser Antrag mit dem Knopf. Den drücken wir ganz zum Schluss.
 
@@ -44,7 +44,7 @@ Mit FROM nehmen wir ein fertiges Image, in dem Python schon installiert ist. WOR
 
 CMD sagt, was später beim Start passieren soll. Python startet einen kleinen Webserver auf Port achttausend.
 
-## 03:21–04:02 · Dein erster Container
+## 03:19–04:00 · Dein erster Container
 
 Öffne im Ordner ein Terminal. Die erste Zeile baut das Image. Hinter dem Minus t steht unser Name mit der Versionsmarke eins. Der Punkt am Ende meint den aktuellen Ordner. Ja, der gehört dazu.
 
@@ -54,7 +54,7 @@ Und diese Zahlen? Ganz links steht die Adresse deines eigenen Rechners. Dein Bro
 
 Ruf die eingeblendete Adresse im Browser auf. Da ist dein Antrag.
 
-## 04:02–04:44 · Zwei Schalter
+## 04:00–04:42 · Zwei Schalter
 
 Lass den Finger vom Knopf. Wir brauchen noch ein Archiv.
 
@@ -66,7 +66,7 @@ Die KI hat noch Redis vorgeschlagen. Ich hab gefragt, wofür. Jetzt entschuldigt
 
 Docker Compose up mit Minus d startet beide Dienste im Hintergrund.
 
-## 04:44–05:22 · Die Aktenprobe
+## 04:42–05:21 · Die Aktenprobe
 
 Erinnerst du dich an die Akte in Zimmer eins? Wenn wir den Container entfernen, ist seine Schreibschicht weg. Fürs Archiv haben wir deshalb ein Volume eingerichtet. Das ist ein eigener Speicher, hier im Ordner Akten eingebunden.
 
@@ -76,7 +76,7 @@ Siebzehn B. Immer noch da.
 
 Löschst du allerdings den Beleg selbst, ist er auch im Volume weg. Für den Fall brauchst du ein separates Backup.
 
-## 05:22–05:51 · Der letzte Klick
+## 05:21–05:51 · Der letzte Klick
 
 Das Dockerfile ist die Anleitung. Das Image ist das Paket. Daraus starten wir Container. Compose organisiert die Dienste. Das Volume behält die Akten.
 

@@ -3,24 +3,24 @@ import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { toSrt } from "../../scripts/captions.ts";
 import { words } from "../../scripts/elevenlabs-timing.ts";
 
-// Lokaler Schnitt des einmal aufgenommenen Otto-Takes. Kein Netzaufruf.
+// Lokaler Schnitt des einmal aufgenommenen Arne-Takes. Kein Netzaufruf.
 const ep = "episodes/EP-0001";
 const src = `${ep}/scenes/versand`;
-const out = "exports/EP-0001";
-const input = JSON.parse(readFileSync(`${out}/otto.json`, "utf8"));
+const out = "exports/EP-0001/arne";
+const input = JSON.parse(readFileSync(`${out}/arne.json`, "utf8"));
 const chapters = readFileSync(`${ep}/script.md`, "utf8").replaceAll("\r", "")
   .split("\n## ").slice(1).map(s => s.slice(s.indexOf("\n")).trim());
 if (chapters.join("\n\n") !== input.alignment.characters.join("")) throw Error("Falscher Take");
-writeFileSync(`${out}/Otto-original.mp3`, Buffer.from(input.audio_base64, "base64"));
+writeFileSync(`${out}/Arne-original.mp3`, Buffer.from(input.audio_base64, "base64"));
 const seconds = Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration",
-  "-of", "csv=p=0", `${out}/Otto-original.mp3`]));
+  "-of", "csv=p=0", `${out}/Arne-original.mp3`]));
 const list = words(input.alignment, seconds * 1000);
 const spans = list.map(w => [w.startMs / 1000, w.endMs / 1000]);
-if (list.length !== 805 || seconds > 350 || seconds < 349) throw Error("Schnitt überprüfen");
+if (list.length !== 805 || Math.abs(seconds - 348.717) > 0.05) throw Error("Schnitt überprüfen");
 const anchors = [0, ...[3, 11, 13, 21, 22, 30, 38, 40, 45, 54].map(i => spans[i][0])];
 const cuts = [0, 128, 333, 557, 747].map(i => Math.round(spans[i][0] * 30));
-cuts.push(351 * 30);
-writeFileSync(`${out}/otto-zeit.json`, JSON.stringify({ spans, anchors, cuts }));
+cuts.push(Math.round(seconds + 2) * 30);
+writeFileSync(`${out}/arne-zeit.json`, JSON.stringify({ spans, anchors, cuts }));
 
 // Jeweils einen Satz an gut lesbaren Wortgrenzen in bis zu zwei Zeilen teilen.
 const cues = [];
@@ -38,16 +38,16 @@ for (let i = 0; i < list.length;) {
     if (breaks.length) line = `${line.slice(0, breaks[0])}\n${line.slice(breaks[0] + 1)}`;
   }
   const startMs = list[i].startMs;
-  const endMs = Math.min(list[end]?.startMs ?? 350500, Math.max(startMs + 960, list[end - 1].endMs + 200));
+  const endMs = Math.min(list[end]?.startMs ?? cuts[cuts.length - 1] / 30 * 1000, Math.max(startMs + 960, list[end - 1].endMs + 200));
   cues.push({ startMs, endMs, text: line, review: [] });
   i = end;
 }
-writeFileSync(`${out}/Otto.srt`, toSrt(cues));
+writeFileSync(`${out}/Arne.srt`, toSrt(cues));
 console.log(seconds, "s", list.length, "Wörter", cues.length, "Untertitel", cuts);
 
 // Bild in fünf framegenauen Teilen. Ton wird erst am Ende durchgängig angelegt.
 for (let i = 0; i + 1 < cuts.length; i++) {
-  const dst = `dist/faxamt-${i}`;
+  const dst = `dist/arne-faxamt-${i}`;
   mkdirSync(dst, { recursive: true });
   for (const file of ["Inter-700.woff2", "JetBrainsMono-700.woff2", "OFL-inter.txt",
     "OFL-jetbrains-mono.txt", "style.css", "motion.js", "film.js", "vor.png", "nach.png"]) {
