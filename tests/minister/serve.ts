@@ -1,0 +1,31 @@
+import { readFile } from "node:fs/promises";
+import { createServer } from "node:http";
+import { extname } from "node:path";
+
+const mime: Record<string, string> = {
+  ".html": "text/html; charset=utf-8",
+  ".mjs": "text/javascript",
+  ".js": "text/javascript",
+  ".woff2": "font/woff2",
+  ".wav": "audio/wav",
+  ".vtt": "text/vtt",
+  ".wasm": "application/wasm",
+  ".riv": "application/octet-stream",
+};
+
+export const server = createServer(async (req, res) => {
+  const path = req.url === "/" ? "/playground.html" : req.url ?? "";
+  if (/^\/(?:assets\/)?[\w.-]+$/.test(path) && mime[extname(path)]) {
+    try {
+      const file = await readFile(`dist/minister${path}`);
+      res.writeHead(200, { "Content-Type": mime[extname(path)], "Cache-Control": "no-store" });
+      res.end(file);
+      return;
+    } catch { /* Nicht erzeugte Medien liefern HTTP 404. */ }
+  }
+  res.writeHead(404).end();
+});
+
+if (import.meta.main) {
+  server.listen(4177, "127.0.0.1", () => console.log("http://127.0.0.1:4177/"));
+}

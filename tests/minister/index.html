@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1920, height=1080">
+  <title>Skill Minister · Vom Image zum Container</title>
+  <style>
+    @font-face { font-family: Inter; font-weight:700; src:url(assets/Inter-700.woff2) }
+    @font-face { font-family: Mono; font-weight:700; src:url(assets/JetBrainsMono-700.woff2) }
+    body { margin:0 }
+    #root { position:relative; width:1920px; height:1080px; overflow:hidden; background:#fff9eb; color:#152641; font:700 40px Inter,sans-serif }
+    #actor { position:absolute; width:1302px; height:900px; top:95px; left:-18px }
+    #lesson { position:absolute; top:148px; left:1080px; width:678px }
+    #lesson small { font:700 30px Mono,monospace; color:#265697; letter-spacing:4px }
+    h1 { font-size:76px; letter-spacing:-5px; line-height:1.04; margin:21px 0 46px }
+    .item { position:relative; display:flex; align-items:center; gap:20px; height:104px; padding:0 30px; margin-bottom:16px; border:5px solid #152641; border-radius:17px; box-shadow:0 7px 0 #152641; background:#ffcb6e }
+    .item:nth-child(4) { background:#bad7ff }
+    .item:nth-child(5) { background:#95dfcf }
+    svg { width:58px; height:58px; fill:none; stroke:currentColor; stroke-width:3.2; stroke-linecap:round; stroke-linejoin:round }
+    #run { position:absolute; right:0; bottom:-110px; background:#152641; color:#fff9eb; border-radius:50px; display:flex; gap:20px; align-items:center; font-size:37px; padding:17px 36px }
+    #run::before { content:""; width:21px; height:21px; background:#92efbd; border-radius:50% }
+    #track { position:absolute; left:210px; top:998px; width:1500px; height:12px; background:#dfd9cf; border-radius:6px; overflow:hidden }
+    #progress { background:#265697; width:100%; height:100%; transform-origin:left }
+  </style>
+</head>
+<body>
+  <div id="root" data-composition-id="minister" data-no-timeline data-width="1920" data-height="1080" data-start="0" data-duration="10" data-fps="30">
+    <canvas id="actor" data-layout-allow-overflow width="2460" height="1700" aria-label="Skill Minister"></canvas>
+    <section id="lesson">
+      <small>DOCKER / 01</small>
+      <h1>Ein Image packen</h1>
+      <div class="item"><svg aria-hidden="true" viewBox="0 0 48 48"><path d="M16 12 4 24l12 12M32 12l12 12-12 12M28 6l-8 36"/></svg>Anwendung</div>
+      <div class="item"><svg aria-hidden="true" viewBox="0 0 48 48"><rect x="3" y="6" width="42" height="36" rx="6"/><path d="m11 17 7 7-7 7m13 0h11"/></svg>Passende Python-Version</div>
+      <div class="item"><svg aria-hidden="true" viewBox="0 0 48 48"><path d="M4 13V8h16l5 6h17v24H4V13Zm0 7h38"/></svg>Benötigte Dateien</div>
+      <div id="run">Container läuft</div>
+    </section>
+    <div id="track"><div id="progress"></div></div>
+    <audio id="arne" class="clip" src="assets/arne.wav" data-start="0" data-duration="10" data-track-index="1"><track kind="captions" srclang="de" src="assets/arne.vtt"></audio>
+    <!-- impacts -->
+  </div>
+  <script>
+    const cues = /* cues */[];
+    const mouths = /* mouths */[];
+    async function setup() {
+      const [{load}, {poseAt}] = await Promise.all([import("./assets/load.js"), import("./assets/minister.js")]);
+      const actor = await load(document.getElementById("actor"));
+      const cards = [...document.querySelectorAll(".item"), document.getElementById("run")];
+      function draw(seconds) {
+        const f = Math.max(0, Math.min(299, Math.floor(seconds * 30 + 1e-6)));
+        const body = poseAt(f, cues).body;
+        const segment = body < 96 ? "explain" : body < 168 ? "point_right" : "explain";
+        const offset = body < 96 ? 0 : body < 168 ? 96 : 168;
+        actor.draw(f, { body: segment, offset, mouth: mouths[f], blink: (f + 48) % 99, cues });
+        cards.forEach((card, i) => {
+          const u = Math.max(0, Math.min(1, (f - [10,103,158,219][i]) / 14));
+          card.style.opacity = u;
+          card.style.transform = `translateY(${45 * (1-u)**3}px)`;
+        });
+        document.getElementById("progress").style.transform = `scaleX(${(f + 1) / 300})`;
+      }
+      draw(0);
+      return draw;
+    }
+    let draw;
+    const ready = setup().then(fn => { draw = fn; return fn; });
+    window.__hf ??= {};
+    window.__hf.buildReady ??= {};
+    window.__hf.buildReady.minister = ready;
+    window.addEventListener("hf-seek", ({ detail }) => {
+      if (draw) draw(detail.time);
+      else detail.waitUntil(ready.then(fn => fn(detail.time)));
+    });
+  </script>
+</body>
+</html>

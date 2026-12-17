@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skill Minister · Character Playground</title>
+  <style>
+    @font-face { font-family: Inter; src:url(assets/Inter-700.woff2); font-weight:700 }
+    @font-face { font-family: Mono; src:url(assets/JetBrainsMono-700.woff2) }
+    * { box-sizing:border-box }
+    :root { --ink:#192331; --blue:#244eca; --line:#d8dee8; --mist:#f5f7fb }
+    body { margin:0; color:var(--ink); font:15px "Segoe UI",sans-serif; background:var(--mist) }
+    header,footer,.row { display:flex; align-items:center; gap:12px }
+    header { height:70px; padding:0 28px; border-bottom:1px solid var(--line); background:white }
+    b,h2,strong { font:700 16px Inter,sans-serif; letter-spacing:-.03em }
+    header b { font-size:19px }
+    header span { border-left:1px solid var(--line); padding-left:16px; color:#576478 }
+    header em { margin-left:auto; font:12px Mono,monospace; color:#38745c }
+    main { display:grid; grid-template-columns:244px minmax(0,1fr) 276px; height:calc(100dvh - 70px); min-height:580px }
+    aside { padding:24px 20px; overflow:auto; background:white }
+    aside:first-child { border-right:1px solid var(--line) }
+    aside:last-child { border-left:1px solid var(--line) }
+    h2 { margin:0 0 16px; font-size:17px }
+    small,output,code { font:12px Mono,monospace; color:#576478 }
+    small { display:block; font-size:11px; text-transform:uppercase; letter-spacing:.09em; margin:18px 0 8px }
+    button,select { font:inherit; border:1px solid var(--line); color:inherit; background:white; padding:9px 10px; border-radius:8px; cursor:pointer }
+    aside select { width:100% }
+    button:hover,select:hover { background:#f0f3fb }
+    button:focus-visible,select:focus-visible { outline:3px solid #ecaf45 }
+    #list button { display:flex; align-items:center; width:100%; border:0; height:clamp(31px,4.7vh,46px); text-align:left; font-weight:500; gap:12px }
+    #list span { font:11px Mono,monospace; opacity:.72 }
+    #list button[aria-pressed=true] { color:#1e46bf; background:#e9efff; font-weight:700 }
+    #list button[aria-pressed=true]::after { content:""; margin-left:auto; border:5px solid var(--blue); border-radius:100% }
+    section { display:grid; grid-template-rows:1fr 76px; min-height:0 }
+    #stage { position:relative; overflow:hidden; background:radial-gradient(#bac7da 0.8px,transparent 1px) center / 20px 20px }
+    #title { z-index:1; position:absolute; top:19px; left:22px; background:white; border:1px solid var(--line); border-radius:6px; padding:6px 12px; color:var(--blue) }
+    canvas { position:absolute; top:50%; left:50%; transform:translate(-30.6%,-50%); height:90%; max-height:min(72vw, calc((100vw - 530px) * 1.07)) }
+    canvas.wide { transform:translate(-50%,-50%); max-height:calc((100vw - 530px) * .69) }
+    footer { padding:12px 20px; background:white; border-top:1px solid var(--line) }
+    #play { color:white; background:var(--blue); width:44px; height:44px; border-radius:50%; border:none }
+    #position { flex:1; min-width:30px; accent-color:var(--blue) }
+    #time { white-space:nowrap; min-width:72px }
+    hr { border:0; border-top:1px solid var(--line); margin:23px 0 }
+    label { display:block; margin:13px 0 6px; font-size:14px; color:#485466 }
+    input[type=checkbox] { accent-color:var(--blue); width:16px; height:16px; vertical-align:middle; margin:0 6px 2px 0 }
+    #fall { margin-top:12px; width:100%; background:#ffcb6e; border-color:#daa34b; font-weight:650 }
+    #fall:disabled { opacity:.55; cursor:default }
+    #fall:hover { background:#ffbc49 }
+    p { margin:10px 0 0; color:#566477; font-size:13px; line-height:1.55 }
+    @media(max-width:980px) {
+      main {grid-template-columns:190px minmax(0,1fr) 210px} aside {padding:16px 10px}
+      footer { padding:8px; gap:6px } canvas {max-height:calc(100vw - 400px)} canvas.wide {max-height:calc((100vw - 400px)*.69)}
+    }
+    @media(max-width:800px) {
+      main {display:flex; flex-wrap:wrap; height:auto} section {order:-1; width:100%; height:64vh}
+      aside {width:50%} header {padding:10px;height:60px} header span {display:none}
+      canvas {max-height:100vw} canvas.wide {max-height:69vw} #title {top:6px;left:8px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <svg width="39" height="39" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#ffcb6e"/><g stroke="#192331" stroke-width="2.4" fill="white"><circle cx="12" cy="16" r="7"/><circle cx="28" cy="16" r="7"/></g><path fill="#192331" d="M7 29Q11 20 20 24Q29 20 33 29Q30 34 20 29Q10 34 7 29"/></svg>
+    <b>Skill Minister</b><span>Character Playground</span><em id="status">Laden …</em>
+  </header>
+  <main>
+    <aside><h2>Animationen</h2><div id="list"></div></aside>
+    <section>
+      <div id="stage"><canvas width="2460" height="1700" aria-label="Skill Minister"></canvas><code id="title"></code></div>
+      <footer>
+        <button type="button" id="play" aria-label="Pause">Ⅱ</button>
+        <button type="button" id="back" aria-label="Ein Bild zurück">‹</button>
+        <input id="position" type="range" min="0" value="0" aria-label="Frame">
+        <button type="button" id="next" aria-label="Ein Bild weiter">›</button>
+        <output id="time"></output>
+        <select id="speed" aria-label="Tempo"><option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option></select>
+      </footer>
+    </section>
+    <aside>
+      <h2>Kombinieren</h2>
+      <label for="expression">Ausdruck</label>
+      <select id="expression"><option value="">Wie in der Animation</option><option value="confused">Verwirrt</option><option value="sarcastic">Sarkastisch</option></select>
+      <label for="mouth">Mund</label>
+      <select id="mouth"><option value="">Wie in der Animation</option><option value="talk">Sprechen</option><option value="mouth_MBP">M / B / P</option><option value="mouth_AA">A</option><option value="mouth_EE">E / I</option><option value="mouth_OH">O / U</option><option value="mouth_Mund">Grinsen</option></select>
+      <label><input id="blink" type="checkbox">Blinzeln</label>
+      <label><input id="loop" type="checkbox" checked>Wiederholen</label>
+      <hr>
+      <h2>Running Gag</h2>
+      <code>minister_faceplant</code>
+      <label for="variant">Sturzvariante</label>
+      <select id="variant"><option value="minister_faceplant">Aus heiterem Himmel</option><option value="faceplant_trip">Über den Fuß</option><option value="faceplant_slide">Wegrutschen</option><option value="faceplant_fold">Weiche Knie</option></select>
+      <button type="button" id="fall">Jetzt hinfallen</button>
+      <label><input id="sound" type="checkbox" checked>Aufprallton</label>
+      <p>Der Sturz unterbricht die Geste. Nach dem Aufstehen geht sie an derselben Stelle weiter.</p>
+    </aside>
+  </main>
+  <script type="module">
+    import { load } from "./assets/load.js";
+    import { impact, end, fps, poseAt } from "./assets/minister.js";
+    const $ = id => document.getElementById(id);
+    const canvas = document.querySelector("canvas");
+    const groups = [
+      ["Bewegung", { idle:"Ruhe", explain:"Erklären", point_left:"Nach links", point_right:"Nach rechts" }],
+      ["Gesicht", { blink:"Blinzeln", talk:"Sprechen", confused:"Verwirrt", sarcastic:"Sarkastisch" }],
+      ["Reaktion", { embarrassed:"Verlegen", nervous:"Nervös", panic:"Panik", facepalm:"Facepalm", stumble:"Stolpern" }]
+    ];
+    const actor = await load(canvas).catch(error => {
+      $("status").textContent = error.message;
+      throw error;
+    });
+    const sound = new Audio("assets/thud.wav");
+    const buttons = new Map();
+    let frame = 0, selected = "idle", playing = true, cue, length, start, origin;
+    function draw(n, audible = false) {
+      if (audible && cue && frame < impact(cue) && n >= impact(cue) && $("sound").checked) {
+        sound.currentTime = 0;
+        sound.play().catch(() => { $("status").textContent = "Ton gesperrt"; });
+      }
+      frame = n;
+      const cues = cue ? [cue] : [];
+      const pose = poseAt(n, cues);
+      const face = ["confused","sarcastic"].includes(selected);
+      const solo = face || selected === "blink" || selected === "talk";
+      actor.draw(n, {
+        body: solo ? "" : selected,
+        expression: $("expression").value || (face ? selected : ""),
+        mouth: $("mouth").value || (selected === "talk" ? "talk" : ""),
+        blink: selected === "blink" ? n : $("blink").checked ? (n + 60) % 80 : -1,
+        cues
+      });
+      $("title").textContent = pose.action || selected;
+      $("position").value = n;
+      $("time").textContent = `${String(n).padStart(3,"0")} / ${length}`;
+      $("fall").disabled = !!pose.action;
+    }
+    function run(on) {
+      playing = on;
+      start = performance.now();
+      origin = frame;
+      $("play").textContent = on ? "Ⅱ" : "▶";
+      $("play").ariaLabel = on ? "Pause" : "Abspielen";
+    }
+    function choose(key) {
+      selected = key;
+      for (const [k,b] of buttons) b.setAttribute("aria-pressed",String(k === key));
+      cue = undefined;
+      canvas.classList.remove("wide");
+      length = actor.durations[key];
+      $("position").max = length;
+      draw(0);
+      run(true);
+    }
+    for (const [label, items] of groups) {
+      const heading = document.createElement("small");
+      heading.textContent = label;
+      $("list").append(heading);
+      for (const [key,label] of Object.entries(items)) {
+        const b = document.createElement("button");
+        b.innerHTML = `<span>${String(buttons.size + 1).padStart(2,"0")}</span>${label}`;
+        b.title = key;
+        b.onclick = () => choose(key);
+        buttons.set(key,b);
+        $("list").append(b);
+      }
+    }
+    function seek(n) { draw(Math.max(0, Math.min(n, length))); run(false); }
+    $("position").oninput = e => seek(Number(e.target.value));
+    $("back").onclick = () => seek(frame - 1);
+    $("next").onclick = () => seek(frame + 1);
+    $("speed").onchange = () => run(playing);
+    $("play").onclick = () => { if (frame === length) draw(0); run(!playing); };
+    for (const id of ["expression","mouth","blink"]) $(id).onchange = () => draw(frame);
+    $("fall").onclick = () => {
+      const previous = poseAt(frame, cue ? [cue] : []).body;
+      cue = { start: previous, variant: $("variant").value };
+      length = Math.max(actor.durations[selected] - previous, 18) + end(cue);
+      $("position").max = length;
+      canvas.classList.add("wide");
+      draw(previous);
+      run(true);
+    };
+    function tick(now) {
+      if (playing) {
+        const n = origin + Math.floor(Math.max(0, now - start) * fps * Number($("speed").value) / 1000);
+        if (n >= length && $("loop").checked) { draw(0); run(true); }
+        else if (n >= length) { draw(length, true); run(false); }
+        else if (n !== frame) draw(n, true);
+      }
+      requestAnimationFrame(tick);
+    }
+    choose("idle");
+    $("status").textContent = "●  Lokal · 30 fps";
+    requestAnimationFrame(tick);
+  </script>
+</body>
+</html>

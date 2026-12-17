@@ -1,0 +1,11 @@
+WEBVTT
+
+00:00:00.225 --> 00:00:02.430
+Mit Docker kann der Entwickler die Anwendung
+
+00:00:02.430 --> 00:00:07.216
+zusammen mit dem passenden Python
+und den nötigen Dateien verpacken.
+
+00:00:07.539 --> 00:00:09.666
+Daraus starten wir einen Container.
