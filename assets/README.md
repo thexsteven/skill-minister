@@ -13,6 +13,7 @@ vermerken. Bei offenen Rechten das Medium zurückstellen.
 | Datei | Herkunft | Rechte und Beleg | Einsatz |
 | --- | --- | --- | --- |
 | [ruler.svg](../episodes/EP-0000/scenes/smoke/ruler.svg) | Direkt im Projekt gezeichnet, 16.12.2026 | Keine externen Bestandteile | Technischer Test |
+| [Character V1](character-v1/) | [Original](character-v1/reference.png) aus der ChatGPT-Bildauswahl des Creative Directors, zweite Variante der letzten Serie, übernommen am 17.12.2026. SVG von Hand nachgezeichnet und mit Rive CLI 1.15.0 in RML überführt. | Interner Entwurf. Vor Veröffentlichung Rechte am Ausgangsmotiv und an den Referenzen prüfen. | Lokale Designprüfung |
 | [EP-0001 · Figuren und Thumbnails](../episodes/EP-0001/auswahl.md) | Sechs Entwürfe mit integrierter ChatGPT-Bildgenerierung am 16.12.2026. Eigene Textvorgaben, Figur 1 als Referenz für A bis C. Keine Medien fremder Kanäle im Bild. | Interne Entwürfe. Vor Veröffentlichung gewähltes Motiv und Nutzungsbedingungen prüfen. | Kreativauswahl |
 | [Versand · Inter 700](../episodes/EP-0001/scenes/versand/Inter-700.woff2) | [The Inter Project Authors](https://github.com/rsms/inter), aus HyperFrames 0.10.46, 16.12.2026 | [SIL OFL 1.1](../episodes/EP-0001/scenes/versand/OFL-inter.txt), unverändert mit Lizenz weitergeben. Kommerzielle Filme zulässig. | Beschriftung der Vorschau und der Folge |
 | [Versand · Grafik und Ton](../episodes/EP-0001/scenes/versand/) | SVG nach Figur 1 und eigene Klangsynthese in sound.ts, 16.12.2026 | Keine externen Samples. Bildreferenz wie oben. | Vorschau und Folge |

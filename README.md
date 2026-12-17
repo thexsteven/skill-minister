@@ -94,6 +94,26 @@ unter `.agents/skills/` installieren. Bestehende eigene Skills erhalten.
 Mit `npx hyperframes skills check --dir .agents/skills --json` die vier
 Einzelstatus prüfen. Für die npm-Befehle sind Codex-Skills optional.
 
+## Character V1 in Rive
+
+Der statische [Entwurf](assets/character-v1/scene.rml) folgt der
+[Bildreferenz](assets/character-v1/reference.png). Links und rechts beziehen
+sich auf die Bildseite. Rigging und Animation warten auf die Designfreigabe.
+Die [Rive CLI](https://rive.app/agents) 1.15.0 prüft den Entwurf und öffnet
+mit dem zweiten Befehl die lokale Vorschau.
+
+```sh
+rive assets/character-v1 --verify
+rive assets/character-v1 --viewport=512x768 --fit=contain
+```
+
+Die Vorschau aktualisiert sich beim Speichern von `scene.rml`. Für den
+[SVG-Import im Desktop-Editor](https://rive.app/docs/editor/assets/svg)
+liegt [minister.svg](assets/character-v1/minister.svg) mit denselben Gruppen
+bereit. Die Dateien synchronisieren sich nicht automatisch. Für eine native
+Kopie des aktuellen RML-Stands nach `rive login` im Vorschaufenster
+**File → Export .rev…** wählen. Exporte bleiben lokal in `exports/`.
+
 ## EP-0001 · Vollständige Folge
 
 Die [Standardstimme](brand/identity.md) ist Arne. Für den lokalen Schnitt

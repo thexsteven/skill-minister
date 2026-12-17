@@ -1,0 +1,263 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1536" viewBox="0 0 1024 1536">
+  <defs>
+    <linearGradient id="skin" x1="0%" y1="0%" x2="95%" y2="65%">
+      <stop stop-color="#ffca6c"/>
+      <stop offset="0.5" stop-color="#fec668"/>
+      <stop offset="1" stop-color="#ffca6b"/>
+    </linearGradient>
+    <linearGradient id="brown">
+      <stop stop-color="#754b2d"/>
+      <stop offset="0.55" stop-color="#7b502f"/>
+      <stop offset="1" stop-color="#764d2d"/>
+    </linearGradient>
+    <linearGradient id="linen" x1="0%" y1="30%" x2="100%" y2="70%">
+      <stop stop-color="#faedda"/>
+      <stop offset="0.55" stop-color="#f8e9d4"/>
+      <stop offset="1" stop-color="#f9eddb"/>
+    </linearGradient>
+    <linearGradient id="wool">
+      <stop stop-color="#675848"/>
+      <stop offset="0.55" stop-color="#6e5e4f"/>
+      <stop offset="1" stop-color="#6b5b4b"/>
+    </linearGradient>
+    <linearGradient id="leather">
+      <stop stop-color="#2c2827"/>
+      <stop offset="0.52" stop-color="#383332"/>
+      <stop offset="1" stop-color="#2d2828"/>
+    </linearGradient>
+    <linearGradient id="silk">
+      <stop stop-color="#323541"/>
+      <stop offset="0.55" stop-color="#383b48"/>
+      <stop offset="1" stop-color="#343745"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="25%" y1="0%" x2="75%" y2="100%">
+      <stop stop-color="#faf9f8"/>
+      <stop offset="0.6" stop-color="#f5f4f4"/>
+      <stop offset="1" stop-color="#f9f8f7"/>
+    </linearGradient>
+  </defs>
+
+  <rect id="Hintergrund" width="1024" height="1536" fill="#ffffff"/>
+  <ellipse id="Bodenschatten" cx="486" cy="1486" rx="198" ry="36" fill="#bfbfbf"/>
+
+  <g id="Minister" fill="#050302" stroke="#050302" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round">
+    <g id="Beine" fill="url(#wool)">
+      <g id="Bein_links">
+        <g id="Fuss_links">
+          <g id="Socke_links">
+            <path id="Strumpf_links" fill="url(#linen)" d="M379 1334 L419 1337 L406 1405 L364 1423 L361 1409 Z"/>
+            <path id="Sockenschatten_links" fill="#cfc5b7" stroke="none" d="M377 1359 L381 1346 L412 1355 L409 1371 Q393 1373 377 1359Z"/>
+          </g>
+          <g id="Schuh_links" fill="url(#leather)">
+            <path id="Oberleder_links" d="M340 1456 C337 1436 347 1398 364 1395 L362 1405 Q366 1417 380 1410 C383 1389 426 1372 425 1404 L449 1430 Q486 1452 486 1478 L471 1499 L368 1478Z"/>
+            <path id="Kappe_links" fill="url(#linen)" stroke-width="4.8" d="M409 1483 C418 1458 444 1441 469 1446 Q487 1461 486 1477 L466 1499Z"/>
+            <path id="Sohle_links" fill="url(#linen)" d="M338 1444 C346 1458 376 1464 406 1478 C437 1492 474 1490 486 1475 C487 1497 486 1503 470 1508 C427 1519 392 1494 374 1489 C333 1478 334 1475 338 1444Z"/>
+            <path id="Senkel_links_oben" fill="url(#linen)" stroke-width="4" d="M394 1416 C405 1404 432 1394 435 1414 Q418 1413 401 1425 C395 1430 388 1423 394 1416Z"/>
+            <path id="Senkel_links_unten" fill="url(#linen)" stroke-width="4" d="M407 1430 C419 1417 448 1409 449 1430 Q431 1428 414 1441 C407 1445 401 1437 407 1430Z"/>
+          </g>
+        </g>
+        <g id="Unterschenkel_links">
+          <path id="Umschlag_links" d="M370 1310 Q372 1299 387 1303 L426 1314 Q441 1318 437 1329 L430 1354 C426 1367 362 1354 365 1336Z"/>
+          <path id="Hosenbein_links_unten" d="M420 1115 C394 1135 419 1146 418 1154 C403 1167 410 1175 414 1183 L382 1310 Q400 1325 425 1322 L471 1162 Q473 1155 471 1144"/>
+          <path id="Kniefalte_links" stroke="none" fill="#050302" d="M414 1113 Q425 1138 442 1143 Q425 1129 420 1110Z"/>
+          <path id="Kniekehle_links" stroke="none" fill="#050302" d="M424 1168 C425 1165 433 1167 447 1159 C445 1166 427 1173 424 1168Z"/>
+        </g>
+        <path id="Oberschenkel_links" d="M418 1118 C405 1043 388 949 393 913 L452 908 L461 943 C450 961 461 1070 472 1151"/>
+      </g>
+      <g id="Bein_rechts">
+        <g id="Fuss_rechts">
+          <g id="Socke_rechts">
+            <path id="Strumpf_rechts" fill="url(#linen)" d="M550 1341 L588 1336 L609 1410 L565 1413Z"/>
+            <path id="Sockenschatten_rechts" fill="#cfc5b7" stroke="none" d="M556 1356 L589 1348 L591 1357 Q578 1370 559 1368Z"/>
+          </g>
+          <g id="Schuh_rechts" fill="url(#leather)">
+            <path id="Oberleder_rechts" d="M487 1476 Q491 1447 524 1428 L545 1403 C543 1372 585 1384 589 1406 Q602 1412 606 1401 L603 1391 C618 1393 632 1427 631 1447 L584 1491 L520 1500Z"/>
+            <path id="Kappe_rechts" fill="url(#linen)" stroke-width="4.8" d="M487 1478 Q489 1460 503 1446 C531 1442 551 1457 563 1479 L537 1497Z"/>
+            <path id="Sohle_rechts" fill="url(#linen)" d="M488 1475 C498 1491 541 1491 565 1476 C597 1456 619 1453 632 1436 C635 1459 635 1463 627 1469 C617 1477 600 1479 588 1488 C553 1514 501 1517 491 1498 Q486 1490 488 1475Z"/>
+            <path id="Senkel_rechts_oben" fill="url(#linen)" stroke-width="4" d="M536 1414 C538 1391 567 1403 576 1413 C582 1421 575 1427 569 1422 Q555 1413 536 1414Z"/>
+            <path id="Senkel_rechts_unten" fill="url(#linen)" stroke-width="4" d="M523 1430 C523 1411 547 1414 564 1429 C571 1436 564 1444 557 1439 Q540 1428 523 1430Z"/>
+          </g>
+        </g>
+        <g id="Unterschenkel_rechts">
+          <path id="Umschlag_rechts" d="M537 1314 L582 1301 Q596 1300 598 1310 L603 1334 C605 1347 541 1367 536 1352 L529 1327 Q527 1318 537 1314Z"/>
+          <path id="Hosenbein_rechts_unten" d="M489 1145 Q487 1154 490 1165 Q519 1249 541 1320 Q560 1325 585 1308 C575 1264 560 1213 546 1169 Q561 1149 539 1136"/>
+          <path id="Kniefalte_rechts" stroke="none" fill="#050302" d="M542 1134 Q543 1152 514 1155 Q536 1147 537 1130Z"/>
+          <path id="Kniekehle_rechts" stroke="none" fill="#050302" d="M511 1156 C505 1162 536 1171 544 1179 Q540 1171 511 1156Z"/>
+        </g>
+        <path id="Oberschenkel_rechts" d="M489 1151 C497 1068 506 1017 484 943 L504 896 L556 904 Q565 951 539 1139"/>
+      </g>
+      <g id="Becken">
+        <path id="Hose" d="M392 929 Q393 889 410 838 L549 823 Q556 873 558 934"/>
+        <path id="Schritt" stroke="none" d="M396 920 H555 L549 943 L498 945 L444 946 L398 943Z"/>
+        <path id="Schrittnaht" stroke="none" fill="#050302" d="M442 950 C448 939 494 937 502 947 Q477 946 442 950Z"/>
+        <path id="Hosennaht_links" stroke="none" fill="#050302" d="M471 865 L475 865 Q474 909 469 926Z"/>
+        <path id="Hosennaht_rechts" stroke="none" fill="#050302" d="M491 864 L495 864 Q495 915 486 928 Q490 904 491 864Z"/>
+      </g>
+      <g id="Guertel">
+        <path id="Riemen" fill="#4a3728" d="M405 822 L405 853 Q432 868 548 860 L551 821Z"/>
+        <path id="Schlaufe_links" stroke-width="3.6" d="M429 870 Q427 863 430 830 L443 830 L442 871"/>
+        <path id="Schlaufe_rechts" stroke-width="3.6" d="M518 870 L517 830 L530 829 Q533 855 529 870"/>
+        <g id="Schnalle" stroke-width="5">
+          <path id="Rahmen" fill="#ad9a81" d="M457 837 Q457 829 465 829 H500 Q509 829 509 838 V862 Q509 870 500 870 Q482 872 463 870 Q456 870 457 861Z"/>
+          <path id="Verschluss" fill="#090706" d="M468 841 H498 L497 860 H468Z"/>
+        </g>
+      </g>
+    </g>
+
+    <g id="Arm_links">
+      <g id="Oberarm_links" fill="url(#linen)">
+        <path id="Aermel_links" d="M428 605 L303 500 L337 454 L413 516 Q449 539 428 605Z"/>
+        <g id="Manschette_links">
+          <path id="Stoff_links" d="M285 512 C255 510 266 477 286 453 C302 425 331 411 337 444 C363 446 350 482 338 502 C320 533 290 544 285 512Z"/>
+          <path id="Saum_links" fill="#050302" stroke="none" d="M281 509 Q293 510 304 505 Q299 516 284 515Z"/>
+          <path id="Falte_links" fill="#050302" stroke="none" d="M332 435 Q336 443 335 457 Q340 452 340 441Z"/>
+          <path id="Innenseite_links" fill="#766b5b" stroke-width="2.6" d="M281 489 Q313 485 319 435 Q290 450 281 489Z"/>
+        </g>
+      </g>
+      <g id="Unterarm_links" fill="url(#skin)">
+        <g id="Hand_links">
+          <path id="Handflaeche_links" d="M347 340 C365 330 380 326 393 311 L424 352 L349 383Z"/>
+          <path id="Handzwischenraum" fill="none" d="M363 330 Q353 311 377 301"/>
+          <path id="Daumen_links" d="M378 327 Q374 310 388 302 L396 329"/>
+          <path id="Zeigefinger_links" d="M375 318 Q391 295 412 305 L425 320"/>
+          <path id="Mittelfinger_links" d="M393 336 Q415 309 430 329 L424 346"/>
+          <path id="Ringfinger_links" d="M394 354 Q422 330 431 349 L408 364"/>
+        </g>
+        <path id="Armbeuge_links" d="M357 334 C314 354 262 384 246 401 Q232 414 247 433 Q266 456 294 482 Q311 465 318 441 L299 420 Q320 400 356 379"/>
+      </g>
+    </g>
+
+    <g id="Oberkoerper">
+      <g id="Hemd" fill="url(#linen)">
+        <path id="Rumpf" d="M402 509 Q432 499 444 525 L528 527 C564 507 604 511 609 552 L563 679 L542 833 Q500 838 452 833 C418 836 398 828 388 808 C380 791 388 779 398 755 Q396 693 411 592"/>
+        <g id="Hemdknitter" fill="#050302" stroke="none">
+          <path id="Schulterfalte" d="M398 508 L404 506 Q414 516 417 525 L398 511Z"/>
+          <path id="Achsel_links" d="M408 554 C420 576 430 651 455 708 C432 675 415 606 408 554Z"/>
+          <path id="Seitenfalte" d="M395 754 L407 727 Q407 741 398 762Z"/>
+          <path id="Bauchfalte" d="M438 756 Q449 774 475 790 L472 795 Q445 779 438 756Z"/>
+          <path id="Saumfalte_links" d="M422 788 Q447 805 472 807 L470 811 Q433 807 422 788Z"/>
+          <path id="Saumfalte_unten" d="M431 821 L459 832 L447 834 Q436 831 431 821Z"/>
+          <path id="Saumfalte_rechts" d="M504 806 Q527 802 540 794 Q533 808 504 810Z"/>
+        </g>
+        <g id="Brusttasche">
+          <path id="Stift" fill="#373330" stroke-width="5" d="M537 650 L544 621 C545 613 557 615 555 623 L551 650Z"/>
+          <path id="Tasche" stroke="none" d="M522 646 Q543 652 565 645 L554 697 Q547 720 519 707Z"/>
+          <path id="Taschenrand" fill="#050302" stroke="none" d="M522 657 L522 647 C523 642 537 652 566 643 L566 648 Q544 657 523 647Z"/>
+          <path id="Taschennaht" fill="#050302" stroke="none" d="M519 706 C531 714 549 712 552 698 L561 647 L568 645 L557 702 C551 718 525 720 519 706Z"/>
+        </g>
+      </g>
+      <g id="Krawatte" fill="url(#silk)">
+        <path id="Binder" stroke-width="6.1" d="M494 617 C488 662 464 801 466 819 Q473 836 491 856 Q508 836 517 819 C516 778 507 690 511 616Z"/>
+        <path id="Knoten" stroke-width="6" d="M478 577 Q502 564 531 577 Q523 609 513 623 L493 623 Q482 599 478 577Z"/>
+      </g>
+      <g id="Kragen" fill="url(#linen)" stroke-width="6.2">
+        <path id="Kragen_links" d="M501 574 L464 492 Q449 490 444 517 C441 534 455 591 464 603 Q491 568 496 576 L501 580Z"/>
+        <path id="Kragen_rechts" d="M505 577 L541 495 C569 494 555 582 542 603 Q522 573 516 575 L509 580Z"/>
+      </g>
+      <path id="Hals" fill="url(#skin)" stroke-width="5.5" d="M461 488 Q461 531 497 565 L503 577 Q506 581 509 571 C518 560 535 548 537 518 L534 488Z"/>
+    </g>
+
+    <g id="Arm_rechts">
+      <g id="Unterarm_rechts" fill="url(#skin)">
+        <path id="Armhaut_rechts" d="M548 786 Q539 852 522 935 L555 939 Q569 873 584 803"/>
+        <path id="Aermelschatten" fill="#ecb355" stroke="none" d="M547 804 L579 809 L576 824 Q561 824 545 817Z"/>
+      </g>
+      <g id="Hand_rechts" fill="url(#skin)">
+        <path id="Kleinfinger_rechts" d="M555 941 C566 955 572 965 582 975 C601 999 596 1029 577 1022 L558 992"/>
+        <path id="Mittelfinger_rechts" d="M574 1011 C578 1040 562 1061 546 1046 L536 1013 L549 987"/>
+        <path id="Zeigefinger_rechts" d="M552 1016 C552 1040 535 1062 523 1053 C510 1040 540 1023 523 983"/>
+        <path id="Daumen_rechts" d="M522 935 C493 955 501 978 496 998 C484 1031 510 1031 519 1008 Q522 1000 522 984"/>
+        <path id="Handruecken" fill="#ffca6d" stroke="none" d="M525 931 L551 933 L577 976 L575 1002 L567 991 L572 1018 L559 1024 L553 1004 L545 1024 L532 1017 L528 990 L523 979 L510 995 L506 976Z"/>
+        <path id="Fingerfalte_aussen" fill="#050302" stroke="none" d="M566 984 C570 986 578 1004 578 1021 L571 1023 Q572 1004 566 984Z"/>
+        <path id="Fingerfalte_innen" fill="#050302" stroke="none" d="M550 991 C557 999 558 1026 550 1043 L544 1041 Q554 1020 550 991Z"/>
+      </g>
+      <g id="Oberarm_rechts" fill="url(#linen)">
+        <g id="Manschette_rechts">
+          <path id="Stoff_rechts" d="M538 770 C527 751 538 738 555 741 L594 743 C613 744 619 762 603 778 C620 811 581 815 550 806 Q519 798 538 770Z"/>
+          <path id="Falte_rechts" fill="#050302" stroke="none" d="M534 769 L538 763 Q541 770 546 778 Q538 775 534 769Z"/>
+          <path id="Saum_rechts" fill="#050302" stroke="none" d="M588 785 Q598 779 604 774 L606 780 Q598 786 588 785Z"/>
+        </g>
+        <path id="Aermel_rechts" d="M558 517 C597 509 614 530 610 577 L594 755 Q574 763 550 751 Q557 675 571 622"/>
+        <path id="Achsel_rechts" stroke="none" fill="#050302" d="M560 672 Q567 620 579 587 L577 609 L585 594 C583 613 570 622 564 671Z"/>
+        <path id="Aermelrand" stroke="none" fill="#050302" d="M549 751 Q578 759 599 753 C593 765 558 762 549 751Z"/>
+      </g>
+    </g>
+
+    <g id="Kopf">
+      <g id="Haare" fill="url(#brown)" stroke-width="6">
+        <g id="Seitenhaar_links">
+          <path id="Haarkranz_links" d="M354 154 C320 139 283 155 270 186 Q294 176 311 179 C286 193 276 225 287 251 Q298 227 316 218 C301 242 310 271 326 283 Q326 264 334 251 Q339 290 364 298 L382 335 L405 336 L388 224Z"/>
+          <path id="Straehne_links" fill="#482c19" stroke="none" d="M356 275 L365 295 L358 291Z"/>
+        </g>
+        <g id="Seitenhaar_rechts">
+          <path id="Haarkranz_rechts" d="M538 118 Q564 95 548 63 Q566 78 564 107 Q585 91 611 109 Q586 106 576 125 C596 127 610 144 611 165 Q596 148 580 150 C595 167 586 195 578 202 L558 217Z"/>
+          <path id="Straehne_rechts" fill="#382413" stroke="none" d="M575 180 L581 199 L575 204Z"/>
+        </g>
+      </g>
+      <g id="Ohr_rechts" fill="url(#skin)">
+        <path id="Ohrmuschel_rechts" d="M579 272 C605 245 637 277 626 313 Q619 335 597 338 L572 306Z"/>
+        <path id="Ohrfalte_rechts" fill="#c98e3e" stroke="none" d="M587 305 Q595 278 610 284 Q599 285 593 311Z"/>
+      </g>
+      <g id="Gesicht" fill="url(#skin)">
+        <path id="Kopfform" d="M469 529 C460 486 435 419 418 387 L401 348 C389 289 377 252 359 210 C329 141 360 95 416 69 C460 55 507 57 532 94 C555 126 555 166 568 230 L585 293 C619 358 582 490 528 525"/>
+        <path id="Kinn" fill="#fec86a" stroke="none" d="M464 501 Q501 480 542 505 L527 523 L524 545 L504 571 L473 531Z"/>
+        <path id="Kinnkante" stroke="none" fill="#050302" d="M525 525 Q542 511 555 503 Q533 529 525 525Z"/>
+        <path id="Brillenschatten" stroke="none" fill="#efb85e" d="M414 305 C408 356 465 375 502 343 Q520 324 517 295Z"/>
+      </g>
+      <g id="Scheitel" stroke="none">
+        <path id="Haar_hinten" d="M328 122 C334 92 364 77 395 81 L387 88 C364 85 343 96 331 122 Q329 125 328 122Z"/>
+        <path id="Haar_mitte" d="M314 79 C339 35 405 38 427 82 Q428 86 424 84 C398 49 351 44 317 80 Q314 81 314 79Z"/>
+        <path id="Haar_oben" d="M365 21 C392 9 439 17 454 61 L447 63 C433 31 405 18 366 23 Q364 23 365 21Z"/>
+      </g>
+      <g id="Mund">
+        <path id="Grinsen" fill="#f7f6f5" stroke-width="6.4" d="M475 391 C449 369 437 400 459 421 C484 445 529 444 532 426 Q540 406 535 393Z"/>
+        <g id="Zaehne" stroke-width="3.6" fill="none">
+          <path id="Zahnluecke_links" d="M471 389 Q466 402 463 422"/>
+          <path id="Zahnluecke_mitte" d="M491 402 L485 434"/>
+          <path id="Zahnluecke_rechts" d="M516 403 L510 437"/>
+        </g>
+        <path id="Mundwinkel" stroke="none" d="M526 435 Q538 431 534 424 L528 427Z"/>
+      </g>
+      <g id="Bart" fill="url(#brown)" stroke-width="6.2">
+        <path id="Schnurrbart_rechts" d="M532 348 C569 315 626 342 612 373 C604 389 563 398 545 385"/>
+        <path id="Schnurrbart_links" d="M528 342 C497 343 469 369 473 391 C476 411 530 411 552 386"/>
+        <path id="Bartmitte" stroke="none" fill="#79502e" d="M518 346 Q541 338 557 350 L550 384 L533 394 L512 382Z"/>
+      </g>
+      <g id="Augenbrauen" fill="#40240e" stroke="none">
+        <path id="Braue_links" d="M421 222 Q449 211 454 189 C455 185 459 186 459 191 C462 211 434 226 423 226 Q418 226 421 222Z"/>
+        <path id="Braue_rechts" d="M503 179 Q515 194 538 191 C543 190 543 196 539 197 C522 203 501 193 499 183 Q497 175 503 179Z"/>
+      </g>
+      <path id="Brillenbuegel_links" stroke-width="10" d="M410 286 L368 306" fill="none"/>
+      <g id="Ohr_links" fill="url(#skin)">
+        <path id="Wange" fill="#fec769" stroke="none" d="M385 333 L404 334 L427 385 L417 387 L387 373Z"/>
+        <path id="Ohrmuschel_links" d="M399 331 C366 311 341 344 356 377 C369 407 401 408 419 389"/>
+        <path id="Ohrfalte_links" fill="#c48b40" stroke="none" d="M369 355 C372 342 393 343 404 362 C401 366 390 344 369 355Z"/>
+      </g>
+      <g id="Augen" stroke="none">
+        <g id="Auge_rechts">
+          <path id="Augenweiss_rechts" fill="url(#glass)" d="M504 267 C503 238 523 215 550 215 C576 215 596 238 596 267 C596 296 579 315 551 315 C525 315 504 296 504 267Z"/>
+          <ellipse id="Pupille_rechts" cx="531.7" cy="265.5" rx="5.9" ry="6.6"/>
+        </g>
+        <g id="Auge_links">
+          <path id="Augenweiss_links" fill="url(#glass)" d="M409 293 C409 263 430 238 459 238 C486 238 510 262 510 293 C510 323 488 346 460 346 C432 346 409 324 409 293Z"/>
+          <ellipse id="Pupille_links" cx="443.5" cy="292.5" rx="6" ry="6.6"/>
+        </g>
+      </g>
+      <g id="Brille" fill="none">
+        <path id="Fassung_rechts" d="M504 267 C503 238 523 215 550 215 C576 215 596 238 596 267 C596 296 579 315 551 315 C525 315 504 296 504 267Z"/>
+        <path id="Steg" d="M508 299 Q521 285 536 293" fill="none"/>
+        <path id="Fassung_links" d="M409 293 C409 263 430 238 459 238 C486 238 510 262 510 293 C510 323 488 346 460 346 C432 346 409 324 409 293Z"/>
+      </g>
+      <g id="Nase" fill="url(#skin)">
+        <path id="Nasenspitze" stroke-width="6.3" d="M514 296 C542 277 571 296 566 321 C562 343 532 353 511 338"/>
+        <path id="Nasenruecken" fill="#fec869" stroke="none" d="M513 300 L521 297 Q518 320 523 333 L511 335 Q515 318 513 300Z"/>
+        <path id="Nasenfalte" stroke="none" fill="#050302" d="M508 333 Q513 334 519 340 Q509 343 508 333Z"/>
+      </g>
+    </g>
+    <g id="Schweiss" fill="#407bb5" stroke="none">
+      <path id="Tropfen_oben" d="M638 150 C644 137 661 120 671 129 C682 142 655 145 641 154 Q636 155 638 150Z"/>
+      <path id="Tropfen_mitte" d="M647 170 C664 159 686 158 687 170 C689 187 666 176 648 174 Q642 173 647 170Z"/>
+      <path id="Tropfen_unten" d="M638 191 C650 189 670 195 665 207 C659 217 648 201 640 195 Q637 193 638 191Z"/>
+    </g>
+  </g>
+</svg>

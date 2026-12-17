@@ -1,0 +1,1803 @@
+<Rive version="1" kind="fragment">
+  <Artboard styleId="0:2" width="1024" height="1536" name="Character-V1" id="0:1">
+    <LayoutComponentStyle name="Artboard Style" id="0:2"/>
+    <Node name="Minister" id="0:3">
+      <Node name="Schweiss" id="0:4">
+        <Shape x="651.768" y="200.416" name="Tropfen_unten" id="0:5">
+          <PointsPath isClosed="true" name="Path">
+            <CubicDetachedVertex x="-13.7684" y="-9.41647" inRotation="2.03446" inDistance="1.49072" outRotation="-0.165149" outDistance="12.1655"/>
+            <CubicDetachedVertex x="13.2316" y="6.58353" inRotation="-1.17601" inDistance="13" outRotation="2.11122" outDistance="11.6619"/>
+            <CubicDetachedVertex x="-11.7684" y="-5.41647" inRotation="0.643501" inDistance="10" outRotation="-2.55359" outDistance="2.4037"/>
+          </PointsPath>
+          <Fill name="Fill">
+            <SolidColor colorValue="FF407BB5" name="Color"/>
+          </Fill>
+        </Shape>
+        <Shape x="665.925" y="170.357" name="Tropfen_mitte" id="0:6">
+          <PointsPath isClosed="true" name="Path">
+            <CubicDetachedVertex x="-18.9246" y="-0.3573" inRotation="2.60117" inDistance="3.88728" outRotation="-0.574305" outDistance="20.2485"/>
+            <CubicDetachedVertex x="21.0754" y="-0.3573" inRotation="-1.65394" inDistance="12.0416" outRotation="1.45369" outDistance="17.1172"/>
+            <CubicDetachedVertex x="-17.9246" y="3.6427" inRotation="0.110657" inDistance="18.1108" outRotation="-2.97644" outDistance="4.05518"/>
+          </PointsPath>
+          <Fill name="Fill">
+            <SolidColor colorValue="FF407BB5" name="Color"/>
+          </Fill>
+        </Shape>
+        <Shape x="655.5" y="140.323" name="Tropfen_oben" id="0:7">
+          <PointsPath isClosed="true" name="Path">
+            <CubicDetachedVertex x="-17.4998" y="9.6774" inRotation="1.9513" inDistance="3.5901" outRotation="-1.13839" outDistance="14.3178"/>
+            <CubicDetachedVertex x="15.5002" y="-11.3226" inRotation="-2.40878" inDistance="13.4536" outRotation="0.868539" outDistance="17.0294"/>
+            <CubicDetachedVertex x="-14.4998" y="13.6774" inRotation="-0.571337" inDistance="16.6433" outRotation="2.94419" outDistance="3.39933"/>
+          </PointsPath>
+          <Fill name="Fill">
+            <SolidColor colorValue="FF407BB5" name="Color"/>
+          </Fill>
+        </Shape>
+      </Node>
+      <Node name="Kopf" id="0:8">
+        <Node name="Nase" id="0:9">
+          <Shape x="513.5" y="336.846" name="Nasenfalte" id="0:10">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-5.5" y="-3.84619" inRotation="1.47113" inDistance="6.69991" outRotation="0.197392" outDistance="3.39935"/>
+              <CubicDetachedVertex x="5.5" y="3.15381" inRotation="-2.35619" inDistance="5.65685" outRotation="2.85014" outDistance="6.96022"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Fill>
+          </Shape>
+          <Shape x="517" y="316" name="Nasenruecken" id="0:11">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-4" y="-16" inRotation="1.46014" inDistance="12.0738"/>
+              <CubicDetachedVertex x="4" y="-19" outRotation="1.7005" outDistance="15.4632"/>
+              <CubicDetachedVertex x="6" y="17" inRotation="-1.93797" inDistance="9.28557"/>
+              <CubicDetachedVertex x="-6" y="19" outRotation="-1.3397" outDistance="11.6428"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FFFEC869" name="Color"/>
+            </Fill>
+          </Shape>
+          <Shape x="538.783" y="316.712" name="Nasenspitze" id="0:12">
+            <PointsPath name="Path">
+              <CubicDetachedVertex x="-24.7831" y="-20.7119" outRotation="-0.596199" outDistance="33.8378"/>
+              <CubicDetachedVertex x="27.2169" y="4.28815" inRotation="-1.3734" inDistance="25.4951" outRotation="1.75065" outDistance="22.3607"/>
+              <CubicDetachedVertex x="-27.7831" y="21.2881" inRotation="0.62025" inDistance="25.807"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-27.7831" startY="-28.438" endX="25.0048" endY="8.5314" name="Gradient">
+                <GradientStop colorValue="FFFFCA6C" position="0"/>
+                <GradientStop colorValue="FFFEC668" position="0.5"/>
+                <GradientStop colorValue="FFFFCA6B" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.3" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+        </Node>
+        <Node name="Brille" id="0:13">
+          <Shape x="459.5" y="292" name="Fassung_links" id="0:14">
+            <PointsPath isClosed="true" name="Path">
+              <CubicAsymmetricVertex x="-50.5" y="1" rotation="-1.5708" inDistance="31" outDistance="30"/>
+              <CubicAsymmetricVertex x="-0.5" y="-54" rotation="0" inDistance="29" outDistance="27"/>
+              <CubicAsymmetricVertex x="50.5" y="1" rotation="1.5708" inDistance="31" outDistance="30"/>
+              <CubicMirroredVertex x="0.5" y="54" rotation="3.14159" distance="28"/>
+            </PointsPath>
+            <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+          <Shape x="522" y="294.545" name="Steg" id="0:15">
+            <PointsPath name="Path">
+              <CubicDetachedVertex x="-14" y="4.45453" outRotation="-0.822418" outDistance="12.7367"/>
+              <CubicDetachedVertex x="14" y="-1.54547" inRotation="-2.65163" inDistance="11.3333"/>
+            </PointsPath>
+            <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+          <Shape x="549.982" y="265" name="Fassung_rechts" id="0:16">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-45.9821" y="2" inRotation="1.5708" inDistance="29" outRotation="-1.60527" outDistance="29.0172"/>
+              <CubicAsymmetricVertex x="0.0179443" y="-50" rotation="0" inDistance="27" outDistance="26"/>
+              <CubicMirroredVertex x="46.0179" y="2" rotation="1.5708" distance="29"/>
+              <CubicAsymmetricVertex x="1.01794" y="50" rotation="3.14159" inDistance="28" outDistance="26"/>
+            </PointsPath>
+            <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+        </Node>
+        <Node name="Augen" id="0:17">
+          <Node name="Auge_links" id="0:18">
+            <Shape x="443.5" y="292.5" name="Pupille_links" id="0:19">
+              <Ellipse originX="0.5" originY="0.5" width="12" height="13.2" name="Path"/>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Fill>
+            </Shape>
+            <Shape x="459.5" y="292" name="Augenweiss_links" id="0:20">
+              <PointsPath isClosed="true" name="Path">
+                <CubicAsymmetricVertex x="-50.5" y="1" rotation="-1.5708" inDistance="31" outDistance="30"/>
+                <CubicAsymmetricVertex x="-0.5" y="-54" rotation="0" inDistance="29" outDistance="27"/>
+                <CubicAsymmetricVertex x="50.5" y="1" rotation="1.5708" inDistance="31" outDistance="30"/>
+                <CubicMirroredVertex x="0.5" y="54" rotation="3.14159" distance="28"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <LinearGradient startX="-25.25" startY="-54" endX="25.25" endY="54" name="Gradient">
+                  <GradientStop colorValue="FFFAF9F8" position="0"/>
+                  <GradientStop colorValue="FFF5F4F4" position="0.6"/>
+                  <GradientStop colorValue="FFF9F8F7" position="1"/>
+                </LinearGradient>
+              </Fill>
+            </Shape>
+          </Node>
+          <Node name="Auge_rechts" id="0:21">
+            <Shape x="531.7" y="265.5" name="Pupille_rechts" id="0:22">
+              <Ellipse originX="0.5" originY="0.5" width="11.8" height="13.2" name="Path"/>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Fill>
+            </Shape>
+            <Shape x="549.982" y="265" name="Augenweiss_rechts" id="0:23">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-45.9821" y="2" inRotation="1.5708" inDistance="29" outRotation="-1.60527" outDistance="29.0172"/>
+                <CubicAsymmetricVertex x="0.0179443" y="-50" rotation="0" inDistance="27" outDistance="26"/>
+                <CubicMirroredVertex x="46.0179" y="2" rotation="1.5708" distance="29"/>
+                <CubicAsymmetricVertex x="1.01794" y="50" rotation="3.14159" inDistance="28" outDistance="26"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <LinearGradient startX="-23.009" startY="-50" endX="23.009" endY="50" name="Gradient">
+                  <GradientStop colorValue="FFFAF9F8" position="0"/>
+                  <GradientStop colorValue="FFF5F4F4" position="0.6"/>
+                  <GradientStop colorValue="FFF9F8F7" position="1"/>
+                </LinearGradient>
+              </Fill>
+            </Shape>
+          </Node>
+        </Node>
+        <Node name="Ohr_links" id="0:24">
+          <Shape x="386.5" y="354.402" name="Ohrfalte_links" id="0:25">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-17.5" y="0.5979" inRotation="-0.482513" inDistance="23.7065" outRotation="-1.344" outDistance="13.3417"/>
+              <CubicDetachedVertex x="17.5" y="7.5979" inRotation="-2.09559" inDistance="21.9545" outRotation="2.2143" outDistance="5"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FFC48B40" name="Color"/>
+            </Fill>
+          </Shape>
+          <Shape x="385.271" y="363.311" name="Ohrmuschel_links" id="0:26">
+            <PointsPath name="Path">
+              <CubicDetachedVertex x="13.7289" y="-32.311" outRotation="-2.59673" outDistance="38.5876"/>
+              <CubicDetachedVertex x="-29.2711" y="13.689" inRotation="-1.99742" inDistance="36.2491" outRotation="1.16189" outDistance="32.6956"/>
+              <CubicDetachedVertex x="33.7289" y="25.689" inRotation="2.32917" inDistance="26.1725"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-33.7289" startY="-38.3901" endX="30.356" endY="11.517" name="Gradient">
+                <GradientStop colorValue="FFFFCA6C" position="0"/>
+                <GradientStop colorValue="FFFEC668" position="0.5"/>
+                <GradientStop colorValue="FFFFCA6B" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+          <Shape x="406" y="360" name="Wange" id="0:27">
+            <PointsPath isClosed="true" name="Path">
+              <StraightVertex x="-21" y="-27"/>
+              <StraightVertex x="-2" y="-26"/>
+              <StraightVertex x="21" y="25"/>
+              <StraightVertex x="11" y="27"/>
+              <StraightVertex x="-19" y="13"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FFFEC769" name="Color"/>
+            </Fill>
+          </Shape>
+        </Node>
+        <Shape x="389" y="296" name="Brillenbuegel_links" id="0:28">
+          <PointsPath name="Path">
+            <StraightVertex x="21" y="-10"/>
+            <StraightVertex x="-21" y="10"/>
+          </PointsPath>
+          <Stroke thickness="10" cap="round" join="round" name="Stroke">
+            <SolidColor colorValue="FF050302" name="Color"/>
+          </Stroke>
+        </Shape>
+        <Node name="Augenbrauen" id="0:29">
+          <Shape x="520.193" y="188.239" name="Braue_rechts" id="0:30">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-17.1927" y="-9.23901" inRotation="-2.55359" inDistance="4.8074" outRotation="0.896055" outDistance="12.8062"/>
+              <CubicDetachedVertex x="17.8073" y="2.76099" inRotation="3.01189" inDistance="15.4632" outRotation="-0.197396" outDistance="5.09902"/>
+              <CubicDetachedVertex x="18.8073" y="8.76099" inRotation="-0.244979" inDistance="4.12311" outRotation="2.8023" outDistance="18.0278"/>
+              <CubicDetachedVertex x="-21.1927" y="-5.23901" inRotation="1.3734" inDistance="10.198" outRotation="-1.81578" outDistance="5.49747"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FF40240E" name="Color"/>
+            </Fill>
+          </Shape>
+          <Shape x="439.549" y="206.266" name="Braue_links" id="0:31">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-18.5493" y="15.7341" inRotation="2.2143" inDistance="3.33334" outRotation="-0.374334" outDistance="20.0555"/>
+              <CubicDetachedVertex x="14.4507" y="-17.2659" inRotation="1.79427" inDistance="15.0407" outRotation="-1.32582" outDistance="4.12311"/>
+              <CubicDetachedVertex x="19.4507" y="-15.2659" inRotation="-1.5708" inDistance="5" outRotation="1.42191" outDistance="20.2237"/>
+              <CubicAsymmetricVertex x="-16.5493" y="19.7341" rotation="3.14159" inDistance="11" outDistance="3.33334"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FF40240E" name="Color"/>
+            </Fill>
+          </Shape>
+        </Node>
+        <Node name="Bart" id="0:32">
+          <Shape x="534.5" y="368.4" name="Bartmitte" id="0:33">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-16.5" y="-22.4" outRotation="-0.334738" outDistance="16.2344"/>
+              <CubicDetachedVertex x="22.5" y="-18.4" inRotation="-2.49809" inDistance="13.3333"/>
+              <StraightVertex x="15.5" y="15.6"/>
+              <StraightVertex x="-1.5" y="25.6"/>
+              <StraightVertex x="-22.5" y="13.6"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FF79502E" name="Color"/>
+            </Fill>
+          </Shape>
+          <Shape x="512.309" y="373.714" name="Schnurrbart_links" id="0:34">
+            <PointsPath name="Path">
+              <CubicDetachedVertex x="15.6912" y="-31.7136" outRotation="3.10935" outDistance="31.0161"/>
+              <CubicDetachedVertex x="-39.3088" y="17.2864" inRotation="-1.75065" inDistance="22.3607" outRotation="1.42191" outDistance="20.2237"/>
+              <CubicDetachedVertex x="39.6912" y="12.2864" inRotation="2.29245" inDistance="33.3017"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-39.6912" startY="-31.7136" endX="39.6912" endY="-31.7136" name="Gradient">
+                <GradientStop colorValue="FF754B2D" position="0"/>
+                <GradientStop colorValue="FF7B502F" position="0.55"/>
+                <GradientStop colorValue="FF764D2D" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.2" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+          <Shape x="573.084" y="362.069" name="Schnurrbart_rechts" id="0:35">
+            <PointsPath name="Path">
+              <CubicDetachedVertex x="-41.0836" y="-14.0686" outRotation="-0.728317" outDistance="49.5782"/>
+              <CubicDetachedVertex x="38.9164" y="10.9314" inRotation="-1.1466" inDistance="34.0147" outRotation="2.03444" outDistance="17.8885"/>
+              <CubicDetachedVertex x="-28.0836" y="22.9314" inRotation="0.625485" inDistance="22.2036"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-41.0836" startY="-29.1536" endX="41.0836" endY="-29.1536" name="Gradient">
+                <GradientStop colorValue="FF754B2D" position="0"/>
+                <GradientStop colorValue="FF7B502F" position="0.55"/>
+                <GradientStop colorValue="FF764D2D" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.2" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+        </Node>
+        <Node name="Mund" id="0:36">
+          <Shape x="530.5" y="429.5" name="Mundwinkel" id="0:37">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-4.5" y="5.5" outRotation="-0.321749" outDistance="8.43274"/>
+              <CubicDetachedVertex x="3.5" y="-5.5" inRotation="1.05165" inDistance="5.37484"/>
+              <StraightVertex x="-2.5" y="-2.5"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Fill>
+          </Shape>
+          <Node name="Zaehne" id="0:38">
+            <Shape x="513" y="420" name="Zahnluecke_rechts" id="0:39">
+              <PointsPath name="Path">
+                <StraightVertex x="3" y="-17"/>
+                <StraightVertex x="-3" y="17"/>
+              </PointsPath>
+              <Stroke thickness="3.6" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+            <Shape x="488" y="418" name="Zahnluecke_mitte" id="0:40">
+              <PointsPath name="Path">
+                <StraightVertex x="3" y="-16"/>
+                <StraightVertex x="-3" y="16"/>
+              </PointsPath>
+              <Stroke thickness="3.6" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+            <Shape x="467" y="405.5" name="Zahnluecke_links" id="0:41">
+              <PointsPath name="Path">
+                <CubicDetachedVertex x="4" y="-16.5" outRotation="1.93797" outDistance="9.28559"/>
+                <CubicDetachedVertex x="-4" y="16.5" inRotation="-1.42191" inDistance="13.4825"/>
+              </PointsPath>
+              <Stroke thickness="3.6" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+          </Node>
+          <Shape x="492.224" y="411.366" name="Grinsen" id="0:42">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-17.2244" y="-20.3663" outRotation="-2.43934" outDistance="34.0588"/>
+              <CubicDetachedVertex x="-33.2244" y="9.6337" inRotation="-2.37945" inDistance="30.4138" outRotation="0.764993" outDistance="34.6554"/>
+              <CubicDetachedVertex x="39.7756" y="14.6337" inRotation="1.73594" inDistance="18.2483" outRotation="-1.19029" outDistance="14.3604"/>
+              <CubicDetachedVertex x="42.7756" y="-18.3663" inRotation="1.20362" inDistance="9.28557"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FFF7F6F5" name="Color"/>
+            </Fill>
+            <Stroke thickness="6.4" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+        </Node>
+        <Node name="Scheitel" id="0:43">
+          <Shape x="409.333" y="39.4844" name="Haar_oben" id="0:44">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-44.3333" y="-18.4844" inRotation="2.03444" inDistance="1.49071" outRotation="-0.418224" outDistance="29.5466"/>
+              <CubicDetachedVertex x="44.6667" y="21.5156" inRotation="-1.89935" inDistance="46.4866"/>
+              <CubicDetachedVertex x="37.6667" y="23.5156" outRotation="-1.98321" outDistance="34.9285"/>
+              <CubicDetachedVertex x="-43.3333" y="-16.4844" inRotation="-0.12751" inDistance="39.3192" outRotation="3.14159" outDistance="1.33334"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Fill>
+          </Shape>
+          <Shape x="370.6" y="66.0642" name="Haar_mitte" id="0:45">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-56.6" y="12.9358" inRotation="1.5708" inDistance="1.33334" outRotation="-1.0541" outDistance="50.6063"/>
+              <CubicDetachedVertex x="56.4" y="15.9358" inRotation="-2.03444" inDistance="49.1935" outRotation="1.32582" outDistance="2.74873"/>
+              <CubicDetachedVertex x="53.4" y="17.9358" inRotation="0.46365" inDistance="2.98142" outRotation="-2.20971" outDistance="43.6005"/>
+              <CubicDetachedVertex x="-53.6" y="13.9358" inRotation="-0.813962" inDistance="49.5177" outRotation="2.81984" outDistance="2.10818"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Fill>
+          </Shape>
+          <Shape x="361.5" y="101.932" name="Haar_hinten" id="0:46">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-33.5" y="20.0682" inRotation="1.24905" inDistance="2.10818" outRotation="-1.3734" outDistance="30.5941"/>
+              <CubicDetachedVertex x="33.5" y="-20.9318" inRotation="-3.01327" inDistance="31.257"/>
+              <CubicDetachedVertex x="25.5" y="-13.9318" outRotation="-3.01189" outDistance="23.1948"/>
+              <CubicDetachedVertex x="-30.5" y="20.0682" inRotation="-1.13839" inDistance="28.6356" outRotation="2.1588" outDistance="2.40371"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Fill>
+          </Shape>
+        </Node>
+        <Node name="Gesicht" id="0:47">
+          <Shape x="465.495" y="326.852" name="Brillenschatten" id="0:48">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-51.4953" y="-21.8519" outRotation="1.68791" outDistance="51.3517"/>
+              <CubicDetachedVertex x="36.5047" y="16.1481" inRotation="2.42853" inDistance="48.9183" outRotation="-0.812418" outDistance="17.4483"/>
+              <CubicDetachedVertex x="51.5047" y="-31.8519" inRotation="1.46771" inDistance="19.4365"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FFEFB85E" name="Color"/>
+            </Fill>
+          </Shape>
+          <Shape x="540" y="514.267" name="Kinnkante" id="0:49">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-15" y="10.7333" inRotation="0.463652" inDistance="5.96284" outRotation="-0.688924" outDistance="14.6818"/>
+              <CubicDetachedVertex x="15" y="-11.2667" inRotation="2.58994" inDistance="10.1762" outRotation="2.27305" outDistance="22.7058"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Fill>
+          </Shape>
+          <Shape x="503" y="531.207" name="Kinn" id="0:50">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-39" y="-30.2065" outRotation="-0.516231" outDistance="28.3627"/>
+              <CubicDetachedVertex x="39" y="-26.2065" inRotation="-2.59403" inDistance="32.0139"/>
+              <StraightVertex x="24" y="-8.20654"/>
+              <StraightVertex x="21" y="13.7935"/>
+              <StraightVertex x="1" y="39.7935"/>
+              <StraightVertex x="-30" y="-0.206543"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FFFEC86A" name="Color"/>
+            </Fill>
+          </Shape>
+          <Shape x="472.704" y="294.994" name="Kopfform" id="0:51">
+            <PointsPath name="Path">
+              <CubicDetachedVertex x="-3.70404" y="234.006" outRotation="-1.77712" outDistance="43.9318"/>
+              <CubicDetachedVertex x="-54.704" y="92.0064" inRotation="1.08246" inDistance="36.2353"/>
+              <CubicDetachedVertex x="-71.704" y="53.0064" outRotation="-1.77145" outDistance="60.208"/>
+              <CubicDetachedVertex x="-113.704" y="-84.9936" inRotation="1.1659" inDistance="45.6946" outRotation="-1.98092" outDistance="75.2396"/>
+              <CubicDetachedVertex x="-56.704" y="-225.994" inRotation="2.70692" inDistance="61.7414" outRotation="-0.308053" outDistance="46.1736"/>
+              <CubicDetachedVertex x="59.296" y="-200.994" inRotation="-2.16501" inDistance="44.6542" outRotation="0.947597" outDistance="39.4081"/>
+              <CubicDetachedVertex x="95.296" y="-64.9936" inRotation="-1.77119" inDistance="65.307"/>
+              <CubicDetachedVertex x="112.296" y="-1.99362" outRotation="1.08886" outDistance="73.3553"/>
+              <CubicDetachedVertex x="55.296" y="230.006" inRotation="-0.575072" inDistance="64.3506"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-125.373" startY="-234.006" endX="112.836" endY="70.2019" name="Gradient">
+                <GradientStop colorValue="FFFFCA6C" position="0"/>
+                <GradientStop colorValue="FFFEC668" position="0.5"/>
+                <GradientStop colorValue="FFFFCA6B" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+        </Node>
+        <Node name="Ohr_rechts" id="0:52">
+          <Shape x="598.5" y="296.955" name="Ohrfalte_rechts" id="0:53">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-11.5" y="8.04544" outRotation="-1.28274" outDistance="18.7735"/>
+              <CubicDetachedVertex x="11.5" y="-12.9546" inRotation="-2.76109" inDistance="10.7703" outRotation="3.05093" outDistance="7.36355"/>
+              <CubicDetachedVertex x="-5.5" y="14.0454" inRotation="-1.344" inDistance="17.7889"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FFC98E3E" name="Color"/>
+            </Fill>
+          </Shape>
+          <Shape x="600.113" y="299.969" name="Ohrmuschel_rechts" id="0:54">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-21.1131" y="-27.9692" outRotation="-0.804264" outDistance="37.4833"/>
+              <CubicDetachedVertex x="25.8869" y="13.0308" inRotation="-1.27425" inDistance="37.6431" outRotation="1.87885" outDistance="15.3912"/>
+              <CubicDetachedVertex x="-3.1131" y="38.0308" inRotation="-0.135528" inDistance="14.8024"/>
+              <StraightVertex x="-28.1131" y="6.03076"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-28.1131" startY="-38.0308" endX="25.3018" endY="11.4092" name="Gradient">
+                <GradientStop colorValue="FFFFCA6C" position="0"/>
+                <GradientStop colorValue="FFFEC668" position="0.5"/>
+                <GradientStop colorValue="FFFFCA6B" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+        </Node>
+        <Node name="Haare" id="0:55">
+          <Node name="Seitenhaar_rechts" id="0:56">
+            <Shape x="578" y="192" name="Straehne_rechts" id="0:57">
+              <PointsPath isClosed="true" name="Path">
+                <StraightVertex x="-3" y="-12"/>
+                <StraightVertex x="3" y="7"/>
+                <StraightVertex x="-3" y="12"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF382413" name="Color"/>
+              </Fill>
+            </Shape>
+            <Shape x="574.5" y="140" name="Haarkranz_rechts" id="0:58">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-36.5" y="-22" outRotation="-0.724251" outDistance="23.1421"/>
+                <CubicDetachedVertex x="-26.5" y="-77" inRotation="1.10715" inDistance="23.8514" outRotation="0.694738" outDistance="15.6205"/>
+                <CubicDetachedVertex x="-10.5" y="-33" inRotation="-1.50194" inDistance="19.3793" outRotation="-0.651077" outDistance="17.6005"/>
+                <CubicDetachedVertex x="36.5" y="-31" inRotation="-2.53605" inDistance="21.0818" outRotation="-3.02216" outDistance="16.7863"/>
+                <CubicDetachedVertex x="1.5" y="-15" inRotation="-1.08632" inDistance="14.3139" outRotation="0.0996687" outDistance="20.0998"/>
+                <CubicDetachedVertex x="36.5" y="25" inRotation="-1.61838" inDistance="21.0238" outRotation="-2.29378" outDistance="15.1144"/>
+                <CubicDetachedVertex x="5.5" y="10" inRotation="-0.124354" inDistance="10.7497" outRotation="0.847817" outDistance="22.6716"/>
+                <CubicDetachedVertex x="3.5" y="62" inRotation="-0.71883" inDistance="10.6301"/>
+                <StraightVertex x="-16.5" y="77"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <LinearGradient startX="-36.5" startY="-77" endX="36.5" endY="-77" name="Gradient">
+                  <GradientStop colorValue="FF754B2D" position="0"/>
+                  <GradientStop colorValue="FF7B502F" position="0.55"/>
+                  <GradientStop colorValue="FF764D2D" position="1"/>
+                </LinearGradient>
+              </Fill>
+              <Stroke thickness="6" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+          </Node>
+          <Node name="Seitenhaar_links" id="0:59">
+            <Shape x="360.5" y="285" name="Straehne_links" id="0:60">
+              <PointsPath isClosed="true" name="Path">
+                <StraightVertex x="-4.5" y="-10"/>
+                <StraightVertex x="4.5" y="10"/>
+                <StraightVertex x="-2.5" y="6"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF482C19" name="Color"/>
+              </Fill>
+            </Shape>
+            <Shape x="337.5" y="242.153" name="Haarkranz_links" id="0:61">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="16.5" y="-88.1528" outRotation="-2.7261" outDistance="37.1618"/>
+                <CubicDetachedVertex x="-67.5" y="-56.1528" inRotation="-1.17372" inDistance="33.6155" outRotation="-0.394791" outDistance="17.3333"/>
+                <CubicDetachedVertex x="-26.5" y="-63.1528" inRotation="-2.96692" inDistance="11.5085" outRotation="2.6311" outDistance="28.6531"/>
+                <CubicDetachedVertex x="-50.5" y="8.84723" inRotation="-1.97104" inDistance="28.2312" outRotation="-1.14103" outDistance="17.6005"/>
+                <CubicDetachedVertex x="-21.5" y="-24.1528" inRotation="2.67795" inDistance="13.4164" outRotation="2.1294" outDistance="28.3019"/>
+                <CubicDetachedVertex x="-11.5" y="40.8472" inRotation="-2.49809" inDistance="20" outRotation="-1.5708" outDistance="12.6667"/>
+                <CubicDetachedVertex x="-3.5" y="8.84723" inRotation="2.12245" inDistance="10.1762" outRotation="1.44329" outDistance="26.2128"/>
+                <CubicDetachedVertex x="26.5" y="55.8472" inRotation="-2.83189" inDistance="17.4992"/>
+                <StraightVertex x="44.5" y="92.8472"/>
+                <StraightVertex x="67.5" y="93.8472"/>
+                <StraightVertex x="50.5" y="-18.1528"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <LinearGradient startX="-67.5" startY="-93.8472" endX="67.5" endY="-93.8472" name="Gradient">
+                  <GradientStop colorValue="FF754B2D" position="0"/>
+                  <GradientStop colorValue="FF7B502F" position="0.55"/>
+                  <GradientStop colorValue="FF764D2D" position="1"/>
+                </LinearGradient>
+              </Fill>
+              <Stroke thickness="6" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+          </Node>
+        </Node>
+      </Node>
+      <Node name="Arm_rechts" id="0:62">
+        <Node name="Oberarm_rechts" id="0:63">
+          <Shape x="574" y="755.863" name="Aermelrand" id="0:64">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-25" y="-4.86292" inRotation="0.885067" inDistance="14.2127" outRotation="0.269167" outDistance="20.0555"/>
+              <CubicDetachedVertex x="25" y="-2.86292" inRotation="2.86329" inDistance="14.5602" outRotation="2.03444" outDistance="13.4164"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Fill>
+          </Shape>
+          <Shape x="572.5" y="629.5" name="Achsel_rechts" id="0:65">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-12.5" y="42.5" outRotation="-1.43698" outDistance="34.9794"/>
+              <CubicDetachedVertex x="6.5" y="-42.5" inRotation="1.91957" inDistance="23.4094"/>
+              <StraightVertex x="4.5" y="-20.5"/>
+              <CubicDetachedVertex x="12.5" y="-35.5" outRotation="1.67567" outDistance="19.105"/>
+              <CubicDetachedVertex x="-8.5" y="41.5" inRotation="-1.44895" inDistance="49.366"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Fill>
+          </Shape>
+          <Shape x="580.285" y="636.768" name="Aermel_rechts" id="0:66">
+            <PointsPath name="Path">
+              <CubicDetachedVertex x="-22.2853" y="-119.768" outRotation="-0.202322" outDistance="39.8121"/>
+              <CubicDetachedVertex x="29.7147" y="-59.7684" inRotation="-1.48589" inDistance="47.1699"/>
+              <CubicDetachedVertex x="13.7147" y="118.232" outRotation="2.76109" outDistance="14.3604"/>
+              <CubicDetachedVertex x="-30.2853" y="114.232" inRotation="0.463648" inDistance="17.8885" outRotation="-1.47895" outDistance="50.8811"/>
+              <CubicDetachedVertex x="-9.28528" y="-14.7684" inRotation="1.82905" inDistance="36.5452"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-30.2853" startY="-48.5726" endX="30.2853" endY="48.5726" name="Gradient">
+                <GradientStop colorValue="FFFAEDDA" position="0"/>
+                <GradientStop colorValue="FFF8E9D4" position="0.55"/>
+                <GradientStop colorValue="FFF9EDDB" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+          <Node name="Manschette_rechts" id="0:67">
+            <Shape x="597" y="779.571" name="Saum_rechts" id="0:68">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-9" y="5.42859" inRotation="0.0996714" inDistance="6.69994" outRotation="-0.540418" outDistance="7.77462"/>
+                <CubicDetachedVertex x="7" y="-5.57141" inRotation="2.44686" inDistance="5.20682"/>
+                <CubicDetachedVertex x="9" y="0.428589" outRotation="2.49809" outDistance="6.66665"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Fill>
+            </Shape>
+            <Shape x="540" y="770.5" name="Falte_rechts" id="0:69">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-6" y="-1.5" inRotation="0.98279" inDistance="4.80741"/>
+                <CubicDetachedVertex x="-2" y="-7.5" outRotation="1.16591" outDistance="5.0772"/>
+                <CubicDetachedVertex x="6" y="7.5" inRotation="-2.12939" inDistance="6.28929" outRotation="-2.78282" outDistance="5.69598"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Fill>
+            </Shape>
+            <Shape x="571.499" y="775.365" name="Stoff_rechts" id="0:70">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-33.4985" y="-5.36499" inRotation="2.167" inDistance="22.5586" outRotation="-2.09559" outDistance="21.9545"/>
+                <CubicDetachedVertex x="-16.4985" y="-34.365" inRotation="-2.96692" inDistance="17.2627"/>
+                <CubicDetachedVertex x="22.5015" y="-32.365" outRotation="0.0525831" outDistance="19.0263"/>
+                <CubicDetachedVertex x="31.5015" y="2.63501" inRotation="-0.785398" inDistance="22.6274" outRotation="1.0951" outDistance="37.1214"/>
+                <CubicDetachedVertex x="-21.4985" y="30.635" inRotation="0.282555" inDistance="32.28" outRotation="-2.88904" outDistance="21.3438"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <LinearGradient startX="-40.7186" startY="-13.9182" endX="40.7185" endY="13.9182" name="Gradient">
+                  <GradientStop colorValue="FFFAEDDA" position="0"/>
+                  <GradientStop colorValue="FFF8E9D4" position="0.55"/>
+                  <GradientStop colorValue="FFF9EDDB" position="1"/>
+                </LinearGradient>
+              </Fill>
+              <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+          </Node>
+        </Node>
+        <Node name="Hand_rechts" id="0:71">
+          <Shape x="549.816" y="1017" name="Fingerfalte_innen" id="0:72">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="0.184387" y="-26" inRotation="1.43373" inDistance="19.5164" outRotation="0.851966" outDistance="10.6301"/>
+              <CubicDetachedVertex x="0.184387" y="26" inRotation="-1.13095" inDistance="18.7883"/>
+              <CubicDetachedVertex x="-5.81561" y="24" outRotation="-1.12638" outDistance="15.5063"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Fill>
+          </Shape>
+          <Shape x="572" y="1003.5" name="Fingerfalte_aussen" id="0:73">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-6" y="-19.5" inRotation="1.27934" inDistance="13.9204" outRotation="0.463648" outDistance="4.47214"/>
+              <CubicDetachedVertex x="6" y="17.5" inRotation="-1.5708" inDistance="17"/>
+              <CubicDetachedVertex x="-1" y="19.5" outRotation="-1.51821" outDistance="12.6842"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Fill>
+          </Shape>
+          <Shape x="541.5" y="977.5" name="Handruecken" id="0:74">
+            <PointsPath isClosed="true" name="Path">
+              <StraightVertex x="-16.5" y="-46.5"/>
+              <StraightVertex x="9.5" y="-44.5"/>
+              <StraightVertex x="35.5" y="-1.5"/>
+              <StraightVertex x="33.5" y="24.5"/>
+              <StraightVertex x="25.5" y="13.5"/>
+              <StraightVertex x="30.5" y="40.5"/>
+              <StraightVertex x="17.5" y="46.5"/>
+              <StraightVertex x="11.5" y="26.5"/>
+              <StraightVertex x="3.5" y="46.5"/>
+              <StraightVertex x="-9.5" y="39.5"/>
+              <StraightVertex x="-13.5" y="12.5"/>
+              <StraightVertex x="-18.5" y="1.5"/>
+              <StraightVertex x="-31.5" y="17.5"/>
+              <StraightVertex x="-35.5" y="-1.5"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FFFFCA6D" name="Color"/>
+            </Fill>
+          </Shape>
+          <Shape x="507.446" y="979.584" name="Daumen_rechts" id="0:75">
+            <PointsPath name="Path">
+              <CubicDetachedVertex x="14.5537" y="-44.5842" outRotation="2.53784" outDistance="35.2278"/>
+              <CubicDetachedVertex x="-11.4463" y="18.4158" inRotation="-1.32582" inDistance="20.6155" outRotation="1.91957" outDistance="35.1141"/>
+              <CubicDetachedVertex x="11.5537" y="28.4158" inRotation="1.94378" inDistance="24.6982" outRotation="-1.21202" outDistance="5.69598"/>
+              <CubicDetachedVertex x="14.5537" y="4.41583" inRotation="1.5708" inDistance="10.6667"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-14.5537" startY="-44.5842" endX="13.0983" endY="13.3752" name="Gradient">
+                <GradientStop colorValue="FFFFCA6C" position="0"/>
+                <GradientStop colorValue="FFFEC668" position="0.5"/>
+                <GradientStop colorValue="FFFFCA6B" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+          <Shape x="535.815" y="1019.03" name="Zeigefinger_rechts" id="0:76">
+            <PointsPath name="Path">
+              <CubicDetachedVertex x="16.1853" y="-3.02942" outRotation="1.5708" outDistance="24"/>
+              <CubicDetachedVertex x="-12.8147" y="33.9706" inRotation="0.643501" inDistance="15" outRotation="-2.35619" outDistance="18.3848"/>
+              <CubicDetachedVertex x="-12.8147" y="-36.0294" inRotation="1.16893" inDistance="43.4626"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-16.1854" startY="-36.0294" endX="14.5668" endY="10.8088" name="Gradient">
+                <GradientStop colorValue="FFFFCA6C" position="0"/>
+                <GradientStop colorValue="FFFEC668" position="0.5"/>
+                <GradientStop colorValue="FFFFCA6B" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+          <Shape x="555.311" y="1018.99" name="Mittelfinger_rechts" id="0:77">
+            <PointsPath name="Path">
+              <CubicDetachedVertex x="18.6892" y="-7.98883" outRotation="1.43373" outDistance="29.2746"/>
+              <CubicDetachedVertex x="-9.31079" y="27.0112" inRotation="0.753151" inDistance="21.9317"/>
+              <StraightVertex x="-19.3108" y="-5.98883"/>
+              <StraightVertex x="-6.31079" y="-31.9888"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-19.3108" startY="-31.9888" endX="17.3797" endY="9.59662" name="Gradient">
+                <GradientStop colorValue="FFFFCA6C" position="0"/>
+                <GradientStop colorValue="FFFEC668" position="0.5"/>
+                <GradientStop colorValue="FFFFCA6B" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+          <Shape x="574.497" y="982.017" name="Kleinfinger_rechts" id="0:78">
+            <PointsPath name="Path">
+              <CubicDetachedVertex x="-19.4969" y="-41.0165" outRotation="0.904827" outDistance="17.8045"/>
+              <CubicDetachedVertex x="7.50305" y="-7.01654" inRotation="-2.35619" inDistance="14.1421" outRotation="0.901157" outDistance="30.6105"/>
+              <CubicDetachedVertex x="2.50305" y="39.9835" inRotation="0.35299" inDistance="20.2485"/>
+              <StraightVertex x="-16.4969" y="9.98346"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-19.4969" startY="-41.0165" endX="17.5472" endY="12.3049" name="Gradient">
+                <GradientStop colorValue="FFFFCA6C" position="0"/>
+                <GradientStop colorValue="FFFEC668" position="0.5"/>
+                <GradientStop colorValue="FFFFCA6B" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+        </Node>
+        <Node name="Unterarm_rechts" id="0:79">
+          <Shape x="562" y="814" name="Aermelschatten" id="0:80">
+            <PointsPath isClosed="true" name="Path">
+              <StraightVertex x="-15" y="-10"/>
+              <StraightVertex x="17" y="-5"/>
+              <CubicDetachedVertex x="14" y="10" outRotation="3.14159" outDistance="10"/>
+              <CubicDetachedVertex x="-17" y="3" inRotation="0.412411" inDistance="11.6429"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FFECB355" name="Color"/>
+            </Fill>
+          </Shape>
+          <Shape x="553" y="862.5" name="Armhaut_rechts" id="0:81">
+            <PointsPath name="Path">
+              <CubicDetachedVertex x="-5" y="-76.5" outRotation="1.70632" outDistance="44.4072"/>
+              <CubicDetachedVertex x="-31" y="72.5" inRotation="-1.36877" inDistance="56.482"/>
+              <CubicDetachedVertex x="2" y="76.5" outRotation="-1.36177" outDistance="44.979"/>
+              <CubicDetachedVertex x="31" y="-59.5" inRotation="1.78189" inDistance="47.7261"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-31" startY="-76.5" endX="27.9" endY="22.95" name="Gradient">
+                <GradientStop colorValue="FFFFCA6C" position="0"/>
+                <GradientStop colorValue="FFFEC668" position="0.5"/>
+                <GradientStop colorValue="FFFFCA6B" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+        </Node>
+      </Node>
+      <Node name="Oberkoerper" id="0:82">
+        <Shape x="499" y="533.071" name="Hals" id="0:83">
+          <PointsPath isClosed="true" name="Path">
+            <CubicDetachedVertex x="-38" y="-45.0714" outRotation="1.5708" outDistance="28.6667"/>
+            <CubicDetachedVertex x="-2" y="31.9286" inRotation="-2.38476" inDistance="33.0118"/>
+            <CubicDetachedVertex x="4" y="43.9286" outRotation="0.927299" outDistance="3.33335"/>
+            <CubicDetachedVertex x="10" y="37.9286" inRotation="1.86225" inDistance="6.96022" outRotation="-0.885067" outDistance="14.2127"/>
+            <CubicDetachedVertex x="38" y="-15.0714" inRotation="1.63736" inDistance="30.0666"/>
+            <StraightVertex x="35" y="-45.0714"/>
+          </PointsPath>
+          <Fill name="Fill">
+            <LinearGradient startX="-38" startY="-45.0714" endX="34.2" endY="13.5215" name="Gradient">
+              <GradientStop colorValue="FFFFCA6C" position="0"/>
+              <GradientStop colorValue="FFFEC668" position="0.5"/>
+              <GradientStop colorValue="FFFFCA6B" position="1"/>
+            </LinearGradient>
+          </Fill>
+          <Stroke thickness="5.5" cap="round" join="round" name="Stroke">
+            <SolidColor colorValue="FF050302" name="Color"/>
+          </Stroke>
+        </Shape>
+        <Node name="Kragen" id="0:84">
+          <Shape x="531.121" y="548.996" name="Kragen_rechts" id="0:85">
+            <PointsPath isClosed="true" name="Path">
+              <StraightVertex x="-26.1212" y="28.0042"/>
+              <CubicDetachedVertex x="9.87878" y="-53.9958" outRotation="-0.0356991" outDistance="28.0179"/>
+              <CubicDetachedVertex x="10.8788" y="54.0042" inRotation="-1.01649" inDistance="24.6982" outRotation="-2.1588" outDistance="24.037"/>
+              <CubicDetachedVertex x="-15.1212" y="26.0042" inRotation="-0.321746" inDistance="4.21636"/>
+              <StraightVertex x="-22.1212" y="31.0042"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-26.1212" startY="-21.6017" endX="26.1212" endY="21.6017" name="Gradient">
+                <GradientStop colorValue="FFFAEDDA" position="0"/>
+                <GradientStop colorValue="FFF8E9D4" position="0.55"/>
+                <GradientStop colorValue="FFF9EDDB" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.2" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+          <Shape x="472.293" y="547.431" name="Kragen_links" id="0:86">
+            <PointsPath isClosed="true" name="Path">
+              <StraightVertex x="28.7068" y="26.569"/>
+              <CubicDetachedVertex x="-8.29321" y="-55.431" outRotation="-3.00904" outDistance="10.0885"/>
+              <CubicDetachedVertex x="-28.2932" y="-30.431" inRotation="-1.38768" inDistance="18.306" outRotation="1.74547" outDistance="17.2627"/>
+              <CubicDetachedVertex x="-8.29321" y="55.569" inRotation="-2.2143" inDistance="15" outRotation="-0.913721" outDistance="29.4694"/>
+              <CubicDetachedVertex x="23.7068" y="28.569" inRotation="-2.1294" inDistance="6.28931"/>
+              <StraightVertex x="28.7068" y="32.569"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-28.7068" startY="-22.2276" endX="28.7068" endY="22.2276" name="Gradient">
+                <GradientStop colorValue="FFFAEDDA" position="0"/>
+                <GradientStop colorValue="FFF8E9D4" position="0.55"/>
+                <GradientStop colorValue="FFF9EDDB" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.2" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+        </Node>
+        <Node name="Krawatte" id="0:87">
+          <Shape x="504.5" y="596.75" name="Knoten" id="0:88">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-26.5" y="-19.75" inRotation="1.39094" inDistance="14.9071" outRotation="-0.496424" outDistance="18.1965"/>
+              <CubicDetachedVertex x="26.5" y="-19.75" inRotation="-2.72017" inDistance="21.187" outRotation="1.81577" outDistance="21.9899"/>
+              <CubicDetachedVertex x="8.5" y="26.25" inRotation="-0.950544" inDistance="11.4698"/>
+              <CubicDetachedVertex x="-11.5" y="26.25" outRotation="-2.00056" outDistance="17.6005"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-26.5" startY="-26.25" endX="26.5" endY="-26.25" name="Gradient">
+                <GradientStop colorValue="FF323541" position="0"/>
+                <GradientStop colorValue="FF383B48" position="0.55"/>
+                <GradientStop colorValue="FF343745" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+          <Shape x="491.441" y="736" name="Binder" id="0:89">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="2.55902" y="-119" outRotation="1.70335" outDistance="45.3982"/>
+              <CubicDetachedVertex x="-25.441" y="83" inRotation="-1.68145" inDistance="18.1108" outRotation="1.18019" outDistance="12.2565"/>
+              <CubicDetachedVertex x="-0.440979" y="120" inRotation="-2.30361" inDistance="17.9382" outRotation="-0.866301" outDistance="17.4992"/>
+              <CubicDetachedVertex x="25.559" y="83" inRotation="2.0577" inDistance="12.8236" outRotation="-1.59518" outDistance="41.0122"/>
+              <CubicDetachedVertex x="19.559" y="-120" inRotation="1.6248" inDistance="74.108"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-25.559" startY="-120" endX="25.559" endY="-120" name="Gradient">
+                <GradientStop colorValue="FF323541" position="0"/>
+                <GradientStop colorValue="FF383B48" position="0.55"/>
+                <GradientStop colorValue="FF343745" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.1" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+        </Node>
+        <Node name="Hemd" id="0:90">
+          <Node name="Brusttasche" id="0:91">
+            <Shape x="543.5" y="680.181" name="Taschennaht" id="0:92">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-24.5" y="25.8188" inRotation="1.1659" inDistance="15.2315" outRotation="0.588003" outDistance="14.4222"/>
+                <CubicDetachedVertex x="8.5" y="17.8188" inRotation="1.78189" inDistance="14.3178"/>
+                <StraightVertex x="17.5" y="-33.1812"/>
+                <StraightVertex x="24.5" y="-35.1812"/>
+                <CubicDetachedVertex x="13.5" y="21.8188" outRotation="1.92957" outDistance="17.088"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Fill>
+            </Shape>
+            <Shape x="544" y="650" name="Taschenrand" id="0:93">
+              <PointsPath isClosed="true" name="Path">
+                <StraightVertex x="-22" y="7"/>
+                <CubicDetachedVertex x="-22" y="-3" outRotation="-1.3734" outDistance="5.09902"/>
+                <CubicDetachedVertex x="22" y="-7" inRotation="2.84067" inDistance="30.3645"/>
+                <CubicDetachedVertex x="22" y="-2" outRotation="2.75327" outDistance="15.8465"/>
+                <CubicDetachedVertex x="-21" y="-3" inRotation="0.44442" inDistance="15.5063"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Fill>
+            </Shape>
+            <Shape x="542" y="678.347" name="Tasche" id="0:94">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-20" y="-32.3472" outRotation="0.2783" outDistance="14.5602"/>
+                <CubicDetachedVertex x="23" y="-33.3472" inRotation="2.83354" inDistance="15.3912"/>
+                <CubicDetachedVertex x="12" y="18.6528" outRotation="1.86624" outDistance="16.0277"/>
+                <CubicDetachedVertex x="-23" y="28.6528" inRotation="0.434671" inDistance="20.5805"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <LinearGradient startX="-23" startY="-13.3389" endX="23" endY="13.3389" name="Gradient">
+                  <GradientStop colorValue="FFFAEDDA" position="0"/>
+                  <GradientStop colorValue="FFF8E9D4" position="0.55"/>
+                  <GradientStop colorValue="FFF9EDDB" position="1"/>
+                </LinearGradient>
+              </Fill>
+            </Shape>
+            <Shape x="546.112" y="632.954" name="Stift" id="0:95">
+              <PointsPath isClosed="true" name="Path">
+                <StraightVertex x="-9.11218" y="17.0464"/>
+                <CubicDetachedVertex x="-2.11218" y="-11.9536" outRotation="-1.44644" outDistance="8.06226"/>
+                <CubicDetachedVertex x="8.88782" y="-9.95361" inRotation="-1.32582" inDistance="8.24621"/>
+                <StraightVertex x="4.88782" y="17.0464"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF373330" name="Color"/>
+              </Fill>
+              <Stroke thickness="5" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+          </Node>
+          <Node name="Hemdknitter" id="0:96">
+            <Shape x="522" y="802" name="Saumfalte_rechts" id="0:97">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-18" y="4" outRotation="-0.172192" outDistance="15.5635"/>
+                <CubicDetachedVertex x="18" y="-8" inRotation="2.58994" inDistance="10.1762" outRotation="2.03445" outDistance="10.435"/>
+                <CubicDetachedVertex x="-18" y="8" inRotation="-0.0688555" inDistance="19.3792"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Fill>
+            </Shape>
+            <Shape x="445" y="827.5" name="Saumfalte_unten" id="0:98">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-14" y="-6.5" inRotation="1.10715" inDistance="7.45358"/>
+                <StraightVertex x="14" y="4.5"/>
+                <CubicDetachedVertex x="2" y="6.5" outRotation="-2.87534" outDistance="7.60118"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Fill>
+            </Shape>
+            <Shape x="447" y="799.5" name="Saumfalte_links" id="0:99">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-25" y="-11.5" inRotation="1.046" inDistance="14.6364" outRotation="0.597176" outDistance="20.1549"/>
+                <CubicDetachedVertex x="25" y="7.5" inRotation="-3.06176" inDistance="16.7199"/>
+                <CubicDetachedVertex x="23" y="11.5" outRotation="-3.0339" outDistance="24.8104"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Fill>
+            </Shape>
+            <Shape x="456.5" y="775.5" name="Bauchfalte" id="0:100">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-18.5" y="-19.5" inRotation="1.27536" inDistance="16.0277" outRotation="1.02225" outDistance="14.0634"/>
+                <CubicDetachedVertex x="18.5" y="14.5" inRotation="-2.58994" inDistance="20.3525"/>
+                <CubicDetachedVertex x="15.5" y="19.5" outRotation="-2.60664" outDistance="20.9231"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Fill>
+            </Shape>
+            <Shape x="401" y="744.5" name="Seitenfalte" id="0:101">
+              <PointsPath isClosed="true" name="Path">
+                <StraightVertex x="-6" y="9.5"/>
+                <CubicDetachedVertex x="6" y="-17.5" outRotation="1.5708" outDistance="9.33331"/>
+                <CubicDetachedVertex x="-3" y="17.5" inRotation="-1.1659" inDistance="15.2315"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Fill>
+            </Shape>
+            <Shape x="431.5" y="631" name="Achsel_links" id="0:102">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-23.5" y="-77" inRotation="1.43699" inDistance="52.469" outRotation="1.07145" outDistance="25.0599"/>
+                <CubicDetachedVertex x="23.5" y="77" inRotation="-1.98413" inDistance="62.2415" outRotation="-2.17949" outDistance="40.2244"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Fill>
+            </Shape>
+            <Shape x="407.5" y="515.5" name="Schulterfalte" id="0:103">
+              <PointsPath isClosed="true" name="Path">
+                <StraightVertex x="-9.5" y="-7.5"/>
+                <CubicDetachedVertex x="-3.5" y="-9.5" outRotation="0.7854" outDistance="9.4281"/>
+                <CubicDetachedVertex x="9.5" y="9.5" inRotation="-1.89255" inDistance="6.32456"/>
+                <StraightVertex x="-9.5" y="-4.5"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Fill>
+            </Shape>
+          </Node>
+          <Shape x="496.867" y="670.861" name="Rumpf" id="0:104">
+            <PointsPath name="Path">
+              <CubicDetachedVertex x="-94.8674" y="-161.861" outRotation="-0.32175" outDistance="21.0818"/>
+              <CubicDetachedVertex x="-52.8674" y="-145.861" inRotation="-2.0032" inDistance="19.0904"/>
+              <CubicDetachedVertex x="31.1326" y="-143.861" outRotation="-0.507098" outDistance="41.1825"/>
+              <CubicDetachedVertex x="112.133" y="-118.861" inRotation="-1.69215" inDistance="41.3038"/>
+              <StraightVertex x="66.1326" y="8.13892"/>
+              <CubicDetachedVertex x="45.1326" y="162.139" outRotation="3.0231" outDistance="28.1977"/>
+              <CubicDetachedVertex x="-44.8674" y="162.139" inRotation="0.103792" inDistance="32.1731" outRotation="3.05359" outDistance="34.1321"/>
+              <CubicDetachedVertex x="-108.867" y="137.139" inRotation="1.10715" inDistance="22.3607" outRotation="-2.01064" outDistance="18.7883"/>
+              <CubicDetachedVertex x="-98.8674" y="84.1389" inRotation="1.96559" inDistance="26" outRotation="-1.60304" outDistance="41.3548"/>
+              <CubicDetachedVertex x="-85.8674" y="-78.8611" inRotation="1.71823" inDistance="68.0718"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-112.133" startY="-65.8555" endX="112.133" endY="65.8556" name="Gradient">
+                <GradientStop colorValue="FFFAEDDA" position="0"/>
+                <GradientStop colorValue="FFF8E9D4" position="0.55"/>
+                <GradientStop colorValue="FFF9EDDB" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+        </Node>
+      </Node>
+      <Node name="Arm_links" id="0:105">
+        <Node name="Unterarm_links" id="0:106">
+          <Shape x="298.121" y="408" name="Armbeuge_links" id="0:107">
+            <PointsPath name="Path">
+              <CubicDetachedVertex x="58.8793" y="-74" outRotation="2.70624" outDistance="47.4236"/>
+              <CubicDetachedVertex x="-52.1207" y="-7" inRotation="-0.815692" inDistance="23.3452" outRotation="2.39321" outDistance="12.7366"/>
+              <CubicDetachedVertex x="-51.1207" y="25" inRotation="-2.23909" inDistance="16.1383" outRotation="0.880351" outDistance="19.8886"/>
+              <CubicDetachedVertex x="-4.1207" y="74" inRotation="-2.39321" inDistance="25.4733" outRotation="-0.785398" outDistance="16.0278"/>
+              <CubicDetachedVertex x="19.8793" y="33" inRotation="1.85459" inDistance="16.6667"/>
+              <CubicDetachedVertex x="0.879303" y="12" outRotation="-0.761013" outDistance="19.3333"/>
+              <CubicDetachedVertex x="57.8793" y="-29" inRotation="2.61352" inDistance="27.7849"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-58.8793" startY="-74" endX="52.9914" endY="22.2" name="Gradient">
+                <GradientStop colorValue="FFFFCA6C" position="0"/>
+                <GradientStop colorValue="FFFEC668" position="0.5"/>
+                <GradientStop colorValue="FFFFCA6B" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+          <Node name="Hand_links" id="0:108">
+            <Shape x="412.5" y="352.302" name="Ringfinger_links" id="0:109">
+              <PointsPath name="Path">
+                <CubicDetachedVertex x="-18.5" y="1.69769" outRotation="-0.708627" outDistance="24.5854"/>
+                <CubicDetachedVertex x="18.5" y="-3.30231" inRotation="-2.01317" inDistance="14.0159"/>
+                <StraightVertex x="-4.5" y="11.6977"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <LinearGradient startX="-18.5" startY="-11.6977" endX="16.65" endY="3.50931" name="Gradient">
+                  <GradientStop colorValue="FFFFCA6C" position="0"/>
+                  <GradientStop colorValue="FFFEC668" position="0.5"/>
+                  <GradientStop colorValue="FFFFCA6B" position="1"/>
+                </LinearGradient>
+              </Fill>
+              <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+            <Shape x="411.5" y="333.245" name="Mittelfinger_links" id="0:110">
+              <PointsPath name="Path">
+                <CubicDetachedVertex x="-18.5" y="2.75531" outRotation="-0.887087" outDistance="23.2188"/>
+                <CubicDetachedVertex x="18.5" y="-4.24469" inRotation="-2.2143" inDistance="16.6667"/>
+                <StraightVertex x="12.5" y="12.7553"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <LinearGradient startX="-18.5" startY="-12.7553" endX="16.65" endY="3.8266" name="Gradient">
+                  <GradientStop colorValue="FFFFCA6C" position="0"/>
+                  <GradientStop colorValue="FFFEC668" position="0.5"/>
+                  <GradientStop colorValue="FFFFCA6B" position="1"/>
+                </LinearGradient>
+              </Fill>
+              <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+            <Shape x="400" y="310.985" name="Zeigefinger_links" id="0:111">
+              <PointsPath name="Path">
+                <CubicDetachedVertex x="-25" y="7.01514" outRotation="-0.962995" outDistance="18.6786"/>
+                <CubicDetachedVertex x="12" y="-5.98486" inRotation="-2.69717" inDistance="15.5063"/>
+                <StraightVertex x="25" y="9.01514"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <LinearGradient startX="-25" startY="-9.01517" endX="22.5" endY="2.70453" name="Gradient">
+                  <GradientStop colorValue="FFFFCA6C" position="0"/>
+                  <GradientStop colorValue="FFFEC668" position="0.5"/>
+                  <GradientStop colorValue="FFFFCA6B" position="1"/>
+                </LinearGradient>
+              </Fill>
+              <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+            <Shape x="386.556" y="315.5" name="Daumen_links" id="0:112">
+              <PointsPath name="Path">
+                <CubicDetachedVertex x="-8.55554" y="11.5" outRotation="-1.80189" outDistance="11.6428"/>
+                <CubicDetachedVertex x="1.44446" y="-13.5" inRotation="2.62245" inDistance="10.7497"/>
+                <StraightVertex x="9.44446" y="13.5"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <LinearGradient startX="-9.44443" startY="-13.5" endX="8.5" endY="4.04999" name="Gradient">
+                  <GradientStop colorValue="FFFFCA6C" position="0"/>
+                  <GradientStop colorValue="FFFEC668" position="0.5"/>
+                  <GradientStop colorValue="FFFFCA6B" position="1"/>
+                </LinearGradient>
+              </Fill>
+              <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+            <Shape x="368.529" y="315.5" name="Handzwischenraum" id="0:113">
+              <PointsPath name="Path">
+                <CubicDetachedVertex x="-5.52942" y="14.5" outRotation="-2.05527" outDistance="14.3139"/>
+                <CubicDetachedVertex x="8.47058" y="-14.5" inRotation="2.7468" inDistance="17.3333"/>
+              </PointsPath>
+              <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+            <Shape x="385.5" y="347" name="Handflaeche_links" id="0:114">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-38.5" y="-7" outRotation="-0.507098" outDistance="20.5913"/>
+                <CubicDetachedVertex x="7.5" y="-36" inRotation="2.28489" inDistance="19.8494"/>
+                <StraightVertex x="38.5" y="5"/>
+                <StraightVertex x="-36.5" y="36"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <LinearGradient startX="-38.5" startY="-36" endX="34.65" endY="10.8" name="Gradient">
+                  <GradientStop colorValue="FFFFCA6C" position="0"/>
+                  <GradientStop colorValue="FFFEC668" position="0.5"/>
+                  <GradientStop colorValue="FFFFCA6B" position="1"/>
+                </LinearGradient>
+              </Fill>
+              <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+          </Node>
+        </Node>
+        <Node name="Oberarm_links" id="0:115">
+          <Node name="Manschette_links" id="0:116">
+            <Shape x="300" y="462" name="Innenseite_links" id="0:117">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-19" y="27" inRotation="-1.344" inDistance="26.6833" outRotation="-0.124354" outDistance="21.4994"/>
+                <CubicDetachedVertex x="19" y="-27" inRotation="1.69023" inDistance="33.5725" outRotation="2.66425" outDistance="21.7664"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF766B5B" name="Color"/>
+              </Fill>
+              <Stroke thickness="2.6" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+            <Shape x="336" y="446" name="Falte_links" id="0:118">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-4" y="-11" outRotation="1.10715" outDistance="5.96285"/>
+                <CubicDetachedVertex x="-1" y="11" inRotation="-1.49949" inDistance="9.35712" outRotation="-0.785398" outDistance="4.71406"/>
+                <CubicDetachedVertex x="4" y="-5" inRotation="1.5708" inDistance="7.33334"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Fill>
+            </Shape>
+            <Shape x="292.5" y="510.042" name="Saum_links" id="0:119">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-11.5" y="-1.04166" outRotation="0.08314" outDistance="8.02773"/>
+                <CubicDetachedVertex x="11.5" y="-5.04166" inRotation="2.71496" inDistance="8.05538" outRotation="1.99743" outDistance="8.05535"/>
+                <CubicDetachedVertex x="-8.5" y="4.95834" inRotation="0.0665702" inDistance="10.0222"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Fill>
+            </Shape>
+            <Shape x="309.287" y="478.053" name="Stoff_links" id="0:120">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-24.2871" y="33.9469" inRotation="1.4158" inDistance="32.3883" outRotation="-3.07502" outDistance="30.0666"/>
+                <CubicDetachedVertex x="-23.2871" y="-25.0531" inRotation="2.26553" inDistance="31.241" outRotation="-1.05165" outDistance="32.249"/>
+                <CubicDetachedVertex x="27.7129" y="-34.0531" inRotation="-1.75065" inDistance="33.541" outRotation="0.0767719" outDistance="26.0768"/>
+                <CubicDetachedVertex x="28.7129" y="23.9469" inRotation="-1.03038" inDistance="23.3238" outRotation="2.09686" outDistance="35.8469"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <LinearGradient startX="-42.8005" startY="-21.2862" endX="42.8006" endY="21.2862" name="Gradient">
+                  <GradientStop colorValue="FFFAEDDA" position="0"/>
+                  <GradientStop colorValue="FFF8E9D4" position="0.55"/>
+                  <GradientStop colorValue="FFF9EDDB" position="1"/>
+                </LinearGradient>
+              </Fill>
+              <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+          </Node>
+          <Shape x="369.368" y="529.5" name="Aermel_links" id="0:121">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="58.6316" y="75.5" inRotation="-1.26274" inDistance="46.1736"/>
+              <StraightVertex x="-66.3684" y="-29.5"/>
+              <StraightVertex x="-32.3684" y="-75.5"/>
+              <CubicDetachedVertex x="43.6316" y="-13.5" outRotation="0.568524" outDistance="28.48"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-66.3684" startY="-30.2" endX="66.3684" endY="30.2" name="Gradient">
+                <GradientStop colorValue="FFFAEDDA" position="0"/>
+                <GradientStop colorValue="FFF8E9D4" position="0.55"/>
+                <GradientStop colorValue="FFF9EDDB" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+        </Node>
+      </Node>
+      <Node name="Beine" id="0:122">
+        <Node name="Guertel" id="0:123">
+          <Node name="Schnalle" id="0:124">
+            <Shape x="483" y="850.5" name="Verschluss" id="0:125">
+              <PointsPath isClosed="true" name="Path">
+                <StraightVertex x="-15" y="-9.5"/>
+                <StraightVertex x="15" y="-9.5"/>
+                <StraightVertex x="14" y="9.5"/>
+                <StraightVertex x="-15" y="9.5"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF090706" name="Color"/>
+              </Fill>
+              <Stroke thickness="5" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+            <Shape x="482.938" y="850" name="Rahmen" id="0:126">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-25.9375" y="-13" outRotation="-1.5708" outDistance="5.33331"/>
+                <CubicDetachedVertex x="-17.9375" y="-21" inRotation="3.14159" inDistance="5.33334"/>
+                <CubicDetachedVertex x="17.0625" y="-21" outRotation="0" outDistance="6"/>
+                <CubicDetachedVertex x="26.0625" y="-12" inRotation="-1.5708" inDistance="6"/>
+                <CubicDetachedVertex x="26.0625" y="12" outRotation="1.5708" outDistance="5.33331"/>
+                <CubicDetachedVertex x="17.0625" y="20" inRotation="0" inDistance="6" outRotation="3.03094" outDistance="12.0738"/>
+                <CubicDetachedVertex x="-19.9375" y="20" inRotation="0.104875" inDistance="12.7366" outRotation="3.14159" outDistance="4.66666"/>
+                <CubicDetachedVertex x="-25.9375" y="11" inRotation="1.68145" inDistance="6.03692"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FFAD9A81" name="Color"/>
+              </Fill>
+              <Stroke thickness="5" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+          </Node>
+          <Shape x="524.143" y="849.5" name="Schlaufe_rechts" id="0:127">
+            <PointsPath name="Path">
+              <StraightVertex x="-6.14282" y="20.5"/>
+              <StraightVertex x="-7.14282" y="-19.5"/>
+              <CubicDetachedVertex x="5.85718" y="-20.5" outRotation="1.45592" outDistance="17.4483"/>
+              <CubicDetachedVertex x="4.85718" y="20.5" inRotation="-1.31019" inDistance="10.3495"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-7.14282" startY="-20.5" endX="7.14288" endY="-20.5" name="Gradient">
+                <GradientStop colorValue="FF675848" position="0"/>
+                <GradientStop colorValue="FF6E5E4F" position="0.55"/>
+                <GradientStop colorValue="FF6B5B4B" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="3.6" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+          <Shape x="435.6" y="850.5" name="Schlaufe_links" id="0:128">
+            <PointsPath name="Path">
+              <CubicDetachedVertex x="-6.60004" y="19.5" outRotation="-1.8491" outDistance="4.85343"/>
+              <CubicDetachedVertex x="-5.60004" y="-20.5" inRotation="1.66146" inDistance="22.0907"/>
+              <StraightVertex x="7.39996" y="-20.5"/>
+              <StraightVertex x="6.39996" y="20.5"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-7.39999" startY="-20.5" endX="7.39996" endY="-20.5" name="Gradient">
+                <GradientStop colorValue="FF675848" position="0"/>
+                <GradientStop colorValue="FF6E5E4F" position="0.55"/>
+                <GradientStop colorValue="FF6B5B4B" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="3.6" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+          <Shape x="478" y="841.891" name="Riemen" id="0:129">
+            <PointsPath isClosed="true" name="Path">
+              <StraightVertex x="-73" y="-19.8913"/>
+              <CubicDetachedVertex x="-73" y="11.1087" outRotation="0.507098" outDistance="20.5913"/>
+              <CubicDetachedVertex x="70" y="18.1087" inRotation="3.07274" inDistance="77.517"/>
+              <StraightVertex x="73" y="-20.8913"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FF4A3728" name="Color"/>
+            </Fill>
+            <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+        </Node>
+        <Node name="Becken" id="0:130">
+          <Shape x="490.5" y="896" name="Hosennaht_rechts" id="0:131">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="0.5" y="-32" inRotation="1.59579" inDistance="26.675"/>
+              <CubicDetachedVertex x="4.5" y="-32" outRotation="1.5708" outDistance="34"/>
+              <CubicDetachedVertex x="-4.5" y="32" inRotation="-0.965253" inDistance="10.5409" outRotation="-1.40565" outDistance="16.2207"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Fill>
+          </Shape>
+          <Shape x="472" y="895.5" name="Hosennaht_links" id="0:132">
+            <PointsPath isClosed="true" name="Path">
+              <StraightVertex x="-1" y="-30.5"/>
+              <CubicDetachedVertex x="3" y="-30.5" outRotation="1.59352" outDistance="29.3409"/>
+              <CubicDetachedVertex x="-3" y="30.5" inRotation="-1.28474" inDistance="11.8133"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Fill>
+          </Shape>
+          <Shape x="472" y="945.257" name="Schrittnaht" id="0:133">
+            <PointsPath isClosed="true" name="Path">
+              <CubicDetachedVertex x="-30" y="4.74304" inRotation="-0.113793" inDistance="23.4852" outRotation="-1.07145" outDistance="12.53"/>
+              <CubicDetachedVertex x="30" y="1.74304" inRotation="-2.24554" inDistance="12.8062" outRotation="-3.10161" outDistance="16.68"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Fill>
+          </Shape>
+          <Shape x="475.5" y="933" name="Schritt" id="0:134">
+            <PointsPath isClosed="true" name="Path">
+              <StraightVertex x="-79.5" y="-13"/>
+              <StraightVertex x="79.5" y="-13"/>
+              <StraightVertex x="73.5" y="10"/>
+              <StraightVertex x="22.5" y="12"/>
+              <StraightVertex x="-31.5" y="13"/>
+              <StraightVertex x="-77.5" y="10"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-79.5" startY="-13" endX="79.5" endY="-13" name="Gradient">
+                <GradientStop colorValue="FF675848" position="0"/>
+                <GradientStop colorValue="FF6E5E4F" position="0.55"/>
+                <GradientStop colorValue="FF6B5B4B" position="1"/>
+              </LinearGradient>
+            </Fill>
+          </Shape>
+          <Shape x="475" y="878.5" name="Hose" id="0:135">
+            <PointsPath name="Path">
+              <CubicDetachedVertex x="-83" y="50.5" outRotation="-1.5458" outDistance="26.675"/>
+              <CubicDetachedVertex x="-65" y="-40.5" inRotation="1.89255" inDistance="35.8391"/>
+              <CubicDetachedVertex x="74" y="-55.5" outRotation="1.4317" outDistance="33.6584"/>
+              <CubicDetachedVertex x="83" y="55.5" inRotation="-1.60357" inDistance="40.6885"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-83" startY="-55.5" endX="83" endY="-55.5" name="Gradient">
+                <GradientStop colorValue="FF675848" position="0"/>
+                <GradientStop colorValue="FF6E5E4F" position="0.55"/>
+                <GradientStop colorValue="FF6B5B4B" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+        </Node>
+        <Node name="Bein_rechts" id="0:136">
+          <Shape x="521.157" y="1023.5" name="Oberschenkel_rechts" id="0:137">
+            <PointsPath name="Path">
+              <CubicDetachedVertex x="-32.1572" y="127.5" outRotation="-1.47471" outDistance="83.3847"/>
+              <CubicDetachedVertex x="-37.1572" y="-80.5" inRotation="1.28182" inDistance="77.201"/>
+              <StraightVertex x="-17.1572" y="-127.5"/>
+              <CubicDetachedVertex x="34.8428" y="-119.5" outRotation="1.3816" outDistance="31.9026"/>
+              <CubicDetachedVertex x="17.8428" y="115.5" inRotation="-1.43337" inDistance="126.526"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-37.1572" startY="-127.5" endX="37.1572" endY="-127.5" name="Gradient">
+                <GradientStop colorValue="FF675848" position="0"/>
+                <GradientStop colorValue="FF6E5E4F" position="0.55"/>
+                <GradientStop colorValue="FF6B5B4B" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+          <Node name="Unterschenkel_rechts" id="0:138">
+            <Shape x="527.117" y="1167.5" name="Kniekehle_rechts" id="0:139">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-16.1173" y="-11.5" inRotation="0.477346" inDistance="21.7664" outRotation="2.35619" outDistance="8.48528"/>
+                <CubicDetachedVertex x="16.8827" y="11.5" inRotation="-2.35619" inDistance="11.3137" outRotation="-2.03444" outDistance="5.96289"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Fill>
+            </Shape>
+            <Shape x="528.017" y="1142.5" name="Kniefalte_rechts" id="0:140">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="13.9833" y="-8.5" outRotation="1.5153" outDistance="12.0185"/>
+                <CubicDetachedVertex x="-14.0167" y="12.5" inRotation="-0.103082" inDistance="19.4365" outRotation="-0.348773" outDistance="15.6063"/>
+                <CubicDetachedVertex x="8.98328" y="-12.5" inRotation="1.62955" inDistance="11.353"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Fill>
+            </Shape>
+            <Shape x="536.6" y="1228.57" name="Hosenbein_rechts_unten" id="0:141">
+              <PointsPath name="Path">
+                <CubicDetachedVertex x="-47.6" y="-83.5682" outRotation="1.78947" outDistance="6.14637"/>
+                <CubicDetachedVertex x="-46.6" y="-63.5682" inRotation="-1.83705" inDistance="7.60121" outRotation="1.23837" outDistance="59.2434"/>
+                <CubicDetachedVertex x="4.39996" y="91.4318" inRotation="-1.87127" inDistance="49.5536" outRotation="0.257326" outDistance="13.098"/>
+                <CubicDetachedVertex x="48.4" y="79.4318" inRotation="2.54441" inDistance="20.155" outRotation="-1.79427" outDistance="45.1221"/>
+                <CubicDetachedVertex x="9.39996" y="-59.5682" inRotation="1.26274" inDistance="46.1736" outRotation="-0.927297" outDistance="16.6667"/>
+                <CubicDetachedVertex x="2.39996" y="-92.5682" inRotation="0.533706" inDistance="17.0359"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <LinearGradient startX="-48.4" startY="-92.5682" endX="48.4" endY="-92.5682" name="Gradient">
+                  <GradientStop colorValue="FF675848" position="0"/>
+                  <GradientStop colorValue="FF6E5E4F" position="0.55"/>
+                  <GradientStop colorValue="FF6B5B4B" position="1"/>
+                </LinearGradient>
+              </Fill>
+              <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+            <Shape x="565.856" y="1329.13" name="Umschlag_rechts" id="0:142">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-28.8563" y="-15.1267" inRotation="2.76109" inDistance="7.18022"/>
+                <CubicDetachedVertex x="16.1437" y="-28.1267" outRotation="-0.0713033" outDistance="9.35709"/>
+                <CubicDetachedVertex x="32.1437" y="-19.1267" inRotation="-1.76819" inDistance="6.79865"/>
+                <CubicDetachedVertex x="37.1437" y="4.87329" outRotation="1.41815" outDistance="13.1529"/>
+                <CubicDetachedVertex x="-29.8563" y="22.8733" inRotation="1.24905" inDistance="15.8114"/>
+                <CubicDetachedVertex x="-36.8563" y="-2.12671" outRotation="-1.78946" outDistance="6.14636"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <LinearGradient startX="-37.1896" startY="-28.2175" endX="37.1896" endY="-28.2175" name="Gradient">
+                  <GradientStop colorValue="FF675848" position="0"/>
+                  <GradientStop colorValue="FF6E5E4F" position="0.55"/>
+                  <GradientStop colorValue="FF6B5B4B" position="1"/>
+                </LinearGradient>
+              </Fill>
+              <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+          </Node>
+          <Node name="Fuss_rechts" id="0:143">
+            <Node name="Schuh_rechts" id="0:144">
+              <Shape x="544.95" y="1428.65" name="Senkel_rechts_unten" id="0:145">
+                <PointsPath isClosed="true" name="Path">
+                  <CubicDetachedVertex x="-21.9498" y="1.34973" inRotation="-0.117112" inDistance="11.4115" outRotation="-1.5708" outDistance="19"/>
+                  <CubicDetachedVertex x="19.0502" y="0.349731" inRotation="-2.41861" inDistance="22.6716" outRotation="0.785398" outDistance="9.8995"/>
+                  <CubicDetachedVertex x="12.0502" y="10.3497" inRotation="0.62025" inDistance="8.60233" outRotation="-2.56728" outDistance="13.499"/>
+                </PointsPath>
+                <Fill name="Fill">
+                  <LinearGradient startX="-21.9498" startY="-4.76453" endX="21.9498" endY="4.76453" name="Gradient">
+                    <GradientStop colorValue="FFFAEDDA" position="0"/>
+                    <GradientStop colorValue="FFF8E9D4" position="0.55"/>
+                    <GradientStop colorValue="FFF9EDDB" position="1"/>
+                  </LinearGradient>
+                </Fill>
+                <Stroke thickness="4" cap="round" join="round" name="Stroke">
+                  <SolidColor colorValue="FF050302" name="Color"/>
+                </Stroke>
+              </Shape>
+              <Shape x="557.146" y="1412.31" name="Senkel_rechts_oben" id="0:146">
+                <PointsPath isClosed="true" name="Path">
+                  <CubicDetachedVertex x="-21.1462" y="1.68567" inRotation="-0.0525798" inDistance="12.6842" outRotation="-1.48406" outDistance="23.0868"/>
+                  <CubicDetachedVertex x="18.8538" y="0.685669" inRotation="-2.30361" inDistance="13.4536" outRotation="0.927295" outDistance="10"/>
+                  <CubicDetachedVertex x="11.8538" y="9.68567" inRotation="0.694738" inDistance="7.81025" outRotation="-2.57025" outDistance="11.0955"/>
+                </PointsPath>
+                <Fill name="Fill">
+                  <LinearGradient startX="-21.1462" startY="-4.60559" endX="21.1462" endY="4.60559" name="Gradient">
+                    <GradientStop colorValue="FFFAEDDA" position="0"/>
+                    <GradientStop colorValue="FFF8E9D4" position="0.55"/>
+                    <GradientStop colorValue="FFF9EDDB" position="1"/>
+                  </LinearGradient>
+                </Fill>
+                <Stroke thickness="4" cap="round" join="round" name="Stroke">
+                  <SolidColor colorValue="FF050302" name="Color"/>
+                </Stroke>
+              </Shape>
+              <Shape x="560.637" y="1473.11" name="Sohle_rechts" id="0:147">
+                <PointsPath isClosed="true" name="Path">
+                  <CubicDetachedVertex x="-72.6373" y="1.88623" inRotation="1.70335" inDistance="10.0885" outRotation="1.0122" outDistance="18.868"/>
+                  <CubicAsymmetricVertex x="4.36267" y="2.88623" rotation="-0.558599" inDistance="28.3019" outDistance="37.7359"/>
+                  <CubicDetachedVertex x="71.3627" y="-37.1138" inRotation="2.22364" inDistance="21.4009" outRotation="1.44109" outDistance="23.1948"/>
+                  <CubicDetachedVertex x="66.3627" y="-4.11377" inRotation="-0.643501" inDistance="10" outRotation="2.46685" outDistance="12.8062"/>
+                  <CubicDetachedVertex x="27.3627" y="14.8862" inRotation="-0.643501" inDistance="15" outRotation="2.50268" outDistance="43.6005"/>
+                  <CubicDetachedVertex x="-69.6373" y="24.8862" inRotation="1.08632" inDistance="21.4709" outRotation="-2.12939" outDistance="6.28936"/>
+                </PointsPath>
+                <Fill name="Fill">
+                  <LinearGradient startX="-73.2087" startY="-14.8455" endX="73.2087" endY="14.8455" name="Gradient">
+                    <GradientStop colorValue="FFFAEDDA" position="0"/>
+                    <GradientStop colorValue="FFF8E9D4" position="0.55"/>
+                    <GradientStop colorValue="FFF9EDDB" position="1"/>
+                  </LinearGradient>
+                </Fill>
+                <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+                  <SolidColor colorValue="FF050302" name="Color"/>
+                </Stroke>
+              </Shape>
+              <Shape x="525" y="1471.18" name="Kappe_rechts" id="0:148">
+                <PointsPath isClosed="true" name="Path">
+                  <CubicDetachedVertex x="-38" y="6.82324" outRotation="-1.46014" outDistance="12.0738"/>
+                  <CubicDetachedVertex x="-22" y="-25.1768" inRotation="2.35619" inDistance="13.1994" outRotation="-0.141897" outDistance="28.2843"/>
+                  <CubicDetachedVertex x="38" y="7.82324" inRotation="-2.07014" inDistance="25.0599"/>
+                  <StraightVertex x="12" y="25.8232"/>
+                </PointsPath>
+                <Fill name="Fill">
+                  <LinearGradient startX="-38" startY="-10.3292" endX="38" endY="10.3293" name="Gradient">
+                    <GradientStop colorValue="FFFAEDDA" position="0"/>
+                    <GradientStop colorValue="FFF8E9D4" position="0.55"/>
+                    <GradientStop colorValue="FFF9EDDB" position="1"/>
+                  </LinearGradient>
+                </Fill>
+                <Stroke thickness="4.8" cap="round" join="round" name="Stroke">
+                  <SolidColor colorValue="FF050302" name="Color"/>
+                </Stroke>
+              </Shape>
+              <Shape x="559.025" y="1442.12" name="Oberleder_rechts" id="0:149">
+                <PointsPath isClosed="true" name="Path">
+                  <CubicDetachedVertex x="-72.0253" y="33.8811" outRotation="-1.43373" outDistance="19.5164"/>
+                  <CubicDetachedVertex x="-35.0253" y="-14.1189" inRotation="2.61919" inDistance="25.3859"/>
+                  <CubicDetachedVertex x="-14.0253" y="-39.1189" outRotation="-1.63522" outDistance="31.0644"/>
+                  <CubicDetachedVertex x="29.9747" y="-36.1189" inRotation="-1.75065" inDistance="22.3607" outRotation="0.432407" outDistance="9.54523"/>
+                  <CubicDetachedVertex x="46.9747" y="-41.1189" inRotation="1.91957" inDistance="7.80318"/>
+                  <CubicDetachedVertex x="43.9747" y="-51.1189" outRotation="0.132552" outDistance="15.1327"/>
+                  <CubicDetachedVertex x="71.9747" y="4.8811" inRotation="-1.52084" inDistance="20.025"/>
+                  <StraightVertex x="24.9747" y="48.8811"/>
+                  <StraightVertex x="-39.0253" y="57.8811"/>
+                </PointsPath>
+                <Fill name="Fill">
+                  <LinearGradient startX="-72.0253" startY="-57.881" endX="72.0253" endY="-57.881" name="Gradient">
+                    <GradientStop colorValue="FF2C2827" position="0"/>
+                    <GradientStop colorValue="FF383332" position="0.52"/>
+                    <GradientStop colorValue="FF2D2828" position="1"/>
+                  </LinearGradient>
+                </Fill>
+                <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+                  <SolidColor colorValue="FF050302" name="Color"/>
+                </Stroke>
+              </Shape>
+            </Node>
+            <Node name="Socke_rechts" id="0:150">
+              <Shape x="573.5" y="1358.13" name="Sockenschatten_rechts" id="0:151">
+                <PointsPath isClosed="true" name="Path">
+                  <StraightVertex x="-17.5" y="-2.1333"/>
+                  <StraightVertex x="15.5" y="-10.1333"/>
+                  <CubicDetachedVertex x="17.5" y="-1.1333" outRotation="2.3562" outDistance="12.2565"/>
+                  <CubicDetachedVertex x="-14.5" y="9.8667" inRotation="0.10488" inDistance="12.7367"/>
+                </PointsPath>
+                <Fill name="Fill">
+                  <SolidColor colorValue="FFCFC5B7" name="Color"/>
+                </Fill>
+              </Shape>
+              <Shape x="579.5" y="1374.5" name="Strumpf_rechts" id="0:152">
+                <PointsPath isClosed="true" name="Path">
+                  <StraightVertex x="-29.5" y="-33.5"/>
+                  <StraightVertex x="8.5" y="-38.5"/>
+                  <StraightVertex x="29.5" y="35.5"/>
+                  <StraightVertex x="-14.5" y="38.5"/>
+                </PointsPath>
+                <Fill name="Fill">
+                  <LinearGradient startX="-29.5" startY="-15.4" endX="29.5" endY="15.4" name="Gradient">
+                    <GradientStop colorValue="FFFAEDDA" position="0"/>
+                    <GradientStop colorValue="FFF8E9D4" position="0.55"/>
+                    <GradientStop colorValue="FFF9EDDB" position="1"/>
+                  </LinearGradient>
+                </Fill>
+                <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+                  <SolidColor colorValue="FF050302" name="Color"/>
+                </Stroke>
+              </Shape>
+            </Node>
+          </Node>
+        </Node>
+        <Node name="Bein_links" id="0:153">
+          <Shape x="432.053" y="1029.5" name="Oberschenkel_links" id="0:154">
+            <PointsPath name="Path">
+              <CubicDetachedVertex x="-14.0526" y="88.5" outRotation="-1.74242" outDistance="76.1183"/>
+              <CubicDetachedVertex x="-39.0526" y="-116.5" inRotation="1.7088" inDistance="36.3456"/>
+              <StraightVertex x="19.9474" y="-121.5"/>
+              <CubicDetachedVertex x="28.9474" y="-86.5" outRotation="2.11935" outDistance="21.095"/>
+              <CubicDetachedVertex x="39.9474" y="121.5" inRotation="-1.70577" inDistance="81.7435"/>
+            </PointsPath>
+            <Fill name="Fill">
+              <LinearGradient startX="-39.9474" startY="-121.5" endX="39.9474" endY="-121.5" name="Gradient">
+                <GradientStop colorValue="FF675848" position="0"/>
+                <GradientStop colorValue="FF6E5E4F" position="0.55"/>
+                <GradientStop colorValue="FF6B5B4B" position="1"/>
+              </LinearGradient>
+            </Fill>
+            <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+              <SolidColor colorValue="FF050302" name="Color"/>
+            </Stroke>
+          </Shape>
+          <Node name="Unterschenkel_links" id="0:155">
+            <Shape x="435.5" y="1164.35" name="Kniekehle_links" id="0:156">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-11.5" y="3.65369" inRotation="1.03038" inDistance="5.83095" outRotation="-1.24905" outDistance="3.16228"/>
+                <CubicDetachedVertex x="11.5" y="-5.34631" inRotation="2.62245" inDistance="16.1245" outRotation="1.8491" outDistance="7.28011"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Fill>
+            </Shape>
+            <Shape x="428" y="1126.5" name="Kniefalte_links" id="0:157">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-14" y="-13.5" outRotation="1.15629" outDistance="18.2086"/>
+                <CubicDetachedVertex x="14" y="16.5" inRotation="-2.85554" inDistance="11.8134" outRotation="-2.45267" outDistance="14.6818"/>
+                <CubicDetachedVertex x="-8" y="-16.5" inRotation="1.31347" inDistance="13.0979"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Fill>
+            </Shape>
+            <Shape x="427" y="1218.75" name="Hosenbein_links_unten" id="0:158">
+              <PointsPath name="Path">
+                <CubicDetachedVertex x="-7" y="-103.75" outRotation="2.4859" outDistance="32.8024"/>
+                <CubicDetachedVertex x="-9" y="-64.75" inRotation="-1.44644" inDistance="8.06226" outRotation="2.4275" outDistance="19.8494"/>
+                <CubicDetachedVertex x="-13" y="-35.75" inRotation="-2.03444" inDistance="8.94427"/>
+                <CubicDetachedVertex x="-45" y="91.25" outRotation="0.694738" outDistance="15.6205"/>
+                <CubicDetachedVertex x="-2" y="103.25" inRotation="3.02216" inDistance="16.7862"/>
+                <CubicDetachedVertex x="44" y="-56.75" outRotation="-1.29249" outDistance="4.85337"/>
+                <CubicDetachedVertex x="44" y="-74.75" inRotation="1.39094" inDistance="7.4536"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <LinearGradient startX="-45" startY="-103.75" endX="45" endY="-103.75" name="Gradient">
+                  <GradientStop colorValue="FF675848" position="0"/>
+                  <GradientStop colorValue="FF6E5E4F" position="0.55"/>
+                  <GradientStop colorValue="FF6B5B4B" position="1"/>
+                </LinearGradient>
+              </Fill>
+              <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+            <Shape x="401.37" y="1330.6" name="Umschlag_links" id="0:159">
+              <PointsPath isClosed="true" name="Path">
+                <CubicDetachedVertex x="-31.3699" y="-20.5996" outRotation="-1.39094" outDistance="7.4536"/>
+                <CubicDetachedVertex x="-14.3699" y="-27.5996" inRotation="-2.88099" inDistance="10.3494"/>
+                <CubicDetachedVertex x="24.6301" y="-16.5996" outRotation="0.260599" outDistance="10.3494"/>
+                <CubicDetachedVertex x="35.6301" y="-1.59961" inRotation="-1.22203" inDistance="7.80317"/>
+                <CubicDetachedVertex x="28.6301" y="23.4004" outRotation="1.8693" outDistance="13.6015"/>
+                <CubicDetachedVertex x="-36.3699" y="5.40039" inRotation="1.73594" inDistance="18.2483"/>
+              </PointsPath>
+              <Fill name="Fill">
+                <LinearGradient startX="-36.4722" startY="-28.6663" endX="36.4722" endY="-28.6663" name="Gradient">
+                  <GradientStop colorValue="FF675848" position="0"/>
+                  <GradientStop colorValue="FF6E5E4F" position="0.55"/>
+                  <GradientStop colorValue="FF6B5B4B" position="1"/>
+                </LinearGradient>
+              </Fill>
+              <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF050302" name="Color"/>
+              </Stroke>
+            </Shape>
+          </Node>
+          <Node name="Fuss_links" id="0:160">
+            <Node name="Schuh_links" id="0:161">
+              <Shape x="426.77" y="1429.57" name="Senkel_links_unten" id="0:162">
+                <PointsPath isClosed="true" name="Path">
+                  <CubicDetachedVertex x="-19.7696" y="0.425903" inRotation="2.27942" inDistance="9.21954" outRotation="-0.825377" outDistance="17.6918"/>
+                  <CubicDetachedVertex x="22.2304" y="0.425903" inRotation="-1.61838" inDistance="21.0238" outRotation="-3.03093" outDistance="12.0739"/>
+                  <CubicDetachedVertex x="-12.7696" y="11.4259" inRotation="-0.652844" inDistance="14.2673" outRotation="2.62245" outDistance="8.06226"/>
+                </PointsPath>
+                <Fill name="Fill">
+                  <LinearGradient startX="-22.2304" startY="-4.99841" endX="22.2304" endY="4.99841" name="Gradient">
+                    <GradientStop colorValue="FFFAEDDA" position="0"/>
+                    <GradientStop colorValue="FFF8E9D4" position="0.55"/>
+                    <GradientStop colorValue="FFF9EDDB" position="1"/>
+                  </LinearGradient>
+                </Fill>
+                <Stroke thickness="4" cap="round" join="round" name="Stroke">
+                  <SolidColor colorValue="FF050302" name="Color"/>
+                </Stroke>
+              </Shape>
+              <Shape x="413.354" y="1414.65" name="Senkel_links_oben" id="0:163">
+                <PointsPath isClosed="true" name="Path">
+                  <CubicDetachedVertex x="-19.3538" y="1.35425" inRotation="2.27942" inDistance="9.21954" outRotation="-0.828849" outDistance="16.2788"/>
+                  <CubicDetachedVertex x="21.6462" y="-0.645752" inRotation="-1.71969" inDistance="20.2237" outRotation="-3.08284" outDistance="11.3529"/>
+                  <CubicDetachedVertex x="-12.3538" y="10.3542" inRotation="-0.614663" inDistance="13.8724" outRotation="2.44685" outDistance="7.81025"/>
+                </PointsPath>
+                <Fill name="Fill">
+                  <LinearGradient startX="-21.6462" startY="-4.81885" endX="21.6462" endY="4.81873" name="Gradient">
+                    <GradientStop colorValue="FFFAEDDA" position="0"/>
+                    <GradientStop colorValue="FFF8E9D4" position="0.55"/>
+                    <GradientStop colorValue="FFF9EDDB" position="1"/>
+                  </LinearGradient>
+                </Fill>
+                <Stroke thickness="4" cap="round" join="round" name="Stroke">
+                  <SolidColor colorValue="FF050302" name="Color"/>
+                </Stroke>
+              </Shape>
+              <Shape x="411.222" y="1477.38" name="Sohle_links" id="0:164">
+                <PointsPath isClosed="true" name="Path">
+                  <CubicDetachedVertex x="-73.2224" y="-33.3839" inRotation="1.69912" inDistance="31.257" outRotation="1.05165" outDistance="16.1245"/>
+                  <CubicDetachedVertex x="-5.22244" y="0.616089" inRotation="-2.70497" inDistance="33.1059" outRotation="0.424194" outDistance="34.0147"/>
+                  <CubicDetachedVertex x="74.7776" y="-2.38391" inRotation="2.24554" inDistance="19.2094" outRotation="1.52537" outDistance="22.0227"/>
+                  <CubicDetachedVertex x="58.7776" y="30.6161" inRotation="-0.302885" inDistance="16.7631" outRotation="2.89115" outDistance="44.3847"/>
+                  <CubicDetachedVertex x="-37.2224" y="11.6161" inRotation="0.270947" inDistance="18.6815" outRotation="-2.87947" outDistance="42.45"/>
+                </PointsPath>
+                <Fill name="Fill">
+                  <LinearGradient startX="-75.0508" startY="-13.3535" endX="75.0508" endY="13.3535" name="Gradient">
+                    <GradientStop colorValue="FFFAEDDA" position="0"/>
+                    <GradientStop colorValue="FFF8E9D4" position="0.55"/>
+                    <GradientStop colorValue="FFF9EDDB" position="1"/>
+                  </LinearGradient>
+                </Fill>
+                <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+                  <SolidColor colorValue="FF050302" name="Color"/>
+                </Stroke>
+              </Shape>
+              <Shape x="447.526" y="1472.06" name="Kappe_links" id="0:165">
+                <PointsPath isClosed="true" name="Path">
+                  <CubicDetachedVertex x="-38.5263" y="10.937" outRotation="-1.22524" outDistance="26.5707"/>
+                  <CubicDetachedVertex x="21.4737" y="-26.063" inRotation="-2.9442" inDistance="25.4951" outRotation="0.694738" outDistance="15.6205"/>
+                  <CubicDetachedVertex x="38.4737" y="4.93701" inRotation="-1.50838" inDistance="10.6874"/>
+                  <StraightVertex x="18.4737" y="26.937"/>
+                </PointsPath>
+                <Fill name="Fill">
+                  <LinearGradient startX="-38.5263" startY="-10.7748" endX="38.5263" endY="10.7748" name="Gradient">
+                    <GradientStop colorValue="FFFAEDDA" position="0"/>
+                    <GradientStop colorValue="FFF8E9D4" position="0.55"/>
+                    <GradientStop colorValue="FFF9EDDB" position="1"/>
+                  </LinearGradient>
+                </Fill>
+                <Stroke thickness="4.8" cap="round" join="round" name="Stroke">
+                  <SolidColor colorValue="FF050302" name="Color"/>
+                </Stroke>
+              </Shape>
+              <Shape x="412.736" y="1442.62" name="Oberleder_links" id="0:166">
+                <PointsPath isClosed="true" name="Path">
+                  <CubicDetachedVertex x="-72.7356" y="13.38" outRotation="-1.71969" outDistance="20.2237"/>
+                  <CubicDetachedVertex x="-48.7356" y="-47.62" inRotation="2.96692" inDistance="17.2627"/>
+                  <CubicDetachedVertex x="-50.7356" y="-37.62" outRotation="1.24905" outDistance="8.43274"/>
+                  <CubicDetachedVertex x="-32.7356" y="-32.62" inRotation="2.67795" inDistance="10.435" outRotation="-1.4289" outDistance="21.2132"/>
+                  <CubicDetachedVertex x="12.2644" y="-38.62" inRotation="-1.53956" inDistance="32.0156"/>
+                  <CubicDetachedVertex x="36.2644" y="-12.62" outRotation="0.536434" outDistance="28.6976"/>
+                  <CubicDetachedVertex x="73.2644" y="35.38" inRotation="-1.5708" inDistance="17.3334"/>
+                  <StraightVertex x="58.2644" y="56.38"/>
+                  <StraightVertex x="-44.7356" y="35.38"/>
+                </PointsPath>
+                <Fill name="Fill">
+                  <LinearGradient startX="-73.2644" startY="-56.38" endX="73.2644" endY="-56.38" name="Gradient">
+                    <GradientStop colorValue="FF2C2827" position="0"/>
+                    <GradientStop colorValue="FF383332" position="0.52"/>
+                    <GradientStop colorValue="FF2D2828" position="1"/>
+                  </LinearGradient>
+                </Fill>
+                <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+                  <SolidColor colorValue="FF050302" name="Color"/>
+                </Stroke>
+              </Shape>
+            </Node>
+            <Node name="Socke_links" id="0:167">
+              <Shape x="394.5" y="1358.62" name="Sockenschatten_links" id="0:168">
+                <PointsPath isClosed="true" name="Path">
+                  <CubicDetachedVertex x="-17.5" y="0.375" inRotation="0.718833" inDistance="14.1735"/>
+                  <StraightVertex x="-13.5" y="-12.625"/>
+                  <StraightVertex x="17.5" y="-3.625"/>
+                  <CubicDetachedVertex x="14.5" y="12.375" outRotation="3.01723" outDistance="10.7497"/>
+                </PointsPath>
+                <Fill name="Fill">
+                  <SolidColor colorValue="FFCFC5B7" name="Color"/>
+                </Fill>
+              </Shape>
+              <Shape x="390" y="1378.5" name="Strumpf_links" id="0:169">
+                <PointsPath isClosed="true" name="Path">
+                  <StraightVertex x="-11" y="-44.5"/>
+                  <StraightVertex x="29" y="-41.5"/>
+                  <StraightVertex x="16" y="26.5"/>
+                  <StraightVertex x="-26" y="44.5"/>
+                  <StraightVertex x="-29" y="30.5"/>
+                </PointsPath>
+                <Fill name="Fill">
+                  <LinearGradient startX="-29" startY="-17.8" endX="29" endY="17.8" name="Gradient">
+                    <GradientStop colorValue="FFFAEDDA" position="0"/>
+                    <GradientStop colorValue="FFF8E9D4" position="0.55"/>
+                    <GradientStop colorValue="FFF9EDDB" position="1"/>
+                  </LinearGradient>
+                </Fill>
+                <Stroke thickness="6.8" cap="round" join="round" name="Stroke">
+                  <SolidColor colorValue="FF050302" name="Color"/>
+                </Stroke>
+              </Shape>
+            </Node>
+          </Node>
+        </Node>
+      </Node>
+    </Node>
+    <Shape x="486" y="1486" name="Bodenschatten" id="0:170">
+      <Ellipse originX="0.5" originY="0.5" width="396" height="72" name="Path"/>
+      <Fill name="Fill">
+        <SolidColor colorValue="FFBFBFBF" name="Color"/>
+      </Fill>
+    </Shape>
+    <Shape x="512" y="768" name="Hintergrund" id="0:171">
+      <Rectangle originX="0.5" originY="0.5" width="1024" height="1536" name="Path"/>
+      <Fill name="Fill">
+        <SolidColor colorValue="FFFFFFFF" name="Color"/>
+      </Fill>
+    </Shape>
+  </Artboard>
+</Rive>
