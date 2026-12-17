@@ -7,7 +7,7 @@
   "platforms": [
     "youtube"
   ],
-  "status": "storyboard",
+  "status": "review",
   "sources": [
     {
       "title": "Eclipse Mosquitto · mqtt(7)",
@@ -40,6 +40,22 @@
     {
       "title": "Traefik · Docker routing",
       "url": "https://doc.traefik.io/traefik/reference/routing-configuration/other-providers/docker/"
+    },
+    {
+      "title": "Docker · Volumes",
+      "url": "https://docs.docker.com/engine/storage/volumes/"
+    },
+    {
+      "title": "Docker · Compose",
+      "url": "https://docs.docker.com/compose/"
+    },
+    {
+      "title": "Docker · Container und VM",
+      "url": "https://docs.docker.com/learn/content/what-is-a-container/"
+    },
+    {
+      "title": "Traefik · HTTP-Router",
+      "url": "https://doc.traefik.io/traefik/reference/routing-configuration/http/routing/router/"
     }
   ],
   "scenes": [
@@ -52,13 +68,27 @@
         "prepare.ts",
         "record.ts"
       ]
+    },
+    {
+      "file": "scenes/full/index.html",
+      "assets": [
+        "scenes/pilot/pilot.js",
+        "scenes/full/episode.js",
+        "scenes/full/rooms.js",
+        "chapters.json",
+        "full.ts",
+        "record-full.ts",
+        "sound.ts",
+        "verify.ts",
+        "release.ts"
+      ]
     }
   ],
   "publishedOn": null,
   "review": {
-    "facts": false,
+    "facts": true,
     "rights": false,
-    "technical": false,
+    "technical": true,
     "creative": false
   }
 }

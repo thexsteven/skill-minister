@@ -23,8 +23,8 @@ for (const name of ["camera.js", "world.js"]) {
 copyFileSync(`${scene}/pilot.js`, `${directory}/assets/pilot.js`);
 copyFileSync("episodes/EP-0002/scenes/study.js", `${directory}/assets/study.js`);
 const duration = 41.5;
-const { mouths } = narration(directory, take, duration, 200, patches);
-const cue: Fall = { start: 529, variant: "minister_faceplant" };
+export const { mouths, speech } = narration(directory, take, duration, 200, patches);
+export const cue: Fall = { start: 529, variant: "minister_faceplant" };
 const html = readFileSync(`${scene}/index.html`, "utf8")
   .replaceAll("DURATION", String(duration))
   .replace("IMPACT", String(impact(cue) / fps))

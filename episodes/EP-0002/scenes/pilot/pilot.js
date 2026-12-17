@@ -254,7 +254,7 @@ export async function setup(canvas, { mouths, cues }) {
     );
   }
 
-  return seconds => {
+  const render = seconds => {
     const f = Math.max(0, Math.min(mouths.length - 1, Math.floor(fps * seconds + 1e-6)));
     const { body } = poseAt(f, cues);
     const first = walkAt(body, 12);
@@ -334,4 +334,5 @@ export async function setup(canvas, { mouths, cues }) {
     }
     canvas.dataset.frame = String(f);
   };
+  return Object.assign(render, { postOffice, foot, parcel, actor, sprite });
 }
