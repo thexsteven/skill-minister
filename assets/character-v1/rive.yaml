@@ -1,4 +1,9 @@
 name: character-v1
+workspace: 1763069  # skill minister
 exclude:
   - minister.svg
   - reference.png
+push:
+  projectId: 2105821
+  fileId: 2805511
+main: "Character-V1"

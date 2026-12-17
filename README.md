@@ -107,12 +107,37 @@ rive assets/character-v1 --verify
 rive assets/character-v1 --viewport=512x768 --fit=contain
 ```
 
-Die Vorschau aktualisiert sich beim Speichern von `scene.rml`. Für den
-[SVG-Import im Desktop-Editor](https://rive.app/docs/editor/assets/svg)
-liegt [minister.svg](assets/character-v1/minister.svg) mit denselben Gruppen
-bereit. Die Dateien synchronisieren sich nicht automatisch. Für eine native
-Kopie des aktuellen RML-Stands nach `rive login` im Vorschaufenster
-**File → Export .rev…** wählen. Exporte bleiben lokal in `exports/`.
+Die Vorschau aktualisiert sich beim Speichern von `scene.rml`. Im Desktop-Editor
+unter **skill minister → Personal Files → [character-v1](https://editor.rive.app/file/character-v1/2805511)**
+im Designmodus arbeiten. Die Datei ist in `rive.yaml` verknüpft. Die Objekt-IDs
+in `scene.rml` beibehalten. Die ursprüngliche SVG bleibt als Vorlage erhalten.
+
+### Änderungen aus dem Editor übernehmen
+
+Nach der Synchronisierung im Editor bei Bedarf mit `rive login` anmelden.
+Vor [`rive pull`](https://rive.app/docs/cli/reference/commands) mit
+`git status --short -- assets/character-v1` prüfen, ob lokale Änderungen
+vorliegen. Diese zuerst sichern, da der Pull lokale Dateien überschreibt.
+Ein erneuter Push würde umgekehrt Änderungen im Editor überschreiben.
+
+```sh
+rive pull assets/character-v1
+rive assets/character-v1 --verify
+rive inspect assets/character-v1 --summary
+git diff -w -- assets/character-v1
+npm run check
+```
+
+Die lokale Vorschau mit dem Editor vergleichen. Die CLI schreibt vier
+Leerzeichen pro Ebene. Vor dem Commit die Einrückung auf zwei zurücksetzen.
+Bei reinen Formänderungen nur `scene.rml` versionieren.
+
+```sh
+git add -- assets/character-v1/scene.rml
+git diff --cached --check
+git diff --cached -- assets/character-v1/scene.rml
+git commit -m "content: refine Character V1 in Rive" -- assets/character-v1/scene.rml
+```
 
 ## EP-0001 · Vollständige Folge
 
