@@ -21,6 +21,34 @@ auf der Voreinstellung lassen. **Jetzt hinfallen** setzt die gewählte Variante
 an das aktuelle Bild. Mit dem Schieber und den Pfeilen einzelne Bilder prüfen.
 Der Ton spielt beim Vorwärtslauf. Eine neue Bewegung verwirft den Teststurz.
 
+## Gehen und Kamera
+
+[Pilot](../episodes/EP-0002/scenes/pilot/pilot.js) und [Startbefehle](../README.md#ep-0002--living-cartoon-world).
+Der Gang steuert direkt die vorhandenen Rive-Knochen. Die Kombinationen
+sind Laufzeitfunktionen, keine zusätzlichen Timelines im Editor.
+
+| Bewegung | Verwendung |
+| --- | --- |
+| `walk_cycle`, `idle_to_walk`, `walk_to_stop` | `walkAt(body - start, steps)` mit mindestens zwei Schritten. Der erste beschleunigt, der letzte schließt auf. Außerhalb der Strecke ruht der Gang. |
+| `walk_and_talk` | `actor.draw(frame, { walk, mouth: mouths[frame] })` |
+| `walk_and_explain` | Dazu `body: "explain"` und `offset` als Startbild in Körperzeit setzen. Die Geste nach 96 Bildern ablösen. |
+| `look_at_object` | `gaze: { x: 1, y: 0.3 }` für rechts und leicht nach unten. Je Achse von −1 bis 1 einblenden. |
+| `point_at_object` | `body: "point_right"` oder `"point_left"`, Blick und Gestenstart dazugeben. |
+| `walk_faceplant`, `get_up_and_continue_walking` | Für `walkAt` die Körperzeit `poseAt(frame, cues).body` verwenden. Dieselben `cues` und das absolute Bild an `actor.draw` geben. |
+
+Ein Schritt dauert 18 Bilder. Die Strecke beträgt `(steps - 1) * 246`
+Artboard-Pixel. `walk.distance` mit dem Maßstab der Figur multiplizieren
+und zum bisherigen Weg addieren. Die Weltkoordinate des Standfußes bleibt
+konstant. Bei Änderungen am Rig die Segmentlängen in
+[walk.ts](../scripts/walk.ts) mit dem RML vergleichen. Für die Fahrt nach
+rechts ist keine Kehrtwende erforderlich. `turn_around` ist offen.
+
+`trackingCamera([[0, 300, 490, 1], [90, 490, 450, 1.2]])` erzeugt eine
+Fahrt aus Bildnummer, horizontalem Vorlauf, vertikalem Mittelpunkt und Zoom.
+Die Funktion mit absolutem Bild und X-Position der Figur aufrufen.
+`shot.layer(ctx)` setzt die Welttransformation, `shot.layer(ctx, 0.68)`
+eine langsamere Ebene. Bei jedem Seek das gesamte Bild neu zeichnen.
+
 ## Rive in Echtzeit
 
 Im Editor die State Machine `Minister` und die Instanz `Controls / Default`

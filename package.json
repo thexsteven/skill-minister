@@ -30,6 +30,9 @@
     "minister": "npm run minister:prepare && node tests/minister/serve.ts",
     "minister:scene": "npm run minister:prepare && node tests/minister/scene.ts",
     "minister:test": "npm run minister:scene && node tests/minister/verify.ts",
-    "minister:render": "npm run minister:test && hyperframes check dist/minister --strict --no-cache && hyperframes render dist/minister --experimental-fast-capture=false --no-best-effort --quality draft --workers 2 --fps 30 --output exports/minister.mp4 && node tests/minister/video.ts"
+    "minister:render": "npm run minister:test && hyperframes check dist/minister --strict --no-cache && hyperframes render dist/minister --experimental-fast-capture=false --no-best-effort --quality draft --workers 2 --fps 30 --output exports/minister.mp4 && node tests/minister/video.ts",
+    "pilot:prepare": "npm run minister:prepare && node episodes/EP-0002/prepare.ts",
+    "pilot:test": "npm run pilot:prepare && node tests/pilot.ts && hyperframes check dist/pilot --strict --no-cache",
+    "pilot:render": "npm run pilot:test && hyperframes render dist/pilot --experimental-fast-capture=false --no-best-effort --quality draft --workers 3 --fps 30 --output exports/EP-0002-pilot.mp4 && node tests/minister/video.ts pilot"
   }
 }

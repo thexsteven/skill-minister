@@ -5,6 +5,30 @@ und Informatik. Der aktuelle Stand enthält einen reproduzierbaren technischen
 Rendertest. Für [EP-0001 · Docker](episodes/EP-0001/auswahl.md) liegen die
 [Sprechfassung](episodes/EP-0001/script.md) und die [lokale Demo](episodes/EP-0001/demo.md) vor.
 
+## EP-0002 · Living Cartoon World
+
+[Creative Bible](brand/creative-bible.md) · [Produktionsplanung](episodes/EP-0002/storyboard.md) ·
+[Sichtung](episodes/EP-0002/review.md) · [Gang und Kamera](docs/minister.md#gehen-und-kamera)
+
+Nach der lokalen Einrichtung und dem Rive-Export wie unten benötigt der Pilot
+die lokale Aufnahme `exports/EP-0002/pilot.json`. Sie liegt auf dem Produktionsrechner.
+Nur bei fehlender Aufnahme und eigener Kosten- und Übertragungsfreigabe
+einmalig `node episodes/EP-0002/record.ts` mit dem Schlüssel in `.env` ausführen.
+Jeder neue Take erfordert eine neue Timingprüfung. Die folgenden Befehle
+erzeugen keine Sprachaufnahmen.
+
+```sh
+npm run pilot:prepare
+npx --no-install hyperframes preview dist/pilot
+npm run pilot:test
+npm run pilot:render
+```
+
+Die Vorschau zum Weiterarbeiten beenden oder das nächste Kommando in einem
+zweiten Terminal starten. Der Test erzeugt die Layoutstudie
+`exports/EP-0002/welt.png`. Der Render enthält die Tests und prüft anschließend
+`exports/EP-0002-pilot.mp4` auf Länge, Bodenkontakt und Ton.
+
 ## Lokal starten
 
 Voraussetzungen sind Git, Node.js 24 ab 24.14, npm 11 und FFmpeg mit ffprobe

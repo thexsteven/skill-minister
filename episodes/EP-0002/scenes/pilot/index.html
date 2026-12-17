@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1920, height=1080">
+  <title>Skill Minister · Zwei Lieferungen</title>
+  <style>
+    @font-face { font-family: Inter; font-weight:700; src:url(assets/Inter-700.woff2) }
+    @font-face { font-family: Mono; font-weight:700; src:url(assets/JetBrainsMono-700.woff2) }
+    body { margin:0 }
+    #root { position:relative; width:1920px; height:1080px; overflow:hidden; background:#fff1cf }
+    canvas { display:block }
+  </style>
+</head>
+<body>
+  <div id="root" data-composition-id="pilot" data-no-timeline data-width="1920" data-height="1080" data-start="0" data-duration="DURATION" data-fps="30">
+    <canvas id="world" data-layout-allow-overflow width="1920" height="1080" aria-label="Der Minister begleitet eine Messung zum MQTT-Verteiler."></canvas>
+    <audio id="voice" class="clip" src="assets/voice.wav" data-start="0" data-duration="DURATION" data-track-index="1"><track kind="captions" srclang="de" src="assets/voice.vtt"></audio>
+    <audio id="impact" class="clip" src="assets/thud.wav" data-start="IMPACT" data-duration="0.2" data-track-index="2"></audio>
+  </div>
+  <script>
+    let draw;
+    const ready = import("./assets/pilot.js")
+      .then(module => module.setup(document.querySelector("#world"), /* take */{}))
+      .then(render => { draw = render; draw(0); return draw; });
+    window.__hf ??= {};
+    window.__hf.buildReady ??= {};
+    window.__hf.buildReady.pilot = ready;
+    window.addEventListener("hf-seek", ({ detail }) => {
+      if (draw) draw(detail.time);
+      else detail.waitUntil(ready.then(fn => fn(detail.time)));
+    });
+  </script>
+</body>
+</html>

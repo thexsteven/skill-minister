@@ -1,0 +1,64 @@
+{
+  "id": "EP-0002",
+  "title": "Vom Ofen zum Dashboard – die Reise eines Messwerts",
+  "topic": "Ein Messwert durchläuft eine Data-Pipeline bis Grafana",
+  "format": "explainer",
+  "language": "de-DE",
+  "platforms": [
+    "youtube"
+  ],
+  "status": "storyboard",
+  "sources": [
+    {
+      "title": "Eclipse Mosquitto · mqtt(7)",
+      "url": "https://mosquitto.org/man/mqtt-7.html"
+    },
+    {
+      "title": "RFC 8259 · JSON",
+      "url": "https://www.rfc-editor.org/rfc/rfc8259.html"
+    },
+    {
+      "title": "Node-RED · Working with messages",
+      "url": "https://nodered.org/docs/user-guide/messages"
+    },
+    {
+      "title": "InfluxDB OSS v2 · Line protocol",
+      "url": "https://docs.influxdata.com/influxdb/v2/reference/syntax/line-protocol/"
+    },
+    {
+      "title": "Grafana · InfluxDB data source",
+      "url": "https://grafana.com/docs/grafana/latest/datasources/influxdb/"
+    },
+    {
+      "title": "Grafana · Time series",
+      "url": "https://grafana.com/docs/grafana/latest/visualizations/panels-visualizations/visualizations/time-series/"
+    },
+    {
+      "title": "Docker Engine",
+      "url": "https://docs.docker.com/engine/"
+    },
+    {
+      "title": "Traefik · Docker routing",
+      "url": "https://doc.traefik.io/traefik/reference/routing-configuration/other-providers/docker/"
+    }
+  ],
+  "scenes": [
+    {
+      "file": "scenes/pilot/index.html",
+      "assets": [
+        "scenes/pilot/pilot.js",
+        "scenes/study.js",
+        "script.md",
+        "prepare.ts",
+        "record.ts"
+      ]
+    }
+  ],
+  "publishedOn": null,
+  "review": {
+    "facts": false,
+    "rights": false,
+    "technical": false,
+    "creative": false
+  }
+}
