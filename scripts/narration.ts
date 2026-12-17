@@ -18,7 +18,8 @@ export function narration(directory: string, input: unknown, length: number, lea
     "-ac", "1", "-ar", "48000", "-f", "s16le", "pipe:1",
   ], { input: Buffer.from(take.audio_base64, "base64"), maxBuffer: length * 96000 + 1024 });
   const stride = 48000 / fps;
-  if (samples.length !== length * stride * fps * 2) throw new Error("Unvollständiger Take");
+  const frames = Math.round(length * fps);
+  if (samples.length !== frames * stride * 2) throw new Error("Unvollständiger Take");
   let previous = 0;
   const windows = patches.map(({ startMs, endMs, take: part }) => {
     if (startMs < previous || endMs <= startMs || endMs + leadMs > length * 1000) {
@@ -51,7 +52,7 @@ export function narration(directory: string, input: unknown, length: number, lea
   const vtt = toSrt(subtitles).replace(/(\d\d),(\d{3})/g, "$1.$2");
   writeFileSync(`${directory}/assets/voice.vtt`, `WEBVTT\n\n${vtt}`);
   // Zeichenzeit und Pegel folgen der Sprachspur, auch bei pausierter Körperzeit.
-  const levels = Array.from({ length: length * fps }, (_, i) => {
+  const levels = Array.from({ length: frames }, (_, i) => {
     let sum = 0;
     for (let j = 0; j < stride; j++) sum += samples.readInt16LE(2 * (i * stride + j)) ** 2;
     return Math.sqrt(sum / stride);

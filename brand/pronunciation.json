@@ -71,6 +71,10 @@
     "language": "en-US",
     "variants": [
       {
+        "alias": "Influx Dee Bee",
+        "status": "tested"
+      },
+      {
         "alias": "Inflaks Dii Bii",
         "status": "tested"
       }
