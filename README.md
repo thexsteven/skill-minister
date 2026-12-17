@@ -38,6 +38,34 @@ zweiten Terminal starten. Der Test erzeugt die Layoutstudie
 `exports/EP-0002/welt.png`. Der Render enthält die Tests und prüft anschließend
 `exports/EP-0002-pilot.mp4` auf Länge, Bodenkontakt und Ton.
 
+### Vollfassung
+
+[Drehbuch](episodes/EP-0002/drehbuch.md) · [YouTube und Kapitel](episodes/EP-0002/youtube.md) · [Faktencheck](episodes/EP-0002/research.md)
+
+Der freigegebene Pilot liegt zusätzlich unter `exports/EP-0002/approved-f2dc479/`.
+Die Folge benutzt den Pilot und die zehn [Anschlussaufnahmen](episodes/EP-0002/chapters.json).
+Dafür die lokalen JSON-Dateien mit Audio und Zeichenzeiten unter
+`exports/pronunciation/` aufbewahren. Die MP3-Dateien allein enthalten keine
+Zeichenzeiten. Der folgende Ablauf verwendet den vorhandenen Ton.
+
+```sh
+npm run minister:prepare
+node episodes/EP-0002/record-full.ts
+node episodes/EP-0002/full.ts
+node episodes/EP-0002/verify.ts
+npx --no-install hyperframes check dist/EP-0002 --strict --no-cache
+npx --no-install hyperframes render dist/EP-0002 --experimental-fast-capture=false --no-best-effort --quality standard --workers 5 --fps 30 --output exports/EP-0002/EP-0002.mp4
+node episodes/EP-0002/release.ts
+```
+
+`full.ts` baut die lokale Szene samt SRT und Zeitmarken.
+`npx --no-install hyperframes preview dist/EP-0002` öffnet die Vorschau.
+`release.ts` erstellt drei Vorschaubilder und drei Hochformatclips aus der MP4.
+Alle Ausgaben liegen unter `exports/EP-0002/`. Nur mit eigener Freigabe für
+Kosten und Übertragung erzeugt `node episodes/EP-0002/record-full.ts --record`
+fehlende Anschlussaufnahmen. Bei anderem Timing Regie und Schnittgrenzen
+erneut prüfen.
+
 ## Lokal starten
 
 Voraussetzungen sind Git, Node.js 24 ab 24.14, npm 11 und FFmpeg mit ffprobe

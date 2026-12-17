@@ -2,8 +2,8 @@
 
 Verbindliche Regie für neue Skill-Minister-Folgen ab 17.12.2026.
 Die [Character Bible](character-bible.md) bestimmt Spiel, Stimme und Running Gag.
-Die Gestaltung der ersten [Fabrik](../episodes/EP-0002/storyboard.md) ist ein
-Entwurf zur Sichtung. Sie legt keine neuen Markenfarben fest.
+Die Gestaltung der ersten [Fabrik](../episodes/EP-0002/storyboard.md) ist im
+aktualisierten Pilot kreativ freigegeben. Sie legt keine neuen Markenfarben fest.
 
 ## Eine Reise mit einer Frage
 

@@ -1,8 +1,8 @@
 # Vom Ofen zum Dashboard
 
-Arbeitsplanung für einen deutschen Erklärfilm in 16:9. Zielplattform YouTube
-als Planungsannahme. Nur der Pilot ist vertont und gerendert. Die visuelle
-Richtung folgt der [Creative Bible](../../brand/creative-bible.md).
+Finaler Schnitt mit 7.500 Bildern bei 30 fps. Alle Zeiten sind absolute
+Sekunden. [Sprechfassung](drehbuch.md) und [Bildprüfung](review.md).
+Die visuelle Richtung folgt der [Creative Bible](../../brand/creative-bible.md).
 
 ## Pilot · eine Fahrt durch zwei Hallen
 
@@ -24,24 +24,23 @@ Sturz im [Szenenbau](prepare.ts) bei Bild 529, Kontakt bei 540, Aufstehen
 ab 552, Fortsetzung bei 583. Körperzeit für 54 Bilder angehalten. Die
 [Regie](scenes/pilot/pilot.js) bewegt Paket und Kamera in absoluter Zeit.
 
-## Anschluss für die vollständige Folge
+## Weiterfahrt zum Büro
 
-Die [Layoutstudie](scenes/study.js) erprobt die nächsten Räume auf derselben
-Bodenhöhe. Ihre lokalen Frames dienen der Bildprüfung. Die Länge der weiteren
-Erklärung und damit der endgültige Sturzplan bleiben offen.
-
-| Ort | Lernfrage | Übergang und Inszenierung |
+| Zeit | Sprecherimpuls | Bild und Bewegung |
 | --- | --- | --- |
-| 1 · Sensorfabrik | Wie wird Hitze zur Zahl? | Messfühler, Einheit am Gerät, Zahlenwert im Paket. |
-| 2 · MQTT-Post mit Mosquitto | Wohin geht die Nachricht? | Das Topic hängt außen. Die Anzeige behält ihre Kopie. Nur die untere Route führt uns weiter. |
-| 3 · Node-RED | Wie gelangt die Zahl aus der Nachricht in die Verarbeitung? | Die Rollen des Bands werden zu verbundenen Knoten. MQTT-Eingang als Text, JSON-Knoten, Zugriff auf `msg.payload.temp_C`, Zahl prüfen und mit Zeit zum Schreiben übergeben. |
-| 4 · InfluxDB | Warum brauchen wir eine Zeit? | Im Archiv erscheint pro Minute eine Schublade. Drei ältere Beispiele mit 81, 85 und 84 °C gehen dem aktuellen Wert 87 °C voraus. Die Zahlen rücken an ihre Positionen auf der Zeitachse. |
-| 5 · Grafana | Woher kennt das Büro den Verlauf? | Die Kamera folgt der Abfrage zum Archiv und den zurückgegebenen Punkten zum Monitor. Uhrzeiten laufen nach rechts, Temperatur nach oben. Die Linie verbindet vier beobachtete Werte. |
-| 6 · Serverwelt | Wo laufen die Dienste? | Rückfahrt über die bekannten Räume. Gehäuse der Container auf einem Linux-Host mit Docker werden sichtbar. Der Browser erreicht Grafana über Traefik. Das Sensorkabel bleibt außerhalb des Servers. |
+| 41,5–59,9 | Node-RED | Die zweite Kopie verlässt die Post. Drei Knoten rasten über dem Band ein. Die Anzeige wechselt vom JSON-Text zum Feldzugriff, die Münze behält die 87. |
+| 59,9–75,6 | „Ziemlich warm“ | Ein Zettel schwebt zur Prüfwaage. Nah an den Minister zur trockenen Wertung. Aufprall bei 69,4. Der Text kippt ins rote Fach, die Zahl geht weiter. |
+| 75,6–90,4 | Ankunft | Eine Uhr am Wareneingang rückt auf 09:03 vor. Der Zeitstempel heftet sich an den Wert. Ein Nachzügler verdeutlicht die mögliche Verzögerung. |
+| 90,4–114,4 | InfluxDB | Vor den Schubladen von Ofen 01. Die 87 landet unten. Im Minutentakt der Daten von 09:00 bis 09:03 lesen wir 81, 85, 84 und 87 °C. Vor dem Ortswechsel bleibt die Frage nach dem stetigen Anstieg offen. |
+| 114,4–141,5 | Grafana | Die Punkte lösen sich aus dem Archiv. Kamera zur Anzeige. Im Detail den Knick von 85 auf 84 °C verfolgen, dann die Bilanz von +6 °C zeigen. Die gepunktete Alternative stellt den unbekannten Zwischenverlauf infrage. |
+| 141,5–165,6 | Docker | Aufziehen zur Serverhalle. Die Ofenminiatur weicht den Dienstcontainern. Aufprall bei 157,6. Der Kran tauscht InfluxDB aus. Die 87 bleibt auf dem angeschlossenen Volume. |
+| 165,6–183,2 | Docker Compose | Der Plan rollt aus. Dienste, Netzwerke und Volumes werden abgehakt. Auf den Befehl springen fünf Lampen an. Der Minister geht schon weiter, als der Stempel landet. |
+| 183,2–198,8 | Linux | Blick ins Gehäuse der VM. Die Leitungen der fünf Container treffen auf denselben Linux-Kern. Die Kamera folgt dem Minister ins Büro. |
+| 198,8–224,4 | Traefik | Vom Browser über das Schloss zur Ampel. Die Host-Regel wählt Grafana. Aufprall bei 213,3. Das gezeichnete Ergebnis reist durch den Proxy zurück. |
+| 224,4–250,0 | Gesamtanlage | Die Kamera öffnet auf Sensor, fünf Dienste und Büro. Der Messweg leuchtet gelb auf, der Abruf führt zurück. Schlussnahe auf 09:03 und 87 °C. Der durchgestrichene Umschlag löst den Eingangswitz ein. |
 
-Für die Langfassung zunächst vier Stürze vorsehen. Nach Festlegung der Dauer
-`planFalls(frames, 2, 4)` als Vorschlag prüfen und den Pilotkontakt beibehalten.
-Geeignete Momente sind eine ruhige Passage beim Lesen des Feldnamens, der Gang
-entlang der Regale und ein sicher gesetzter Hinweis auf den Webzugriff.
-Abstände, freie Bodenfläche und Sicht auf neue Informationen einzeln prüfen.
-Keine weiteren Stürze oder Sprachaufnahmen in der Layoutstudie.
+Die vier Kontakte liegen auf den Bildern 540, 2082, 4728 und 6399.
+Nur der erste Kontakt stammt aus dem Pilot. Die anderen drei werden in
+[full.ts](full.ts) an die Worte „Temperaturfeld“, „Speicherbereich“ und
+„Hostnamen“ gebunden. Die Tonspur läuft auf der absoluten Bildzeit.
+Die [Layoutstudie](scenes/study.js) bleibt als historische Vorarbeit erhalten.
