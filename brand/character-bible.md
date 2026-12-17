@@ -28,6 +28,11 @@ Ein Seufzer vor einer lästigen Aufgabe oder ein verschmitzt betontes Wort
 genügt. Die [Sprechregie](../docs/minister.md#stimme-und-lippensynchronisation)
 bleibt aus den Untertiteln heraus.
 
+Fachbegriffe und Akronyme grundsätzlich natürlich englisch sprechen.
+Für MQTT gelten die englischen Buchstabennamen „em, cue, tee, tee“.
+Im Text bleibt MQTT stehen. Abweichungen und freigegebene Varianten
+stehen in der [Pronunciation Library](../docs/pronunciation.md).
+
 ## minister_faceplant
 
 Der Sturz gehört zur langfristigen Markenidentität. Pro Folge drei bis fünf

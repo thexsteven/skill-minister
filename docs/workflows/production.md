@@ -45,7 +45,7 @@ Dateien anlegen. Bei Änderungen betroffene Prüfergebnisse zurücksetzen.
 | `research` | In research.md je Aussage Quelle, Fundstelle, Abrufdatum und Einschränkungen notieren. In sources je Quelle title und url eintragen. |
 | `script` | In script.md Einstieg, Beispiel, Erklärung und Schluss ausarbeiten. Vereinfachungen und überprüfbare Fakten unterscheiden. |
 | `storyboard` | Die Reise nach der [Creative Bible](../../brand/creative-bible.md) planen. In storyboard.md Timing, Bild, Sprechertext und Bewegung pro Einstellung festhalten. Für den Minister die [Character Bible](../../brand/character-bible.md) anwenden und die [Sturzframes](../minister.md) in der Folge sichern. Vor der Produktion kreativ abstimmen. |
-| `voiceover` | Für neue Folgen die [Standardstimme](../../scripts/voice.ts) und [Sprechregie](../../brand/character-bible.md) verwenden. Freigegebene Aufnahme mit Zeitmarken lokal ablegen. Nutzungsrechte, Aussprache und Dauer prüfen. |
+| `voiceover` | Für neue Folgen die [Standardstimme](../../scripts/voice.ts) und [Sprechregie](../../brand/character-bible.md) verwenden. Fachbegriffe in der [Pronunciation Library](../pronunciation.md) im Satz prüfen und freigeben. Freigegebene Aufnahme mit Zeitmarken lokal ablegen. Nutzungsrechte, Aussprache und Dauer prüfen. |
 | `animation` | Freigegebene Figur und vorhandene Bewegungen verwenden. Schlüsselposen und Übergänge mit dem Storyboard vergleichen. |
 | `composition` | Szenen in der gewünschten Reihenfolge in scenes eintragen. HTML, SVG und lokale Medien zusammenführen. |
 | `rendering` | Mindestens eine Szene erforderlich. Erst prüfen und sichten, dann den beauftragten Entwurf nach exports/ rendern. |

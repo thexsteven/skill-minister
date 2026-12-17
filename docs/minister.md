@@ -138,7 +138,8 @@ Die zentrale [Sprachkonfiguration](../scripts/voice.ts) enthält die Voice-ID
 von Captain Comedy, `eleven_v3` und `de`. Neue Folgen rufen nach Freigabe
 `await synthesize(text)` aus diesem Modul auf und speichern die Antwort mit
 Zeitmarken lokal unter `exports/<Folge>/`. Die [ElevenLabs-API](https://elevenlabs.io/docs/api-reference/text-to-speech/convert-with-timestamps)
-liefert die MP3 und Zeichenzeiten in einer Antwort. Allein der Syntheseschritt
+liefert die MP3 und Zeichenzeiten in einer Antwort. Die [Pronunciation Library](pronunciation.md)
+wendet freigegebene Regeln an. Nur der serverseitige ElevenLabs-Aufruf
 liest `ELEVENLABS_API_KEY` aus der lokalen `.env`. Keine Schlüssel in
 Projektdateien, Kommandozeilen oder Ausgaben kopieren.
 

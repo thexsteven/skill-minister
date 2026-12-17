@@ -5,17 +5,26 @@ und Informatik. Der aktuelle Stand enthält einen reproduzierbaren technischen
 Rendertest. Für [EP-0001 · Docker](episodes/EP-0001/auswahl.md) liegen die
 [Sprechfassung](episodes/EP-0001/script.md) und die [lokale Demo](episodes/EP-0001/demo.md) vor.
 
+## Pronunciation Library
+
+Nach der Einrichtung `npm run minister` starten und im Character Playground
+oben **Pronunciation Library** öffnen. [Anleitung und Freigabe](docs/pronunciation.md)
+für das [versionierte Wörterbuch](brand/pronunciation.json).
+Nur mit ausdrücklicher Freigabe für die Übertragung lädt
+`node scripts/pronunciation.ts` den Stand der freigegebenen Regeln zu ElevenLabs.
+Für die lokale Wiedergabe einer gespeicherten Probe ist kein Upload erforderlich.
+
 ## EP-0002 · Living Cartoon World
 
 [Creative Bible](brand/creative-bible.md) · [Produktionsplanung](episodes/EP-0002/storyboard.md) ·
 [Sichtung](episodes/EP-0002/review.md) · [Gang und Kamera](docs/minister.md#gehen-und-kamera)
 
 Nach der lokalen Einrichtung und dem Rive-Export wie unten benötigt der Pilot
-die lokale Aufnahme `exports/EP-0002/pilot.json`. Sie liegt auf dem Produktionsrechner.
-Nur bei fehlender Aufnahme und eigener Kosten- und Übertragungsfreigabe
-einmalig `node episodes/EP-0002/record.ts` mit dem Schlüssel in `.env` ausführen.
-Jeder neue Take erfordert eine neue Timingprüfung. Die folgenden Befehle
-erzeugen keine Sprachaufnahmen.
+die lokale Basisaufnahme `exports/EP-0002/pilot.json` und die verwendeten
+Satzaufnahmen unter `exports/pronunciation/`. Nach Kosten- und Übertragungsfreigabe
+kann `node episodes/EP-0002/record.ts` fehlende Sätze erzeugen. Fehlt die
+Basisaufnahme, erzeugt der Befehl eine neue Vollaufnahme. In diesem Fall
+das gesamte Timing prüfen. Die folgenden Befehle erzeugen keine Sprachaufnahmen.
 
 ```sh
 npm run pilot:prepare

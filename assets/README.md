@@ -27,6 +27,12 @@ vermerken. Bei offenen Rechten das Medium zurückstellen.
 | [EP-0002 · Pilot und Layoutstudie](../episodes/EP-0002/scenes/) | Eigene Vektorkulissen, Minister, Stoß und Schriften wie oben. Ein freigegebener ElevenLabs-Aufruf mit Captain Comedy, Eleven v3, Deutsch, 17.12.2026. | Aufnahme mit Zeitmarken ausschließlich lokal in `exports/EP-0002/pilot.json`. Tarif, Stimm- und Bildrechte vor Veröffentlichung prüfen. | Interne Pilotprüfung |
 | [Thumbnail A](../episodes/EP-0001/art/thumb-a.png) | Auswahl aus obigen Entwürfen, 16.12.2026 | [OpenAI-Nutzungsbedingungen](https://openai.com/policies/eu-terms-of-use/), Abschnitt zu Inhalten. Nutzungsrechte Dritter bleiben zu beachten. | Motiv für EP-0001 |
 
+Für die [Ausspracheprüfung](../docs/pronunciation.md) am 17.12.2026 wurden mit
+Captain Comedy und Eleven v3 eine freigegebene MQTT-Satzprobe für EP-0002
+und sieben Sammelproben zur internen Prüfung erzeugt. Quelle und Rechte wie
+bei Captain Comedy oben. Rohdaten, MP3 und Zeitmarken in `exports/pronunciation/`
+bleiben lokal. Die MQTT-Satzprobe wird im aktualisierten Pilot wiederverwendet.
+
 Git LFS ist vorerst inaktiv. Vor der ersten großen, dauerhaft benötigten
 Binärquelle Größe, Änderungshäufigkeit, [GitHub-Limits und Kosten](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage)
 prüfen. Bei Bedarf gezielte Dateimuster vor dem ersten Commit aufnehmen und
