@@ -11,7 +11,8 @@ Der Skill Minister beherrscht sein Fach. Seine Knie sind weniger verlässlich.
 Die zerbrechliche Statur, der längliche Kopf und der nervöse Blick gehören
 zum freigegebenen [Character V1](../assets/character-v1/scene.rml).
 Der unkommentierte Sturz `minister_faceplant` ist dauerhaftes Erkennungsmerkmal
-der Marke. Für alle Folgen gilt die [Character Bible](character-bible.md).
+der Marke. Für alle Folgen gelten die [Character Bible](character-bible.md)
+und die [Creative Bible für die begehbare Cartoon-Welt](creative-bible.md).
 
 ## Verbindliche Standardstimme
 
