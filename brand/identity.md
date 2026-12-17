@@ -5,12 +5,13 @@ Automatisierung und Informatik verständlich und unterhaltsam. Geplante Kanäle
 sind YouTube, Instagram und TikTok. Der Creative Director behält die kreative
 Kontrolle.
 
-## Entscheidungen für das erste Designgespräch
+## Figur und wiederkehrendes Motiv
 
-- Für wen erklärt die Figur welches konkrete Problem im Pilotvideo?
-- Welche Haltung zeigt sie gegenüber Fehlern und schwierigen Begriffen?
-- Welche Silhouette, Mimik und Gesten sollen auch im kleinen Bild erkennbar sein?
-- Welche Sprache, Stimme und Ansprache passen zum Publikum?
+Der Skill Minister beherrscht sein Fach. Seine Knie sind weniger verlässlich.
+Die zerbrechliche Statur, der längliche Kopf und der nervöse Blick gehören
+zum freigegebenen [Character V1](../assets/character-v1/scene.rml).
+Der unkommentierte Sturz `minister_faceplant` ist dauerhaftes Erkennungsmerkmal
+der Marke. Für alle Folgen gilt die [Character Bible](character-bible.md).
 
 ## Verbindliche Standardstimme
 

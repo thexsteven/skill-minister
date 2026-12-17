@@ -4,7 +4,7 @@
 | --- | --- |
 | 1 · Foundation | Lokales Git, dokumentierte Abläufe, validierte Episodendaten und ein geprüfter MP4-Test. Die CI ist vorbereitet. Der erste Lauf auf GitHub wartet auf Remote-Freigabe. |
 | 2 · Brand & Character | Publikum und Persönlichkeit bestimmen. Eine Figurenstudie mit Silhouette, Mimik, Stimme und Gestaltungsregeln durch den Creative Director freigeben lassen. |
-| 3 · Production Engine | Eine freigegebene SVG-Figur in einer wiederverwendbaren Szene animieren. Zeitsprünge, Bildformat, Ton und Übergänge im Export testen. |
+| 3 · Production Engine | Die freigegebene Figur in Rive animieren. Zeitsprünge, Bildformat, Ton und Übergänge im Export testen. |
 | 4 · Pilot Episode | EP-0001 mit Recherche, Skript, Storyboard und finalem Creative Review vollständig produzieren. |
 | 5 · Publication & Validation | Nach gesonderter Freigabe auf der gewählten Plattform veröffentlichen und Zuschauerbindung sowie Rückmeldungen auswerten. |
 | 6 · Automation | Gemessene Wiederholungsarbeit automatisieren und gezielt weitere Codex-Skills ergänzen. Menschliche Freigaben beibehalten. |
@@ -13,12 +13,11 @@
 
 ## Nächster Meilenstein
 
-In einem kurzen Designgespräch die [Fragen zur Markenidentität](../brand/identity.md)
-anhand eines möglichen Pilotproblems beantworten. Danach zwei unterscheidbare
-Silhouetten als unverbindliche Entwürfe vergleichen. Die ausgewählte Richtung
-als Referenz für eine erste SVG-Pose dokumentieren.
+Die Bewegungen von Character V1 im [Playground](minister.md) und in der
+Docker-Testszene mit dem Creative Director sichten. Die Abnahme des Designs
+ist erfolgt. Die Bewegungen und ihr Timing stehen zur kreativen Prüfung an.
 
 Unabhängig davon offen sind der Name und Eigentümer eines privaten GitHub-Remotes,
 die Freigabe für dessen Einrichtung und Push sowie der spätere Bedarf an großen
-Binärdateien, Rive oder externer Sprachsynthese. Diese Entscheidungen blockieren
+Binärdateien. Diese Entscheidungen blockieren
 den lokalen Entwurf nicht.

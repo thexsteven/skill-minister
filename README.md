@@ -96,47 +96,68 @@ Einzelstatus prüfen. Für die npm-Befehle sind Codex-Skills optional.
 
 ## Character V1 in Rive
 
-Der statische [Entwurf](assets/character-v1/scene.rml) folgt der
-[Bildreferenz](assets/character-v1/reference.png). Links und rechts beziehen
-sich auf die Bildseite. Rigging und Animation warten auf die Designfreigabe.
-Die [Rive CLI](https://rive.app/agents) 1.15.0 prüft den Entwurf und öffnet
-mit dem zweiten Befehl die lokale Vorschau.
+[Character V1](https://editor.rive.app/file/character-v1/2805511) bleibt die
+[freigegebene Vorlage](assets/character-v1/scene.rml). Für Animationen in
+**skill minister → Personal Files** die separate Datei
+[skill-minister-rig](https://editor.rive.app/file/skill-minister-rig/2805530)
+öffnen. Sie ist mit [assets/minister](assets/minister/) verknüpft. Die
+[Character Bible](brand/character-bible.md) und die
+[Steuerung mit Beispielen](docs/minister.md) beschreiben den Einsatz.
+
+### Playground und Video
+
+Nach der Installation oben die [Rive CLI](https://rive.app/agents) verwenden
+(getestet mit 1.15.0). Bei Bedarf mit `rive login` anmelden. Für den ersten
+Start und nach RML-Änderungen die lokale Laufzeitdatei erzeugen.
+`--publish=local` schreibt nach `assets/minister/build/`, nutzt das
+[CLI-Kontingent](https://rive.app/docs/cli/monthly-allowance) und kann je nach
+Tarif einen Rive-Startbildschirm enthalten. Die RML-Quelle bleibt in Git.
 
 ```sh
-rive assets/character-v1 --verify
-rive assets/character-v1 --viewport=512x768 --fit=contain
+rive assets/minister --verify
+rive assets/minister --publish=local
+npm run minister
 ```
 
-Die Vorschau aktualisiert sich beim Speichern von `scene.rml`. Im Desktop-Editor
-unter **skill minister → Personal Files → [character-v1](https://editor.rive.app/file/character-v1/2805511)**
-im Designmodus arbeiten. Die Datei ist in `rive.yaml` verknüpft. Die Objekt-IDs
-in `scene.rml` beibehalten. Die ursprüngliche SVG bleibt als Vorlage erhalten.
+[Playground öffnen](http://127.0.0.1:4177/). Mit Strg+C beenden.
+`npm run minister:prepare` baut die lokalen Dateien ohne Server neu.
+Die folgenden Befehle brauchen zusätzlich die private Aufnahme
+`exports/EP-0001/arne/Arne.wav`. Sie bauen jeweils die vorherige Stufe mit.
+
+```sh
+npm run minister:scene
+npm run minister:test
+npm run minister:render
+```
+
+Die Szene liegt unter `dist/minister/`. Der Browsertest prüft Bewegungen und
+Zeitsprünge. Der Renderbefehl prüft die Szene mit HyperFrames, schreibt
+`exports/minister.mp4` und kontrolliert Bildfolge und Ton.
 
 ### Änderungen aus dem Editor übernehmen
 
-Nach der Synchronisierung im Editor bei Bedarf mit `rive login` anmelden.
-Vor [`rive pull`](https://rive.app/docs/cli/reference/commands) mit
-`git status --short -- assets/character-v1` prüfen, ob lokale Änderungen
-vorliegen. Diese zuerst sichern, da der Pull lokale Dateien überschreibt.
-Ein erneuter Push würde umgekehrt Änderungen im Editor überschreiben.
+Im Desktop-Editor die Synchronisierung abwarten. Vor
+[`rive pull`](https://rive.app/docs/cli/reference/commands) mit
+`git status --short -- assets/minister` lokale Änderungen prüfen und sichern.
+Pull überschreibt die lokalen Dateien, Push kann Änderungen im Editor überschreiben.
+Objekt-IDs und exportierte Timeline-Namen erhalten. Kein SVG-Reimport.
 
 ```sh
-rive pull assets/character-v1
-rive assets/character-v1 --verify
-rive inspect assets/character-v1 --summary
-git diff -w -- assets/character-v1
-npm run check
+rive pull assets/minister
+rive assets/minister --verify
+rive inspect assets/minister --summary
+git diff -w -- assets/minister
 ```
 
-Die lokale Vorschau mit dem Editor vergleichen. Die CLI schreibt vier
-Leerzeichen pro Ebene. Vor dem Commit die Einrückung auf zwei zurücksetzen.
-Bei reinen Formänderungen nur `scene.rml` versionieren.
+Die CLI schreibt vier Leerzeichen pro Ebene. Vor dem Commit wieder auf zwei
+einrücken. Vorschau mit dem Editor vergleichen, Laufzeitdatei neu erzeugen
+und die betroffenen Prüfungen ausführen. Für reine RML-Änderungen genügt danach
 
 ```sh
-git add -- assets/character-v1/scene.rml
+git add -- assets/minister/scene.rml
 git diff --cached --check
-git diff --cached -- assets/character-v1/scene.rml
-git commit -m "content: refine Character V1 in Rive" -- assets/character-v1/scene.rml
+git diff --cached -- assets/minister/scene.rml
+git commit -m "content: refine Minister in Rive" -- assets/minister/scene.rml
 ```
 
 ## EP-0001 · Vollständige Folge
@@ -198,8 +219,8 @@ erzeugen und dort `npx --no-install hyperframes preview` starten.
   Episodendaten portabel und mit Git vergleichbar. [ffprobe](https://ffmpeg.org/ffprobe.html)
   liefert maschinenlesbare Videodaten. Systemschriften, FFmpeg und die GPU
   können je nach Rechner zu unterschiedlichen Pixeln und Dateigrößen führen.
-- [Rive Web](https://rive.app/docs/runtimes/web/web-js) erst nach einem Test
-  mit reproduzierbaren Zeitsprüngen bewerten. [ElevenLabs](https://elevenlabs.io/docs/api-reference/text-to-speech/convert)
+- [Rive Web](https://rive.app/docs/runtimes/web/web-js) zeichnet den Minister
+  lokal über Canvas Advanced. [ElevenLabs](https://elevenlabs.io/docs/api-reference/text-to-speech/convert)
   liefert vorab erzeugtes Audio nach Freigabe von
   Stimme, Datenübertragung und Kosten. [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)
   kommt bei Bedarf nach dem Export zum Einsatz.
