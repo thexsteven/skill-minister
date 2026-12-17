@@ -1,13 +1,15 @@
 import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { fps, impact, type Fall } from "../../scripts/minister.ts";
 import { narration } from "../../scripts/narration.ts";
+import { readLibrary, rulesFor } from "../../scripts/pronunciation.ts";
+import { replacements } from "../../scripts/segments.ts";
+import { voiceTake } from "../../scripts/voice.ts";
 
 const directory = "dist/pilot";
 const scene = "episodes/EP-0002/scenes/pilot";
-const take = JSON.parse(readFileSync("exports/EP-0002/pilot.json", "utf8"));
-if (take.text !== readFileSync("episodes/EP-0002/script.md", "utf8").trim()) {
-  throw new Error("Pilottext und Aufnahme weichen voneinander ab.");
-}
+const take = voiceTake.parse(JSON.parse(readFileSync("exports/EP-0002/pilot.json", "utf8")));
+const text = readFileSync("episodes/EP-0002/script.md", "utf8").trim();
+const patches = replacements(take, text, rulesFor(readLibrary()));
 mkdirSync(`${directory}/assets`, { recursive: true });
 for (const name of [
   "load.js", "minister.js", "walk.js", "minister.riv", "canvas_advanced.min.mjs", "rive.wasm", "thud.wav",
@@ -21,7 +23,7 @@ for (const name of ["camera.js", "world.js"]) {
 copyFileSync(`${scene}/pilot.js`, `${directory}/assets/pilot.js`);
 copyFileSync("episodes/EP-0002/scenes/study.js", `${directory}/assets/study.js`);
 const duration = 41.5;
-const { mouths } = narration(directory, take, duration);
+const { mouths } = narration(directory, take, duration, 200, patches);
 const cue: Fall = { start: 529, variant: "minister_faceplant" };
 const html = readFileSync(`${scene}/index.html`, "utf8")
   .replaceAll("DURATION", String(duration))
