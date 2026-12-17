@@ -8,7 +8,7 @@ const alignment = z.object({
   character_end_times_seconds: z.array(z.number().nonnegative()),
 });
 
-const response = z.object({
+export const speechResponse = z.object({
   audio_base64: z.base64().min(1),
   alignment,
   normalized_alignment: alignment.nullish(),
@@ -48,7 +48,7 @@ function audioHash(audio: Buffer) {
 }
 
 export function readTake(input: unknown, script: string) {
-  const data = response.parse(input);
+  const data = speechResponse.parse(input);
   if (data.alignment.characters.join("") !== script) {
     throw new Error("Alignment passt nicht zum Skript.");
   }

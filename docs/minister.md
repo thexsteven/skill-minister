@@ -102,11 +102,41 @@ chronologisch und ohne Überlappung angeben. Für einen gewünschten Kontaktfram
 den Wert aus der dritten Spalte vom Kontaktframe abziehen.
 
 Den 200-ms-Stoß in HyperFrames als eigene Tonspur bei `impact(cue) / 30`
-platzieren. Die [Testszene](../tests/minister/scene.ts) nutzt den lokalen
-Arne-Take von 00:01:12,500 bis 00:01:22,500 aus
-[EP-0001](../episodes/EP-0001/research.md). Die vier Mundformen folgen hier
-dem Pegel pro Bild. Eine spätere Phonemspur kann direkt die Mundnamen liefern.
-Das optionale Krawatterichten ist noch keine eigene Animation.
+platzieren. Das optionale Krawatterichten ist noch keine eigene Animation.
+
+## Stimme und Lippensynchronisation
+
+Die zentrale [Sprachkonfiguration](../scripts/voice.ts) enthält die Voice-ID
+von Captain Comedy, `eleven_v3` und `de`. Neue Folgen rufen nach Freigabe
+`await synthesize(text)` aus diesem Modul auf und speichern die Antwort mit
+Zeitmarken lokal unter `exports/<Folge>/`. Die [ElevenLabs-API](https://elevenlabs.io/docs/api-reference/text-to-speech/convert-with-timestamps)
+liefert die MP3 und Zeichenzeiten in einer Antwort. Allein der Syntheseschritt
+liest `ELEVENLABS_API_KEY` aus der lokalen `.env`. Keine Schlüssel in
+Projektdateien, Kommandozeilen oder Ausgaben kopieren.
+
+Am 17.12.2026 bestätigte der [Stimmenabruf](https://elevenlabs.io/docs/api-reference/voices/get)
+die ID als „Captain Comedy - Vibrant and Wonderful“. Der Modellkatalog meldete
+HTTP 401. Alle drei deutschen Synthesen mit Eleven v3 gelangen direkt.
+
+| [Probe](../tests/minister/voices.ts) | Stabilität | Regie und beobachtete Dauer |
+| --- | ---: | --- |
+| trocken | 1 | Klare Erklärung ohne Tag, 8,72 s |
+| sarkastisch | 0,5 | `[sarcastic]` vor „Daraus“, 9,04 s. Filmfassung |
+| pointiert | 0 | `[sighs]` vor dem Einstieg und `[mischievously]` vor dem Schluss, 10,24 s |
+
+[Audio-Tags](https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices)
+sparsam setzen. Im Film bleibt die Erklärung beim Aufprall sachlich. Alle
+drei Proben verwenden denselben [Docker-Text](../episodes/EP-0001/research.md).
+Erneute Synthesen können anders klingen und dauern. Für reproduzierbare
+Render die gewählte JSON-Datei lokal aufbewahren.
+
+Die [Testszene](../tests/minister/scene.ts) prüft Stimme, Sprache, Modell und
+Text der Aufnahme. Sie setzt den unveränderten Take nach 200 ms Vorlauf mit
+−4 dB ein. Tags erscheinen weder als Mundbewegung noch in der VTT-Spur.
+Pro Bild bestimmen Zeichenzeit und Sprachpegel eine von vier Mundformen.
+Das ist eine Näherung anhand der Schreibweise. Die Mundspur läuft bei
+verdecktem Gesicht weiter. Körperzeit und Aufprallton haben keinen Einfluss
+auf ihre Position.
 
 ## Sichtung vom 17.12.2026
 
@@ -115,15 +145,16 @@ Lokaler Test in 1920 × 1080. Zeitangaben als Sekunden und Frame ab 0.
 | Zeit | Befund |
 | --- | --- |
 | 2,100 s · 63 | Die offene Erklärgeste wird unterbrochen. |
-| 2,433 s · 73 | Blick nach unten, der Bart ist noch über dem Boden. |
-| 2,467 s · 74 | Brillenrand und Bart am Boden. Kurzer dumpfer Stoß unter der weiterlaufenden Stimme. |
+| 2,433 s · 73 | Das Gesicht ist zum Boden gedreht, die Nase noch in der Luft. |
+| 2,467 s · 74 | Die Nase setzt auf. Augen und Mund sind verdeckt. Der Stoß liegt unter „Anwendung“. |
 | 2,867 s · 86 | Aufstehen beginnt aus der gemeinsamen Bodenpose. |
 | 3,200–3,500 s · 96–105 | Nach der Interpolationskorrektur bleiben die Schuhe am Boden. Der Kopf kommt an der Grafik vorbei. |
-| 3,900 s · 117 | Die unterbrochene Geste setzt wieder ein. |
+| 3,900 s · 117 | Die unterbrochene Geste setzt bei „Python“ wieder ein. |
+| 7,154 s · 215 | Captain Comedy betont den Beginn des letzten Satzes. |
 | 9,200 s · 276 | Alle drei Bestandteile und das Container-Ergebnis bleiben lesbar. |
 
 Der Browsertest vergleicht zwölf Vorwärts- und Rückwärtssprünge anhand der
-Canvas-Pixel und prüft den Bodenkontakt der vier Varianten und des Aufstehens.
-Der Videotest prüft alle 300 Zeitmarken, den Kontaktbereich und den Ton gegen
+Canvas-Pixel, die verdeckten Augen und die Position der Nase bei allen vier
+Stürzen. Der Videotest prüft alle 300 Zeitmarken, den Nasenkontakt und den Ton gegen
 die Einzelspuren. Die Ergebnisse gelten für diese Testszene auf diesem System.
 Eine kreative Freigabe der Bewegungen steht aus.

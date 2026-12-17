@@ -28,11 +28,12 @@ for (let frame = 0; frame < 300; frame++) {
   assert.ok(Math.abs(length - (frame + 1) * 5) <= 2, `Zeitsprung in Bild ${frame}`);
 }
 
-// Erst beim Aufprall berühren Bart und Brillenrand den Bodenstreifen.
-const patch = decode(video, "-vf", "crop=120:40:880:910,format=gray", "-f", "rawvideo");
+// Nur die Nasenspitze erreicht den unteren Rand dieses Ausschnitts.
+const patch = decode(video, "-vf", "crop=44:44:880:900,format=gray", "-f", "rawvideo");
 function contact(frame: number) {
-  const offset = frame * 4800;
-  return patch.subarray(offset, offset + 4800).filter(gray => gray < 140).length > 400;
+  const offset = frame * 44 * 44;
+  const tip = patch.subarray(offset, offset + 44 * 44).findLastIndex(gray => gray < 95);
+  return Math.abs(Math.floor(tip / 44) - 39) <= 2;
 }
 for (let f = 0; f < 300; f++) assert.equal(contact(f), f >= 74 && f <= 89, `Bodenkontakt in Bild ${f}`);
 
@@ -41,7 +42,7 @@ function pcm(path: string) {
   return new Float32Array(data.buffer, data.byteOffset, data.length / 4);
 }
 const mix = pcm(video);
-const voice = pcm("dist/minister/assets/arne.wav");
+const voice = pcm("dist/minister/assets/voice.wav");
 const thud = pcm("dist/minister/assets/thud.wav");
 function correlation(samples: Float32Array, start: number) {
   let dot = 0;
@@ -58,6 +59,8 @@ function correlation(samples: Float32Array, start: number) {
 const hit = 74 * 1600;
 assert.ok(correlation(voice.subarray(0, hit), 0) > 0.95);
 assert.ok(correlation(voice.subarray(hit + thud.length), hit + thud.length) > 0.95);
-assert.ok(correlation(thud, hit) > 0.75);
 assert.ok(correlation(voice.subarray(hit, hit + thud.length), hit) > 0.25);
-console.log("300 Bilder, Gesicht am Boden ab Bild 74, dumpfer Stoß und durchgehende Stimme geprüft.");
+// Den kurzen Stoß unabhängig von der Lautstärke der Stimme messen.
+for (let i = 0; i < voice.length; i++) mix[i] -= voice[i];
+assert.ok(correlation(thud, hit) > 0.85);
+console.log("300 Bilder, Nase am Boden von Bild 74 bis 89, Stoß und durchgehende Stimme geprüft.");

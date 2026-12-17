@@ -141,10 +141,10 @@ EP-0001 · 16.12.2026 · Kreative Abnahme offen
 
 ### Entscheidung und Aufnahme
 
-Im Vergleich mit Torben und Christoph hat der Creative Director [Arne – Curious
-German Explainer](../../brand/identity.md) gewählt. Die drei Proben kosteten
+Im Vergleich mit Torben und Christoph hat der Creative Director Arne – Curious
+German Explainer für diese Schnittfassung gewählt. Die drei Proben kosteten
 zusammen 459 Credits. Für die Vollfassung wurden die Einstellungen der
-Arne-Probe übernommen. Die Voice-ID lautet `h3fJkmTyJWLly2vQcTOA`.
+Arne-Probe übernommen. Für neue Folgen gilt die [aktuelle Standardstimme](../../brand/identity.md).
 
 Die 5.131 Zeichen der freigegebenen Sprechfassung entsprechen 805 Wörtern.
 Die einmalige Vollaufnahme mit Zeitmarken kostete wie geschätzt 2.052 Credits.

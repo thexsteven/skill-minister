@@ -15,14 +15,11 @@ der Marke. Für alle Folgen gilt die [Character Bible](character-bible.md).
 
 ## Verbindliche Standardstimme
 
-Nach dem Stimmenvergleich hat der Creative Director am 16.12.2026
-**Arne – Curious German Explainer** als deutsche Standardstimme gewählt.
-Die ElevenLabs-Voice-ID `h3fJkmTyJWLly2vQcTOA` gilt für EP-0001 und
-alle weiteren Folgen. Arne löst Otto ab. Die freigegebene Hörprobe nutzt
-Multilingual v2 auf Deutsch mit Tempo 0,98, Stabilität 0,61, Ähnlichkeit
-0,78, Stil 0 und aktiviertem Speaker Boost.
-Bei fehlender Verfügbarkeit die Stimme erneut abstimmen. Die Festlegung
-erteilt keine pauschale Kostenfreigabe für weitere Aufnahmen.
+Seit dem 17.12.2026 ist **Captain Comedy** die verbindliche deutsche Stimme
+für alle neuen Folgen. Die [zentrale Konfiguration](../scripts/voice.ts)
+legt ElevenLabs-Stimme, Modell und Sprache fest. Die [Character Bible](character-bible.md)
+beschreibt die Sprechweise. Bei fehlender Verfügbarkeit erneut abstimmen.
+Die Festlegung erteilt keine pauschale Kostenfreigabe für weitere Aufnahmen.
 
 ## Freigegeben für EP-0001
 

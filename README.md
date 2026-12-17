@@ -121,8 +121,8 @@ npm run minister
 
 [Playground öffnen](http://127.0.0.1:4177/). Mit Strg+C beenden.
 `npm run minister:prepare` baut die lokalen Dateien ohne Server neu.
-Die folgenden Befehle brauchen zusätzlich die private Aufnahme
-`exports/EP-0001/arne/Arne.wav`. Sie bauen jeweils die vorherige Stufe mit.
+Die folgenden Befehle brauchen zusätzlich den lokalen Captain-Comedy-Take
+`exports/minister/sarkastisch.json`. Sie bauen jeweils die vorherige Stufe mit.
 
 ```sh
 npm run minister:scene
@@ -133,6 +133,26 @@ npm run minister:render
 Die Szene liegt unter `dist/minister/`. Der Browsertest prüft Bewegungen und
 Zeitsprünge. Der Renderbefehl prüft die Szene mit HyperFrames, schreibt
 `exports/minister.mp4` und kontrolliert Bildfolge und Ton.
+
+### Standardstimme und Hörproben
+
+Neue Folgen nutzen [Captain Comedy](scripts/voice.ts) auf Deutsch mit Eleven v3.
+Nur für die Sprachsynthese den Schlüssel als `ELEVENLABS_API_KEY` in der
+lokalen, von Git ignorierten `.env` im Projektstamm hinterlegen. Die Stimme
+wird ausschließlich in `scripts/voice.ts` konfiguriert.
+
+Jeder der folgenden Aufrufe überträgt den [Probentext](tests/minister/voices.ts)
+an ElevenLabs und kann Credits kosten. Nur nach Freigabe ausführen. Bestehende
+Takes bleiben erhalten. Render und Tests verwenden die lokale Aufnahme offline.
+
+```sh
+node tests/minister/voices.ts trocken
+node tests/minister/voices.ts sarkastisch
+node tests/minister/voices.ts pointiert
+```
+
+MP3 und JSON mit Zeitmarken liegen unter `exports/minister/`.
+[Sprechregie und Lippensynchronisation](docs/minister.md#stimme-und-lippensynchronisation)
 
 ### Änderungen aus dem Editor übernehmen
 
@@ -162,7 +182,7 @@ git commit -m "content: refine Minister in Rive" -- assets/minister/scene.rml
 
 ## EP-0001 · Vollständige Folge
 
-Die [Standardstimme](brand/identity.md) ist Arne. Für den lokalen Schnitt
+Die bestehende Schnittfassung von EP-0001 verwendet Arne. Für den lokalen Schnitt
 wird die vorhandene Antwort mit Zeitmarken in `exports/EP-0001/arne/arne.json`
 benötigt. Sie ist privat und im Git-Verlauf nicht enthalten. Die folgenden
 Befehle erzeugen keine neue Sprachaufnahme. In PowerShell im Projektstamm

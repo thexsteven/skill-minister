@@ -1,6 +1,6 @@
 # EP-0001 · Antrag 17-B
 
-Schnittfassung mit [Arne](../../brand/identity.md) auf Basis der freigegebenen
+Schnittfassung mit [Arne](review.md#phase-c--neufassung-mit-arne) auf Basis der freigegebenen
 [Sprechfassung](script.md). 1920 × 1080 bei 30 fps. Die Zeiten geben die
 angefangene Sekunde an. Die exakten Wortmarken steuern Animation, Ton und
 Untertitel. Für die frühere Daniel-Probe gilt der [Prüfbericht](review.md).

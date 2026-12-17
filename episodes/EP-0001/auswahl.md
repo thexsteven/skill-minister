@@ -53,4 +53,4 @@ und Multilingual v2 erzeugt. Teststimme Daniel – Steady Broadcaster,
 Geschwindigkeit 0,97, Stabilität 0,61, Ähnlichkeit 0,78, Stil 0.
 Das Starter-Konto verbuchte 114 von höchstens 300 genehmigten Credits.
 Kein Nachkauf und kein zweiter Versuch. Die Rohdaten bleiben lokal.
-Nach der ersten Vollfassung mit Otto fiel die Wahl auf [Arne](../../brand/identity.md). [Sichtung der Vorschau](review.md#phase-b--versand).
+Nach der ersten Vollfassung mit Otto fiel die Wahl für diese Fassung auf [Arne](review.md#phase-c--neufassung-mit-arne). [Sichtung der Vorschau](review.md#phase-b--versand).

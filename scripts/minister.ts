@@ -1,6 +1,14 @@
 import type { LinearAnimationInstance, RiveCanvas } from "@rive-app/canvas-advanced";
 
 export const fps = 30;
+
+export function mouthShape(letter: string, level: number) {
+  if (level < 0.035 || /[mbp]/i.test(letter)) return "mouth_MBP";
+  if (/[ouöü]/i.test(letter)) return "mouth_OH";
+  if (/[aä]/i.test(letter)) return "mouth_AA";
+  return "mouth_EE";
+}
+
 export const falls = {
   minister_faceplant: { hit: 11, length: 23 },
   faceplant_trip: { hit: 18, length: 34 },

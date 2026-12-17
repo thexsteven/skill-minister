@@ -7,7 +7,7 @@ type Cue = Timing["words"][number] & { review: string[] };
 const lineLength = 32;
 const pauseMs = 300;
 
-export function captions({ words, durationMs, reviewText }: Timing): Cue[] {
+export function captions({ words, durationMs, reviewText }: Pick<Timing, "words" | "durationMs" | "reviewText">): Cue[] {
   const cues: Cue[] = [];
   for (const word of words) {
     const previous = cues.at(-1);

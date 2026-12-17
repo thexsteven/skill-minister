@@ -1,6 +1,25 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { end, falls, impact, planFalls, poseAt, rise, type Variant } from "../scripts/minister.ts";
+import { end, falls, impact, mouthShape, planFalls, poseAt, rise, type Variant } from "../scripts/minister.ts";
+import { voice, voiceTake } from "../scripts/voice.ts";
+import { fixture, script } from "./fixtures/short-take.ts";
+
+test("Sprachspur der Standardstimme mit passender Zeichenfolge verlangen", () => {
+  const take = { ...fixture, text: script, voice };
+  assert.ok(voiceTake.safeParse(take).success);
+  assert.ok(!voiceTake.safeParse({ ...take, text: "Falscher Take" }).success);
+  for (const key of ["id", "model_id", "language_code"]) {
+    assert.ok(!voiceTake.safeParse({ ...take, voice: { ...voice, [key]: "falsch" } }).success);
+  }
+});
+
+test("Mund folgt Lautgruppen und schließt bei Stille", () => {
+  assert.equal(mouthShape("a", 0), "mouth_MBP");
+  assert.equal(mouthShape("P", 1), "mouth_MBP");
+  assert.equal(mouthShape("ü", 0.3), "mouth_OH");
+  assert.equal(mouthShape("a", 0.6), "mouth_AA");
+  assert.equal(mouthShape("i", 0.5), "mouth_EE");
+});
 
 test("Drei bis fünf reproduzierbare, ungleich verteilte Unterbrechungen", () => {
   for (const count of [3, 4, 5]) {
