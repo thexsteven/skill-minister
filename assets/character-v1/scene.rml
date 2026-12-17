@@ -1,5 +1,5 @@
 <Rive version="1" kind="fragment">
-  <Artboard width="1024" height="1536" styleId="0:2" name="Character-V1" id="0:1">
+  <Artboard spaceId="2:1" width="1024" height="1536" styleId="0:2" name="Character-V1" id="0:1">
     <LayoutComponentStyle name="Artboard Style" id="0:2"/>
     <Node name="Minister" id="0:3">
       <Node name="Schweiss" id="0:4">
@@ -166,7 +166,7 @@
             </Fill>
           </Shape>
           <Shape x="385.271" y="363.311" name="Ohrmuschel_links" id="0:26">
-            <PointsPath name="Path" id="0:263">
+            <PointsPath isClockwise="false" name="Path" id="0:263">
               <CubicDetachedVertex outRotation="-2.59673" outDistance="38.587601" x="13.7289" y="-32.311001" id="0:264"/>
               <CubicDetachedVertex inRotation="-1.99742" inDistance="36.2491" outRotation="1.16189" outDistance="32.695599" x="-29.271099" y="13.689" id="0:265"/>
               <CubicDetachedVertex inRotation="2.32917" inDistance="26.172501" x="33.728901" y="25.688999" id="0:266"/>
@@ -242,7 +242,7 @@
             </Fill>
           </Shape>
           <Shape x="512.30902" y="373.71399" name="Schnurrbart_links" id="0:34">
-            <PointsPath name="Path" id="0:309">
+            <PointsPath isClockwise="false" name="Path" id="0:309">
               <CubicDetachedVertex outRotation="3.10935" outDistance="31.0161" x="15.6912" y="-31.7136" id="0:310"/>
               <CubicDetachedVertex inRotation="-1.75065" inDistance="22.360701" outRotation="1.42191" outDistance="20.2237" x="-39.3088" y="17.2864" id="0:311"/>
               <CubicDetachedVertex inRotation="2.29245" inDistance="33.301701" x="39.6912" y="12.2864" id="0:312"/>
@@ -278,7 +278,7 @@
         </Node>
         <Node name="Mund" id="0:36">
           <Shape x="530.5" y="429.5" name="Mundwinkel" id="0:37">
-            <PointsPath isClosed="true" name="Path" id="0:331">
+            <PointsPath isClosed="true" isClockwise="false" name="Path" id="0:331">
               <CubicDetachedVertex outRotation="-0.321749" outDistance="8.4327402" x="-4.5" y="5.5" id="0:332"/>
               <CubicDetachedVertex inRotation="1.05165" inDistance="5.3748398" x="3.5" y="-5.5" id="0:333"/>
               <StraightVertex x="-2.5" y="-2.5" id="0:334"/>
@@ -317,7 +317,7 @@
             </Shape>
           </Node>
           <Shape x="492.224" y="411.366" name="Grinsen" id="0:42">
-            <PointsPath isClosed="true" name="Path" id="0:352">
+            <PointsPath isClosed="true" isClockwise="false" name="Path" id="0:352">
               <CubicDetachedVertex outRotation="-2.4393401" outDistance="34.0588" x="-17.2244" y="-20.366301" id="0:353"/>
               <CubicDetachedVertex inRotation="-2.3794501" inDistance="30.413799" outRotation="0.76499301" outDistance="34.655399" x="-33.2244" y="9.6337004" id="0:354"/>
               <CubicDetachedVertex inRotation="1.73594" inDistance="18.248301" outRotation="-1.19029" outDistance="14.3604" x="39.7756" y="14.6337" id="0:355"/>
@@ -368,7 +368,7 @@
         </Node>
         <Node name="Gesicht" id="0:47">
           <Shape x="465.495" y="326.85199" name="Brillenschatten" id="0:48">
-            <PointsPath isClosed="true" name="Path" id="0:382">
+            <PointsPath isClosed="true" isClockwise="false" name="Path" id="0:382">
               <CubicDetachedVertex outRotation="1.68791" outDistance="51.3517" x="-51.4953" y="-21.8519" id="0:383"/>
               <CubicDetachedVertex inRotation="2.42853" inDistance="48.918301" outRotation="-0.81241798" outDistance="17.448299" x="36.5047" y="16.1481" id="0:384"/>
               <CubicDetachedVertex inRotation="1.46771" inDistance="19.436501" x="51.5047" y="-31.8519" id="0:385"/>
@@ -501,7 +501,7 @@
               </Fill>
             </Shape>
             <Shape x="337.5" y="242.153" name="Haarkranz_links" id="0:61">
-              <PointsPath isClosed="true" name="Path" id="0:466">
+              <PointsPath isClosed="true" isClockwise="false" name="Path" id="0:466">
                 <CubicDetachedVertex outRotation="-2.7261" outDistance="37.1618" x="16.5" y="-88.152802" id="0:467"/>
                 <CubicDetachedVertex inRotation="-1.17372" inDistance="33.615501" outRotation="-0.39479101" outDistance="17.3333" x="-67.5" y="-56.152802" id="0:468"/>
                 <CubicDetachedVertex inRotation="-2.9669199" inDistance="11.5085" outRotation="2.6310999" outDistance="28.653099" x="-26.5" y="-63.152802" id="0:469"/>
@@ -655,7 +655,7 @@
             </Fill>
           </Shape>
           <Shape x="507.44601" y="979.58398" name="Daumen_rechts" id="0:75">
-            <PointsPath name="Path" id="0:565">
+            <PointsPath isClockwise="false" name="Path" id="0:565">
               <CubicDetachedVertex outRotation="2.5378399" outDistance="35.227798" x="14.5537" y="-44.584202" id="0:566"/>
               <CubicDetachedVertex inRotation="-1.32582" inDistance="20.615499" outRotation="1.91957" outDistance="35.114101" x="-11.4463" y="18.4158" id="0:567"/>
               <CubicDetachedVertex inRotation="1.9437799" inDistance="24.6982" outRotation="-1.21202" outDistance="5.6959801" x="11.5537" y="28.4158" id="0:568"/>
@@ -739,7 +739,7 @@
             </Fill>
           </Shape>
           <Shape x="553" y="862.5" name="Armhaut_rechts" id="0:81">
-            <PointsPath name="Path" id="0:619">
+            <PointsPath isClockwise="false" name="Path" id="0:619">
               <CubicDetachedVertex outRotation="1.70632" outDistance="44.4072" x="-5" y="-76.5" id="0:620"/>
               <CubicDetachedVertex inRotation="-1.36877" inDistance="56.481998" x="-31" y="72.5" id="0:621"/>
               <CubicDetachedVertex outRotation="-1.36177" outDistance="44.979" x="2" y="76.5" id="0:622"/>
@@ -760,7 +760,7 @@
       </Node>
       <Node name="Oberkoerper" id="0:82">
         <Shape x="499" y="533.07098" name="Hals" id="0:83">
-          <PointsPath isClosed="true" name="Path" id="0:631">
+          <PointsPath isClosed="true" isClockwise="false" name="Path" id="0:631">
             <CubicDetachedVertex outRotation="1.5707999" outDistance="28.6667" x="-38" y="-45.0714" id="0:632"/>
             <CubicDetachedVertex inRotation="-2.3847599" inDistance="33.011799" x="-2" y="31.9286" id="0:633"/>
             <CubicDetachedVertex outRotation="0.92729902" outDistance="3.3333499" x="4" y="43.9286" id="0:634"/>
@@ -800,7 +800,7 @@
             </Stroke>
           </Shape>
           <Shape x="472.293" y="547.43103" name="Kragen_links" id="0:86">
-            <PointsPath isClosed="true" name="Path" id="0:658">
+            <PointsPath isClosed="true" isClockwise="false" name="Path" id="0:658">
               <StraightVertex x="28.7068" y="26.569" id="0:659"/>
               <CubicDetachedVertex outRotation="-3.0090401" outDistance="10.0885" x="-8.29321" y="-55.431" id="0:660"/>
               <CubicDetachedVertex inRotation="-1.3876801" inDistance="18.306" outRotation="1.74547" outDistance="17.262699" x="-28.2932" y="-30.431" id="0:661"/>
@@ -840,7 +840,7 @@
             </Stroke>
           </Shape>
           <Shape x="491.44101" y="736" name="Binder" id="0:89">
-            <PointsPath isClosed="true" name="Path" id="0:684">
+            <PointsPath isClosed="true" isClockwise="false" name="Path" id="0:684">
               <CubicDetachedVertex outRotation="1.7033499" outDistance="45.398201" x="2.55902" y="-119" id="0:685"/>
               <CubicDetachedVertex inRotation="-1.68145" inDistance="18.1108" outRotation="1.18019" outDistance="12.2565" x="-25.441" y="83" id="0:686"/>
               <CubicDetachedVertex inRotation="-2.3036101" inDistance="17.9382" outRotation="-0.866301" outDistance="17.499201" x="-0.440979" y="120" id="0:687"/>
@@ -1016,7 +1016,7 @@
       <Node name="Arm_links" id="0:105">
         <Node name="Unterarm_links" id="0:106">
           <Shape x="298.121" y="408" name="Armbeuge_links" id="0:107">
-            <PointsPath name="Path" id="0:792">
+            <PointsPath isClockwise="false" name="Path" id="0:792">
               <CubicDetachedVertex outRotation="2.7062399" outDistance="47.423599" x="58.879299" y="-74" id="0:793"/>
               <CubicDetachedVertex inRotation="-0.81569201" inDistance="23.3452" outRotation="2.3932099" outDistance="12.7366" x="-52.120701" y="-7" id="0:794"/>
               <CubicDetachedVertex inRotation="-2.23909" inDistance="16.1383" outRotation="0.88035101" outDistance="19.888599" x="-51.120701" y="25" id="0:795"/>
@@ -1137,7 +1137,7 @@
         <Node name="Oberarm_links" id="0:115">
           <Node name="Manschette_links" id="0:116">
             <Shape x="300" y="462" name="Innenseite_links" id="0:117">
-              <PointsPath isClosed="true" name="Path" id="0:868">
+              <PointsPath isClosed="true" isClockwise="false" name="Path" id="0:868">
                 <CubicDetachedVertex inRotation="-1.344" inDistance="26.6833" outRotation="-0.124354" outDistance="21.499399" x="-19" y="27" id="0:869"/>
                 <CubicDetachedVertex inRotation="1.69023" inDistance="33.572498" outRotation="2.6642499" outDistance="21.766399" x="19" y="-27" id="0:870"/>
               </PointsPath>
@@ -1149,7 +1149,7 @@
               </Stroke>
             </Shape>
             <Shape x="336" y="446" name="Falte_links" id="0:118">
-              <PointsPath isClosed="true" name="Path" id="0:875">
+              <PointsPath isClosed="true" isClockwise="false" name="Path" id="0:875">
                 <CubicDetachedVertex outRotation="1.10715" outDistance="5.9628501" x="-4" y="-11" id="0:876"/>
                 <CubicDetachedVertex inRotation="-1.49949" inDistance="9.3571196" outRotation="-0.78539801" outDistance="4.7140598" x="-1" y="11" id="0:877"/>
                 <CubicDetachedVertex inRotation="1.5707999" inDistance="7.3333402" x="4" y="-5" id="0:878"/>
@@ -1280,7 +1280,7 @@
             </Stroke>
           </Shape>
           <Shape x="478" y="841.89099" name="Riemen" id="0:129">
-            <PointsPath isClosed="true" name="Path" id="0:957">
+            <PointsPath isClosed="true" isClockwise="false" name="Path" id="0:957">
               <StraightVertex x="-73" y="-19.8913" id="0:958"/>
               <CubicDetachedVertex outRotation="0.50709802" outDistance="20.591299" x="-73" y="11.1087" id="0:959"/>
               <CubicDetachedVertex inRotation="3.0727401" inDistance="77.516998" x="70" y="18.1087" id="0:960"/>
@@ -1382,7 +1382,7 @@
           </Shape>
           <Node name="Unterschenkel_rechts" id="0:138">
             <Shape x="527.117" y="1167.5" name="Kniekehle_rechts" id="0:139">
-              <PointsPath isClosed="true" name="Path" id="0:1020">
+              <PointsPath isClosed="true" isClockwise="false" name="Path" id="0:1020">
                 <CubicDetachedVertex inRotation="0.477346" inDistance="21.766399" outRotation="2.35619" outDistance="8.48528" x="-16.1173" y="-11.5" id="0:1021"/>
                 <CubicDetachedVertex inRotation="-2.35619" inDistance="11.3137" outRotation="-2.03444" outDistance="5.9628901" x="16.8827" y="11.5" id="0:1022"/>
               </PointsPath>
@@ -1401,7 +1401,7 @@
               </Fill>
             </Shape>
             <Shape x="536.59998" y="1228.5699" name="Hosenbein_rechts_unten" id="0:141">
-              <PointsPath name="Path" id="0:1031">
+              <PointsPath isClockwise="false" name="Path" id="0:1031">
                 <CubicDetachedVertex outRotation="1.78947" outDistance="6.1463699" x="-47.599998" y="-83.568199" id="0:1032"/>
                 <CubicDetachedVertex inRotation="-1.83705" inDistance="7.6012101" outRotation="1.2383699" outDistance="59.243401" x="-46.599998" y="-63.568199" id="0:1033"/>
                 <CubicDetachedVertex inRotation="-1.8712699" inDistance="49.5536" outRotation="0.25732601" outDistance="13.098" x="4.39996" y="91.431801" id="0:1034"/>
@@ -1603,7 +1603,7 @@
               </Fill>
             </Shape>
             <Shape x="428" y="1126.5" name="Kniefalte_links" id="0:157">
-              <PointsPath isClosed="true" name="Path" id="0:1161">
+              <PointsPath isClosed="true" isClockwise="false" name="Path" id="0:1161">
                 <CubicDetachedVertex outRotation="1.1562901" outDistance="18.208599" x="-14" y="-13.5" id="0:1162"/>
                 <CubicDetachedVertex inRotation="-2.85554" inDistance="11.8134" outRotation="-2.4526701" outDistance="14.6818" x="14" y="16.5" id="0:1163"/>
                 <CubicDetachedVertex inRotation="1.31347" inDistance="13.0979" x="-8" y="-16.5" id="0:1164"/>
@@ -1613,7 +1613,7 @@
               </Fill>
             </Shape>
             <Shape x="427" y="1218.75" name="Hosenbein_links_unten" id="0:158">
-              <PointsPath name="Path" id="0:1167">
+              <PointsPath isClockwise="false" name="Path" id="0:1167">
                 <CubicDetachedVertex outRotation="2.4858999" outDistance="32.802399" x="-7" y="-103.75" id="0:1168"/>
                 <CubicDetachedVertex inRotation="-1.44644" inDistance="8.0622597" outRotation="2.4275" outDistance="19.8494" x="-9" y="-64.75" id="0:1169"/>
                 <CubicDetachedVertex inRotation="-2.03444" inDistance="8.9442701" x="-13" y="-35.75" id="0:1170"/>
@@ -1800,4 +1800,5 @@
       </Fill>
     </Shape>
   </Artboard>
+  <Space name="Space 1" id="2:1"/>
 </Rive>
