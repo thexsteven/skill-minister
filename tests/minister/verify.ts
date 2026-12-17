@@ -85,6 +85,21 @@ try {
       starts.add(still());
       actor.draw(30 + hit, options);
       impacts.add(still());
+      for (let f = hit; f < length; f++) {
+        actor.draw(30 + f, { ...options, mouth: "talk" });
+        const face = ctx.getImageData(1680, 1400, 210, 210).data;
+        let nose = false;
+        for (let i = 0; i < face.length; i += 4) {
+          if (face[i + 3] < 200) continue;
+          if (face[i] > 230 && face[i + 1] > 230 && face[i + 2] > 230) {
+            throw new Error(`${variant} f${f} Augen beim Aufprall sichtbar`);
+          }
+          const x = (i / 4) % 210;
+          const y = Math.floor(i / 4 / 210);
+          if (x > 44 && x < 82 && y >= 194 && y <= 198 && face[i] < 60) nose = true;
+        }
+        if (!nose) throw new Error(`${variant} f${f} Nase ohne Bodenkontakt`);
+      }
       actor.draw(30 + length + rise, options);
       if (original !== still()) throw new Error(`Abweichende Rückkehr aus ${variant}`);
     }
