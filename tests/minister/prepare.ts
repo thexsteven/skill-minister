@@ -6,6 +6,7 @@ const runtime = "node_modules/@rive-app/canvas-advanced";
 mkdirSync(assets, { recursive: true });
 copyFileSync("assets/minister/build/skill-minister-rig.riv", `${assets}/minister.riv`);
 copyFileSync("dist/scripts/minister.js", `${assets}/minister.js`);
+copyFileSync("dist/scripts/walk.js", `${assets}/walk.js`);
 copyFileSync(`${runtime}/canvas_advanced.mjs`, `${assets}/canvas_advanced.min.mjs`);
 copyFileSync(`${runtime}/rive.wasm`, `${assets}/rive.wasm`);
 for (const font of ["Inter-700.woff2", "JetBrainsMono-700.woff2", "OFL-inter.txt", "OFL-jetbrains-mono.txt"]) {

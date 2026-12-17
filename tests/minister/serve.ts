@@ -13,18 +13,22 @@ const mime: Record<string, string> = {
   ".riv": "application/octet-stream",
 };
 
-export const server = createServer(async (req, res) => {
-  const path = req.url === "/" ? "/playground.html" : req.url ?? "";
-  if (/^\/(?:assets\/)?[\w.-]+$/.test(path) && mime[extname(path)]) {
-    try {
-      const file = await readFile(`dist/minister${path}`);
-      res.writeHead(200, { "Content-Type": mime[extname(path)], "Cache-Control": "no-store" });
-      res.end(file);
-      return;
-    } catch { /* Nicht erzeugte Medien liefern HTTP 404. */ }
-  }
-  res.writeHead(404).end();
-});
+export function serve(directory: string) {
+  return createServer(async (req, res) => {
+    const path = req.url === "/" ? "/playground.html" : req.url ?? "";
+    if (/^\/(?:assets\/)?[\w.-]+$/.test(path) && mime[extname(path)]) {
+      try {
+        const file = await readFile(`${directory}${path}`);
+        res.writeHead(200, { "Content-Type": mime[extname(path)], "Cache-Control": "no-store" });
+        res.end(file);
+        return;
+      } catch { /* Nicht erzeugte Medien liefern HTTP 404. */ }
+    }
+    res.writeHead(404).end();
+  });
+}
+
+export const server = serve("dist/minister");
 
 if (import.meta.main) {
   server.listen(4177, "127.0.0.1", () => console.log("http://127.0.0.1:4177/"));

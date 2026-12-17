@@ -1,4 +1,5 @@
 import type { LinearAnimationInstance, RiveCanvas } from "@rive-app/canvas-advanced";
+import { move, type Walk } from "./walk.ts";
 
 export const fps = 30;
 
@@ -80,6 +81,8 @@ export function poseAt(frame: number, cues: Fall[]) {
 }
 
 type Options = {
+  walk?: Walk;
+  gaze?: { x: number; y: number };
   body?: string;
   offset?: number;
   expression?: string;
@@ -114,13 +117,22 @@ export async function createMinister(canvas: HTMLCanvasElement, rive: RiveCanvas
     clip.advance(0);
     clip.apply(mix);
   }
-  function draw(frame: number, { body, offset = 0, expression, mouth, blink, cues = [] }: Options = {}) {
+  function draw(frame: number, { body, offset = 0, expression, mouth, blink, cues = [], walk, gaze }: Options = {}) {
     const pose = poseAt(frame, cues);
     if (!Number.isSafeInteger(offset) || offset < 0 || offset > pose.body) throw new RangeError("Ungültiger Start");
     apply("neutral", 0);
     apply("clear", 0);
     if (body) apply(body, pose.body - offset);
     if (expression) apply(expression, frame);
+    if (walk) move(board, walk, !!body && body !== "idle");
+    if (gaze) {
+      for (const name of ["Pupille_links", "Pupille_rechts"]) {
+        const pupil = board.node(name);
+        pupil.x += 10 * gaze.x;
+        pupil.y += 8 * gaze.y;
+      }
+      board.transformComponent("Halsgelenk").rotation += 0.1 * gaze.y;
+    }
     if (pose.action) apply(pose.action, pose.local, pose.weight);
     if (mouth) apply(mouth, frame);
     if (blink !== undefined && blink >= 0 && blink < 10) apply("blink", blink);
