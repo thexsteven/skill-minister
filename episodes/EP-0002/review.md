@@ -47,6 +47,9 @@ Rückwärtssprüngen waren pixelgleich. Keine weitere Sprachsynthese beim Render
 
 ## Vollfassung · 17.12.2026
 
+Der [Creative Review mit Timecodes](creative-review.md) bewertet den fertigen
+Schnitt und priorisiert die nächsten Änderungen.
+
 Der Creative Director hat den aktualisierten Pilot einschließlich des
 MQTT-Satzes kreativ freigegeben. Der Stand `f2dc479` liegt mit Film, Ton,
 Untertiteln, Drehbuch und Prüfsummen in `exports/EP-0002/approved-f2dc479/`.
