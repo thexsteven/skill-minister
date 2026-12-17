@@ -1,6 +1,7 @@
 import { readFile } from "node:fs/promises";
 import { createServer } from "node:http";
 import { extname } from "node:path";
+import { pronunciationApi } from "./pronunciation.ts";
 
 const mime: Record<string, string> = {
   ".html": "text/html; charset=utf-8",
@@ -13,9 +14,12 @@ const mime: Record<string, string> = {
   ".riv": "application/octet-stream",
 };
 
-export function serve(directory: string) {
+export function serve(directory: string, libraryFile?: string) {
   return createServer(async (req, res) => {
     const path = req.url === "/" ? "/playground.html" : req.url ?? "";
+    if (path === "/api/pronunciation" && directory === "dist/minister") {
+      return pronunciationApi(req, res, libraryFile);
+    }
     if (/^\/(?:assets\/)?[\w.-]+$/.test(path) && mime[extname(path)]) {
       try {
         const file = await readFile(`${directory}${path}`);

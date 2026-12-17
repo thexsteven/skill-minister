@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pronunciation Library · Skill Minister</title>
+  <style>
+    @font-face { font-family:Inter; src:url(assets/Inter-700.woff2); font-weight:700 }
+    @font-face { font-family:Mono; src:url(assets/JetBrainsMono-700.woff2) }
+    * { box-sizing:border-box }
+    :root { --ink:#192331; --blue:#244eca; --line:#d8dee8; --mist:#f5f7fb }
+    body { margin:0; color:var(--ink); font:15px "Segoe UI",sans-serif; background:var(--mist) }
+    header, .row { display:flex; align-items:center; gap:12px }
+    header { min-height:70px; padding:12px 28px; border-bottom:1px solid var(--line); background:white }
+    b,h1,h2 { font:700 19px Inter,sans-serif; letter-spacing:-.03em; margin:0 }
+    h1 { font-size:26px }
+    h2 { font-size:17px }
+    a { color:var(--blue); font-weight:600; text-decoration:none }
+    a:hover { text-decoration:underline }
+    header span { margin-left:auto; color:#576478; font:12px Mono,monospace }
+    main { max-width:1100px; margin:28px auto; padding:0 20px; display:grid; grid-template-columns:290px minmax(0,1fr); gap:22px }
+    aside,section { background:white; border:1px solid var(--line); border-radius:14px; padding:22px }
+    aside { padding:18px; align-self:start }
+    .row { justify-content:space-between; flex-wrap:wrap }
+    .fields { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:19px 0 }
+    label { display:grid; gap:6px; font-size:14px; color:#47566e; min-width:0 }
+    button,select,input { font:inherit; border:1px solid #c9d1df; color:var(--ink); background:white; border-radius:8px; padding:10px 12px }
+    input, select { font-size:16px; width:100%; min-width:0 }
+    button { font-weight:600; cursor:pointer }
+    :focus-visible { outline:3px solid #ecaf45; outline-offset:1px }
+    #save { color:white; background:var(--blue); margin-left:auto }
+    #approve { background:#ffcb6e; border-color:#daa34b }
+    nav { overflow:auto; max-height:calc(100vh - 260px); margin-top:12px }
+    nav button { display:flex; gap:12px; align-items:center; width:100%; justify-content:space-between; text-align:left; border:none; word-break:break-word }
+    button:hover { background:#f0f3fb }
+    button:disabled { opacity:.48; cursor:default }
+    nav button[aria-current=true] { color:var(--blue);background:#e9efff }
+    small { font-size:12px; color:#576478; font-weight:500; white-space:nowrap; padding:4px 8px; border-radius:6px; background:#edf0f6 }
+    [data-state=approved] { background:#d8f6e8;color:#175c45 }
+    [data-state=revise] { background:#fff0df;color:#903d10 }
+    #search { margin-top:14px }
+    hr { border:0; border-top:1px solid var(--line); margin:22px 0 }
+    p,output { display:block; font-size:14px; line-height:1.45; color:#566477; margin:12px 0 }
+    #exampleLabel { margin:14px 0 }
+    audio { height:42px; width:100%; margin-top:12px }
+    output { color:#175c45; margin-bottom:0 }
+    output.error { color:#a12424 }
+    #alias { font:16px Mono,monospace }
+    @media(max-width:750px) {
+      main {grid-template-columns:1fr;margin:15px auto;padding:0 10px;gap:12px}
+      header {padding:10px;flex-wrap:wrap} header span {display:none} nav {max-height:140px}
+      .fields {grid-template-columns:1fr} section {padding:16px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <svg width="39" height="39" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#ffcb6e"/><g stroke="#192331" stroke-width="2.4" fill="white"><circle cx="12" cy="16" r="7"/><circle cx="28" cy="16" r="7"/></g><path fill="#192331" d="M7 29Q11 20 20 24Q29 20 33 29Q30 34 20 29Q10 34 7 29"/></svg>
+    <b>Skill Minister</b><a href="/">‹ Character Playground</a><span>Captain Comedy · eleven_v3 · DE</span>
+  </header>
+  <main>
+    <aside>
+      <div class="row"><h2 id="count">Begriffe</h2><button type="button" id="new">+ Neu</button></div>
+      <input type="search" id="search" placeholder="Begriff suchen" aria-label="Begriff suchen">
+      <nav aria-label="Fachbegriffe"></nav>
+    </aside>
+    <section>
+      <div class="row"><h1>Pronunciation Library</h1><small id="state"></small></div>
+      <form>
+        <div class="fields">
+          <label>Originalschreibweise<input id="term" required maxlength="100"></label>
+          <label>Gewünschte Aussprache<input id="pronunciation" required maxlength="100"></label>
+          <label>Sprache des Begriffs<input id="language" required placeholder="en-US"></label>
+          <label>IPA · optional<input id="ipa" maxlength="100"></label>
+        </div>
+        <div class="row"><h2>Aussprachevarianten</h2><button type="button" id="add">+ Variante</button></div>
+        <div class="fields">
+          <label>Variante<select id="variants"></select></label>
+          <label>TTS-Alias<input id="alias" required maxlength="100"></label>
+        </div>
+        <label id="exampleLabel">Deutscher Beispielsatz<input id="example" maxlength="280" placeholder="Den Begriff in Originalschreibweise verwenden"></label>
+        <div class="row"><button type="submit" id="save">Änderungen speichern</button></div>
+      </form>
+      <hr>
+      <h2>Hörprobe mit Captain Comedy</h2>
+      <p>Neue Proben senden den gewählten Text an ElevenLabs und verbrauchen Credits. Gespeicherte Aufnahmen laufen lokal.</p>
+      <div class="row">
+        <button type="button" id="word">▶ Begriff</button>
+        <button type="button" id="sentence">▶ Beispielsatz</button>
+        <button type="button" id="approve" disabled>Variante freigeben</button>
+      </div>
+      <audio controls hidden><track kind="captions" srclang="de" label="Text"></audio>
+      <output aria-live="polite"></output>
+    </section>
+  </main>
+  <script type="module">
+    const $ = id => document.getElementById(id);
+    const audio = document.querySelector("audio");
+    const nav = document.querySelector("nav");
+    const form = document.querySelector("form");
+    const names = { draft:"Entwurf", tested:"Getestet", approved:"Freigegeben", revise:"Prüfen" };
+    const fields = ["term","pronunciation","language","ipa","example"];
+    let entries = [], revision, original, variants, current, heard, dirty = false, busy = false;
+    function notice(message, error = false) {
+      const out = document.querySelector("output");
+      out.className = error ? "error" : "";
+      out.textContent = message;
+    }
+    function controls() {
+      for (const el of document.querySelectorAll("button,input,select")) el.disabled = busy;
+      $("approve").disabled = busy || dirty || !heard || variants?.[current]?.status === "approved";
+      $("save").disabled = busy || !dirty;
+      $("word").disabled = busy || dirty;
+      $("sentence").disabled = busy || dirty || !$("example").value.trim();
+    }
+    async function request(data) {
+      busy = true;
+      controls();
+      try {
+        const response = await fetch("/api/pronunciation", data && {
+          method:"POST", headers:{"Content-Type":"application/json"},
+          body:JSON.stringify({revision, term:original, ...data})
+        });
+        const result = await response.json();
+        if (!response.ok) throw new Error(result.error || "Anfrage abgelehnt.");
+        ({entries,revision} = result);
+        return result;
+      } catch (error) {
+        notice(error.message,true);
+      } finally {
+        busy = false;
+        controls();
+      }
+    }
+    function badge(el,status) { el.dataset.state = status; el.textContent = names[status]; }
+    function list() {
+      $("count").textContent = `${entries.length} Begriffe`;
+      nav.replaceChildren();
+      for (const e of entries) {
+        if (!e.term.toLowerCase().includes($("search").value.toLowerCase())) continue;
+        const b = document.createElement("button");
+        b.textContent = e.term;
+        const small = document.createElement("small");
+        badge(small,e.variants.find(v=>v.status==="approved")?.status ?? e.variants[0].status);
+        b.append(small);
+        b.setAttribute("aria-current",String(original===e.term));
+        b.onclick = () => { if (!dirty || confirm("Ungespeicherte Änderungen verwerfen?")) select(e); };
+        nav.append(b);
+      }
+    }
+    function resetAudio() {
+      audio.pause(); audio.hidden = true; audio.removeAttribute("src"); heard = null;
+    }
+    function show(i) {
+      resetAudio();
+      current = i;
+      $("variants").replaceChildren(...variants.map((v,j)=>new Option(`${j+1} · ${v.alias || "Neu"} · ${names[v.status]}`,j)));
+      $("variants").value = String(i);
+      $("alias").value = variants[i].alias;
+      badge($("state"),variants[i].status);
+      controls();
+    }
+    function select(e,i) {
+      original = e?.term ?? null;
+      for (const id of fields) $(id).value = e?.[id] ?? (id==="language"?"en-US":"");
+      variants = structuredClone(e?.variants ?? [{alias:"",status:"draft"}]);
+      dirty = !e;
+      show(i ?? Math.max(0,variants.findIndex(v=>v.status==="approved")));
+      list();
+      notice(e ? "Nur freigegebene Varianten werden in der Produktion verwendet." : "Neuen Begriff anlegen.");
+    }
+    $("search").oninput = list;
+    $("new").onclick = () => {
+      if (dirty && !confirm("Ungespeicherte Änderungen verwerfen?")) return;
+      $("search").value = ""; select(); $("term").focus();
+    };
+    $("variants").onchange = () => show(Number($("variants").value));
+    $("add").onclick = () => {
+      if (!variants[current].alias.trim()) return $("alias").focus();
+      variants.push({alias:"",status:"draft"}); dirty = true;
+      show(variants.length-1); $("alias").focus();
+    };
+    form.oninput = e => {
+      if (e.target === $("variants")) return;
+      dirty = true; resetAudio();
+      variants[current].alias = $("alias").value;
+      notice("Vor der nächsten Hörprobe speichern. Geänderte Aussprachen brauchen eine neue Freigabe.");
+      controls();
+    };
+    form.onsubmit = async event => {
+      event.preventDefault();
+      const entry = Object.fromEntries(fields.map(id=>[id,$(id).value.trim() || undefined]));
+      entry.variants = variants;
+      if (await request({action:"save",entry})) {
+        $("search").value = ""; select(entries.find(e=>e.term===entry.term),current);
+        notice("Lokal gespeichert.");
+      }
+    };
+    async function listen(text) {
+      resetAudio();
+      notice("Hörprobe wird geladen …");
+      const data = await request({action:"listen",alias:variants[current].alias,text});
+      if (!data) return;
+      select(entries.find(e=>e.term===original),current);
+      const end = new Date(data.duration * 1000).toISOString().slice(11,23);
+      audio.querySelector("track").src = "data:text/vtt;charset=utf-8," +
+        encodeURIComponent(`WEBVTT\n\n00:00:00.000 --> ${end}\n${text}\n`);
+      audio.src = `data:audio/mpeg;base64,${data.audio}`;
+      audio.hidden = false;
+      audio.onplay = () => { heard = {key:data.key,text}; controls(); };
+      notice(text);
+      audio.play().catch(()=>notice("Bitte die Wiedergabe starten."));
+    }
+    $("word").onclick = () => listen(original);
+    $("sentence").onclick = () => listen($("example").value);
+    $("approve").onclick = async () => {
+      if (await request({action:"approve",alias:variants[current].alias,...heard})) {
+        select(entries.find(e=>e.term===original),current);
+        notice("Für künftige Aufnahmen freigegeben. Bestehende Videos bleiben unverändert.");
+      }
+    };
+    if (await request()) select(entries[0]);
+  </script>
+</body>
+</html>

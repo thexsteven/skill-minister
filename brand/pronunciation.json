@@ -1,0 +1,309 @@
+[
+  {
+    "term": "MQTT",
+    "pronunciation": "em cue tee tee",
+    "language": "en-US",
+    "ipa": "ˌɛm kjuː tiː ˈtiː",
+    "example": "Über MQTT geht die Nachricht an Mosquitto.",
+    "variants": [
+      {
+        "alias": "Emm Kju Tii Tii",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "term": "API",
+    "pronunciation": "ay pee eye",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Ey Pee Eye",
+        "status": "tested"
+      },
+      {
+        "alias": "Äi Pii Ai",
+        "status": "revise"
+      }
+    ]
+  },
+  {
+    "term": "JSON",
+    "pronunciation": "JAY-suhn",
+    "language": "en-US",
+    "ipa": "ˈdʒeɪsən",
+    "variants": [
+      {
+        "alias": "Dschejsen",
+        "status": "tested"
+      }
+    ]
+  },
+  {
+    "term": "Docker",
+    "pronunciation": "DOCK-er",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Docker",
+        "status": "tested"
+      }
+    ]
+  },
+  {
+    "term": "Node-RED",
+    "pronunciation": "nohd red",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Node Red",
+        "status": "tested"
+      },
+      {
+        "alias": "Noud Redd",
+        "status": "revise"
+      }
+    ]
+  },
+  {
+    "term": "InfluxDB",
+    "pronunciation": "IN-flux dee bee",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Inflaks Dii Bii",
+        "status": "tested"
+      }
+    ]
+  },
+  {
+    "term": "Grafana",
+    "pronunciation": "gruh-FAH-nuh",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Grafahna",
+        "status": "tested"
+      }
+    ]
+  },
+  {
+    "term": "Gateway",
+    "pronunciation": "GATE-way",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Gäitwäi",
+        "status": "tested"
+      }
+    ]
+  },
+  {
+    "term": "Publisher",
+    "pronunciation": "PUB-lish-er",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Publisher",
+        "status": "tested"
+      },
+      {
+        "alias": "Pablischer",
+        "status": "revise"
+      }
+    ]
+  },
+  {
+    "term": "Subscriber",
+    "pronunciation": "sub-SCRIBE-er",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Subscriber",
+        "status": "tested"
+      },
+      {
+        "alias": "Sabs-kraiber",
+        "status": "revise"
+      }
+    ]
+  },
+  {
+    "term": "Pipeline",
+    "pronunciation": "PIPE-line",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Pipeline",
+        "status": "tested"
+      },
+      {
+        "alias": "Paiplain",
+        "status": "revise"
+      }
+    ]
+  },
+  {
+    "term": "Reverse Proxy",
+    "pronunciation": "rih-VURSS PROK-see",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Riwörs Proxi",
+        "status": "tested"
+      }
+    ]
+  },
+  {
+    "term": "Linux",
+    "pronunciation": "LIN-uks",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Linnaks",
+        "status": "tested"
+      }
+    ]
+  },
+  {
+    "term": "GitHub",
+    "pronunciation": "git hub",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Gitt Habb",
+        "status": "tested"
+      }
+    ]
+  },
+  {
+    "term": "HTTP",
+    "pronunciation": "aitch tee tee pee",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Aitch Tee Tee Pee",
+        "status": "tested"
+      },
+      {
+        "alias": "Äitsch Tii Tii Pii",
+        "status": "revise"
+      }
+    ]
+  },
+  {
+    "term": "HTTPS",
+    "pronunciation": "aitch tee tee pee ess",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Aitch Tee Tee Pee Ess",
+        "status": "tested"
+      },
+      {
+        "alias": "Äitsch Tii Tii Pii Ess",
+        "status": "revise"
+      }
+    ]
+  },
+  {
+    "term": "SQL",
+    "pronunciation": "ess cue el",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Ess Kju Ell",
+        "status": "tested"
+      }
+    ]
+  },
+  {
+    "term": "SSH",
+    "pronunciation": "ess ess aitch",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Ess Ess Aitch",
+        "status": "tested"
+      },
+      {
+        "alias": "Ess Ess Äitsch",
+        "status": "revise"
+      }
+    ]
+  },
+  {
+    "term": "CLI",
+    "pronunciation": "see el eye",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Cee Ell Eye",
+        "status": "tested"
+      },
+      {
+        "alias": "Sii Ell Ai",
+        "status": "revise"
+      }
+    ]
+  },
+  {
+    "term": "SDK",
+    "pronunciation": "ess dee kay",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Ess Dii Käi",
+        "status": "tested"
+      }
+    ]
+  },
+  {
+    "term": "TCP",
+    "pronunciation": "tee see pee",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Tee Cee Pee",
+        "status": "tested"
+      },
+      {
+        "alias": "Tii Sii Pii",
+        "status": "revise"
+      }
+    ]
+  },
+  {
+    "term": "UDP",
+    "pronunciation": "you dee pee",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Juh Dii Pii",
+        "status": "tested"
+      }
+    ]
+  },
+  {
+    "term": "YAML",
+    "pronunciation": "YAM-uhl",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Jämmel",
+        "status": "tested"
+      }
+    ]
+  },
+  {
+    "term": "Kubernetes",
+    "pronunciation": "koo-ber-NET-eez",
+    "language": "en-US",
+    "variants": [
+      {
+        "alias": "Kuhbernettís",
+        "status": "tested"
+      }
+    ]
+  }
+]

@@ -16,6 +16,9 @@
     header b { font-size:19px }
     header span { border-left:1px solid var(--line); padding-left:16px; color:#576478 }
     header em { margin-left:auto; font:12px Mono,monospace; color:#38745c }
+    header a { color:var(--blue); text-decoration:none; font-weight:600 }
+    header a:hover { text-decoration:underline }
+    @media(max-width:600px) { header em {display:none} header b {font-size:15px} header a {margin-left:auto;font-size:13px} }
     main { display:grid; grid-template-columns:244px minmax(0,1fr) 276px; height:calc(100dvh - 70px); min-height:580px }
     aside { padding:24px 20px; overflow:auto; background:white }
     aside:first-child { border-right:1px solid var(--line) }
@@ -61,7 +64,7 @@
 <body>
   <header>
     <svg width="39" height="39" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#ffcb6e"/><g stroke="#192331" stroke-width="2.4" fill="white"><circle cx="12" cy="16" r="7"/><circle cx="28" cy="16" r="7"/></g><path fill="#192331" d="M7 29Q11 20 20 24Q29 20 33 29Q30 34 20 29Q10 34 7 29"/></svg>
-    <b>Skill Minister</b><span>Character Playground</span><em id="status">Laden …</em>
+    <b>Skill Minister</b><span>Character Playground</span><a href="/pronunciation.html">Pronunciation Library</a><em id="status">Laden …</em>
   </header>
   <main>
     <aside><h2>Animationen</h2><div id="list"></div></aside>

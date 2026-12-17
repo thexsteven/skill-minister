@@ -13,6 +13,7 @@ for (const font of ["Inter-700.woff2", "JetBrainsMono-700.woff2", "OFL-inter.txt
   copyFileSync(`episodes/EP-0001/scenes/versand/${font}`, `${assets}/${font}`);
 }
 copyFileSync("tests/minister/playground.html", `${dir}/playground.html`);
+copyFileSync("tests/minister/pronunciation.html", `${dir}/pronunciation.html`);
 copyFileSync("tests/minister/load.js", `${assets}/load.js`);
 
 // Gedämpfter Stoß aus einem ausklingenden Sinus und gefiltertem Rauschen.
